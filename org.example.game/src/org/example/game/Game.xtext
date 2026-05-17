@@ -115,8 +115,8 @@ Conditional:
 
 LValue:
     {PlayerHealthLValue} player=[Player] '.' 'health'
-  | {PlayerVarLValue} player=[Player] '.' varName=[IntVar]
-  | {VarLValue} varName=[IntVar];
+    | {PlayerVarLValue} player=[Player] '.' varName=ID
+    | {VarLValue} varName=ID;
   
   
 Expression:

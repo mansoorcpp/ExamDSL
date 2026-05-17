@@ -9,6 +9,7 @@ import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
 
 import org.eclipse.emf.ecore.impl.ENotificationImpl;
+import org.eclipse.emf.ecore.impl.MinimalEObjectImpl;
 
 import org.example.games.games.Game;
 import org.example.games.games.GamesPackage;
@@ -24,6 +25,7 @@ import org.example.games.games.Script;
  * The following features are implemented:
  * </p>
  * <ul>
+ *   <li>{@link org.example.games.games.impl.GameImpl#getName <em>Name</em>}</li>
  *   <li>{@link org.example.games.games.impl.GameImpl#getRule <em>Rule</em>}</li>
  *   <li>{@link org.example.games.games.impl.GameImpl#getScript <em>Script</em>}</li>
  *   <li>{@link org.example.games.games.impl.GameImpl#getPlayer1 <em>Player1</em>}</li>
@@ -32,8 +34,28 @@ import org.example.games.games.Script;
  *
  * @generated
  */
-public class GameImpl extends TopLevelImpl implements Game
+public class GameImpl extends MinimalEObjectImpl.Container implements Game
 {
+  /**
+   * The default value of the '{@link #getName() <em>Name</em>}' attribute.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @see #getName()
+   * @generated
+   * @ordered
+   */
+  protected static final String NAME_EDEFAULT = null;
+
+  /**
+   * The cached value of the '{@link #getName() <em>Name</em>}' attribute.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @see #getName()
+   * @generated
+   * @ordered
+   */
+  protected String name = NAME_EDEFAULT;
+
   /**
    * The cached value of the '{@link #getRule() <em>Rule</em>}' reference.
    * <!-- begin-user-doc -->
@@ -93,6 +115,31 @@ public class GameImpl extends TopLevelImpl implements Game
   protected EClass eStaticClass()
   {
     return GamesPackage.Literals.GAME;
+  }
+
+  /**
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @generated
+   */
+  @Override
+  public String getName()
+  {
+    return name;
+  }
+
+  /**
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @generated
+   */
+  @Override
+  public void setName(String newName)
+  {
+    String oldName = name;
+    name = newName;
+    if (eNotificationRequired())
+      eNotify(new ENotificationImpl(this, Notification.SET, GamesPackage.GAME__NAME, oldName, name));
   }
 
   /**
@@ -285,6 +332,8 @@ public class GameImpl extends TopLevelImpl implements Game
   {
     switch (featureID)
     {
+      case GamesPackage.GAME__NAME:
+        return getName();
       case GamesPackage.GAME__RULE:
         if (resolve) return getRule();
         return basicGetRule();
@@ -311,6 +360,9 @@ public class GameImpl extends TopLevelImpl implements Game
   {
     switch (featureID)
     {
+      case GamesPackage.GAME__NAME:
+        setName((String)newValue);
+        return;
       case GamesPackage.GAME__RULE:
         setRule((Rule)newValue);
         return;
@@ -337,6 +389,9 @@ public class GameImpl extends TopLevelImpl implements Game
   {
     switch (featureID)
     {
+      case GamesPackage.GAME__NAME:
+        setName(NAME_EDEFAULT);
+        return;
       case GamesPackage.GAME__RULE:
         setRule((Rule)null);
         return;
@@ -363,6 +418,8 @@ public class GameImpl extends TopLevelImpl implements Game
   {
     switch (featureID)
     {
+      case GamesPackage.GAME__NAME:
+        return NAME_EDEFAULT == null ? name != null : !NAME_EDEFAULT.equals(name);
       case GamesPackage.GAME__RULE:
         return rule != null;
       case GamesPackage.GAME__SCRIPT:
@@ -373,6 +430,23 @@ public class GameImpl extends TopLevelImpl implements Game
         return player2 != null;
     }
     return super.eIsSet(featureID);
+  }
+
+  /**
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @generated
+   */
+  @Override
+  public String toString()
+  {
+    if (eIsProxy()) return super.toString();
+
+    StringBuilder result = new StringBuilder(super.toString());
+    result.append(" (name: ");
+    result.append(name);
+    result.append(')');
+    return result.toString();
   }
 
 } //GameImpl

@@ -173,56 +173,47 @@ ruleTopLevel returns [EObject current=null]
 }:
 	(
 		{
-			newCompositeNode(grammarAccess.getTopLevelAccess().getGameParserRuleCall_0());
+			newCompositeNode(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_0());
 		}
-		this_Game_0=ruleGame
+		this_Rule_0=ruleRule
 		{
-			$current = $this_Game_0.current;
+			$current = $this_Rule_0.current;
 			afterParserOrEnumRuleCall();
 		}
 		    |
 		{
-			newCompositeNode(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_1());
+			newCompositeNode(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_1());
 		}
-		this_Rule_1=ruleRule
+		this_Player_1=rulePlayer
 		{
-			$current = $this_Rule_1.current;
+			$current = $this_Player_1.current;
 			afterParserOrEnumRuleCall();
 		}
 		    |
 		{
-			newCompositeNode(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_2());
+			newCompositeNode(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_2());
 		}
-		this_Player_2=rulePlayer
+		this_IntVar_2=ruleIntVar
 		{
-			$current = $this_Player_2.current;
+			$current = $this_IntVar_2.current;
 			afterParserOrEnumRuleCall();
 		}
 		    |
 		{
-			newCompositeNode(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_3());
+			newCompositeNode(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_3());
 		}
-		this_IntVar_3=ruleIntVar
+		this_Condition_3=ruleCondition
 		{
-			$current = $this_IntVar_3.current;
+			$current = $this_Condition_3.current;
 			afterParserOrEnumRuleCall();
 		}
 		    |
 		{
-			newCompositeNode(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_4());
+			newCompositeNode(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_4());
 		}
-		this_Condition_4=ruleCondition
+		this_Decision_4=ruleDecision
 		{
-			$current = $this_Condition_4.current;
-			afterParserOrEnumRuleCall();
-		}
-		    |
-		{
-			newCompositeNode(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_5());
-		}
-		this_Decision_5=ruleDecision
-		{
-			$current = $this_Decision_5.current;
+			$current = $this_Decision_4.current;
 			afterParserOrEnumRuleCall();
 		}
 	)
@@ -1723,14 +1714,19 @@ ruleLValue returns [EObject current=null]
 			}
 			(
 				(
+					lv_varName_7_0=RULE_ID
+					{
+						newLeafNode(lv_varName_7_0, grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_1_3_0());
+					}
 					{
 						if ($current==null) {
 							$current = createModelElement(grammarAccess.getLValueRule());
 						}
-					}
-					otherlv_7=RULE_ID
-					{
-						newLeafNode(otherlv_7, grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_1_3_0());
+						setWithLastConsumed(
+							$current,
+							"varName",
+							lv_varName_7_0,
+							"org.eclipse.xtext.common.Terminals.ID");
 					}
 				)
 			)
@@ -1746,14 +1742,19 @@ ruleLValue returns [EObject current=null]
 			)
 			(
 				(
+					lv_varName_9_0=RULE_ID
+					{
+						newLeafNode(lv_varName_9_0, grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_2_1_0());
+					}
 					{
 						if ($current==null) {
 							$current = createModelElement(grammarAccess.getLValueRule());
 						}
-					}
-					otherlv_9=RULE_ID
-					{
-						newLeafNode(otherlv_9, grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_2_1_0());
+						setWithLastConsumed(
+							$current,
+							"varName",
+							lv_varName_9_0,
+							"org.eclipse.xtext.common.Terminals.ID");
 					}
 				)
 			)

@@ -466,9 +466,9 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
    * @generated
    */
   @Override
-  public EReference getGame_Rule()
+  public EAttribute getGame_Name()
   {
-    return (EReference)gameEClass.getEStructuralFeatures().get(0);
+    return (EAttribute)gameEClass.getEStructuralFeatures().get(0);
   }
 
   /**
@@ -477,7 +477,7 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
    * @generated
    */
   @Override
-  public EReference getGame_Script()
+  public EReference getGame_Rule()
   {
     return (EReference)gameEClass.getEStructuralFeatures().get(1);
   }
@@ -488,7 +488,7 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
    * @generated
    */
   @Override
-  public EReference getGame_Player1()
+  public EReference getGame_Script()
   {
     return (EReference)gameEClass.getEStructuralFeatures().get(2);
   }
@@ -499,9 +499,20 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
    * @generated
    */
   @Override
-  public EReference getGame_Player2()
+  public EReference getGame_Player1()
   {
     return (EReference)gameEClass.getEStructuralFeatures().get(3);
+  }
+
+  /**
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @generated
+   */
+  @Override
+  public EReference getGame_Player2()
+  {
+    return (EReference)gameEClass.getEStructuralFeatures().get(4);
   }
 
   /**
@@ -1126,9 +1137,9 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
    * @generated
    */
   @Override
-  public EReference getPlayerVarLValue_VarName()
+  public EAttribute getPlayerVarLValue_VarName()
   {
-    return (EReference)playerVarLValueEClass.getEStructuralFeatures().get(1);
+    return (EAttribute)playerVarLValueEClass.getEStructuralFeatures().get(1);
   }
 
   /**
@@ -1148,9 +1159,9 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
    * @generated
    */
   @Override
-  public EReference getVarLValue_VarName()
+  public EAttribute getVarLValue_VarName()
   {
-    return (EReference)varLValueEClass.getEStructuralFeatures().get(0);
+    return (EAttribute)varLValueEClass.getEStructuralFeatures().get(0);
   }
 
   /**
@@ -1535,6 +1546,7 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
     createEAttribute(topLevelEClass, TOP_LEVEL__NAME);
 
     gameEClass = createEClass(GAME);
+    createEAttribute(gameEClass, GAME__NAME);
     createEReference(gameEClass, GAME__RULE);
     createEReference(gameEClass, GAME__SCRIPT);
     createEReference(gameEClass, GAME__PLAYER1);
@@ -1615,10 +1627,10 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
 
     playerVarLValueEClass = createEClass(PLAYER_VAR_LVALUE);
     createEReference(playerVarLValueEClass, PLAYER_VAR_LVALUE__PLAYER);
-    createEReference(playerVarLValueEClass, PLAYER_VAR_LVALUE__VAR_NAME);
+    createEAttribute(playerVarLValueEClass, PLAYER_VAR_LVALUE__VAR_NAME);
 
     varLValueEClass = createEClass(VAR_LVALUE);
-    createEReference(varLValueEClass, VAR_LVALUE__VAR_NAME);
+    createEAttribute(varLValueEClass, VAR_LVALUE__VAR_NAME);
 
     orExpressionEClass = createEClass(OR_EXPRESSION);
     createEReference(orExpressionEClass, OR_EXPRESSION__LEFT);
@@ -1694,7 +1706,6 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
     // Set bounds for type parameters
 
     // Add supertypes to classes
-    gameEClass.getESuperTypes().add(this.getTopLevel());
     intVarEClass.getESuperTypes().add(this.getTopLevel());
     intVarEClass.getESuperTypes().add(this.getStatement());
     assignmentEClass.getESuperTypes().add(this.getStatement());
@@ -1731,6 +1742,7 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
     initEAttribute(getTopLevel_Name(), ecorePackage.getEString(), "name", null, 0, 1, TopLevel.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
     initEClass(gameEClass, Game.class, "Game", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
+    initEAttribute(getGame_Name(), ecorePackage.getEString(), "name", null, 0, 1, Game.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
     initEReference(getGame_Rule(), this.getRule(), null, "rule", null, 0, 1, Game.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
     initEReference(getGame_Script(), this.getScript(), null, "script", null, 0, 1, Game.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
     initEReference(getGame_Player1(), this.getPlayer(), null, "player1", null, 0, 1, Game.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
@@ -1811,10 +1823,10 @@ public class GamesPackageImpl extends EPackageImpl implements GamesPackage
 
     initEClass(playerVarLValueEClass, PlayerVarLValue.class, "PlayerVarLValue", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
     initEReference(getPlayerVarLValue_Player(), this.getPlayer(), null, "player", null, 0, 1, PlayerVarLValue.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-    initEReference(getPlayerVarLValue_VarName(), this.getIntVar(), null, "varName", null, 0, 1, PlayerVarLValue.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+    initEAttribute(getPlayerVarLValue_VarName(), ecorePackage.getEString(), "varName", null, 0, 1, PlayerVarLValue.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
     initEClass(varLValueEClass, VarLValue.class, "VarLValue", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
-    initEReference(getVarLValue_VarName(), this.getIntVar(), null, "varName", null, 0, 1, VarLValue.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+    initEAttribute(getVarLValue_VarName(), ecorePackage.getEString(), "varName", null, 0, 1, VarLValue.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
     initEClass(orExpressionEClass, OrExpression.class, "OrExpression", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
     initEReference(getOrExpression_Left(), this.getExpression(), null, "left", null, 0, 1, OrExpression.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);

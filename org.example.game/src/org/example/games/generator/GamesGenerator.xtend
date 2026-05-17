@@ -18,6 +18,17 @@ import org.eclipse.xtext.generator.IGeneratorContext
  */
 class GamesGenerator extends AbstractGenerator {
 
+	// Helper to construct a safe player class name. If the model's player
+	// name already starts with "Player" we strip that prefix and then
+	// prepend a single "Player" and capitalize the remainder. This avoids
+	// generating names like "PlayerPlayerAlpha" when the model already uses
+	// names such as "PlayerAlpha".
+	def String playerClassName(Player pl) {
+		val raw = pl.name
+		val base = if (raw.startsWith("Player") || raw.startsWith("player")) raw.substring(6) else raw
+		return "Player" + base.toFirstUpper
+	}
+
 	override void doGenerate(Resource resource, IFileSystemAccess2 fsa, IGeneratorContext context) {
 		val model = resource.contents.head as Model
 
@@ -75,15 +86,15 @@ class GamesGenerator extends AbstractGenerator {
 
 	def extendIntVar(IntVar I) {
 		'''
-			public static final «I.type.name» «I.name» = «I.init.extendExpression»;
+			«I.type.name» «I.name» = «I.init.extendExpression»;
 		'''
 	}
 
 	def extendScript(Script script, Game game) {
 		'''
-			public void runScript(
-			    Player«game.player1.name» «game.player1.name»,
-			    Player«game.player2.name» «game.player2.name») {
+		public void runScript(
+		    «playerClassName(game.player1)» «game.player1.name»,
+		    «playerClassName(game.player2)» «game.player2.name») {
 			«FOR t : script.turns»
 				«t.extendTurns»
 			«ENDFOR»
@@ -109,7 +120,7 @@ class GamesGenerator extends AbstractGenerator {
 
 	def CharSequence extendCondition(Condition cond, Game g) {
 		'''
-			boolean «cond.name»(Player«g.player1.name» «g.player1.name», Player«g.player2.name» «g.player2.name») {
+			boolean «cond.name»(«playerClassName(g.player1)» «g.player1.name», «playerClassName(g.player2)» «g.player2.name») {
 			  return «cond.boolexp.extendExpression»;
 			}
 		'''
@@ -120,8 +131,8 @@ class GamesGenerator extends AbstractGenerator {
 			static class «decision.name» {
 			  public static void «decision.name»_func(
 			      «g.name.toFirstUpper»Game game,
-			      Player«decision.me.name» «decision.me.name»,
-			      Player«decision.other.name» «decision.other.name») {
+			      «playerClassName(decision.me)» «decision.me.name»,
+			      «playerClassName(decision.other)» «decision.other.name») {
 			
 			    «decision.body.extendBlock»
 			    if(game.winCond()){
@@ -182,13 +193,13 @@ class GamesGenerator extends AbstractGenerator {
 
 	def CharSequence extendPlayer(Player pl) {
 		'''
-			class Player«pl.name» extends Player {
+			class «playerClassName(pl)» extends Player {
 			  // player‑specific integer variables (e.g. baseDamage, agility, stamina,…)
 			  «FOR i : pl.vars»
 			  	public «i.type.name» «i.name» = «i.init.extendExpression»;
 			  «ENDFOR»
 			
-			  public Player«pl.name»() {
+												  public «playerClassName(pl)»() {
 			  this.health = «pl.health»;
 			  «FOR r : pl.resources»
 			  	this.resources.put("«r.name»", «r.init.extendExpression»);
@@ -199,7 +210,7 @@ class GamesGenerator extends AbstractGenerator {
 			  }
 			}
 			
-			public Player«pl.name» «pl.name» = new Player«pl.name»();
+			public «playerClassName(pl)» «pl.name» = new «playerClassName(pl)»();
 		'''
 	}
 
@@ -223,9 +234,53 @@ class GamesGenerator extends AbstractGenerator {
 	}
 
 	def dispatch extendStatement(ExpressionStmt exp) {
-		'''
-			«exp.expr.extendExpression»
-		'''
+		val e = exp.expr
+		// If the expression is a numeric update on player health (e.g. getHealth() + 10)
+		// emit a setHealth(...) call instead of a bare expression so generated Java
+		// performs the update. Handle patterns like: <player>.health + <expr>
+		if (e instanceof Plus) {
+			val p = e as Plus
+			if (p.left instanceof LValueExpr && (p.left as LValueExpr).target instanceof PlayerHealthLValue) {
+				val lve = p.left as LValueExpr
+				val ph = lve.target as PlayerHealthLValue
+				'''
+				«ph.player.name».setHealth(«ph.player.name».getHealth() + «p.right.extendExpression»);
+				'''
+			} else if (p.right instanceof LValueExpr && (p.right as LValueExpr).target instanceof PlayerHealthLValue) {
+				val lve = p.right as LValueExpr
+				val ph = lve.target as PlayerHealthLValue
+				'''
+				«ph.player.name».setHealth(«p.left.extendExpression» + «ph.player.name».getHealth());
+				'''
+			} else {
+				'''
+				«exp.expr.extendExpression»;
+				'''
+			}
+		} else if (e instanceof Minus) {
+			val m = e as Minus
+			if (m.left instanceof LValueExpr && (m.left as LValueExpr).target instanceof PlayerHealthLValue) {
+				val lve = m.left as LValueExpr
+				val ph = lve.target as PlayerHealthLValue
+				'''
+				«ph.player.name».setHealth(«ph.player.name».getHealth() - «m.right.extendExpression»);
+				'''
+			} else if (m.right instanceof LValueExpr && (m.right as LValueExpr).target instanceof PlayerHealthLValue) {
+				val lve = m.right as LValueExpr
+				val ph = lve.target as PlayerHealthLValue
+				'''
+				«ph.player.name».setHealth(«m.left.extendExpression» - «ph.player.name».getHealth());
+				'''
+			} else {
+				'''
+				«exp.expr.extendExpression»;
+				'''
+			}
+		} else {
+			'''
+			«exp.expr.extendExpression»;
+			'''
+		}
 	}
 
 	def dispatch extendStatement(IntVar i) {

@@ -448,7 +448,6 @@ public class GamesSemanticSequencer extends AbstractDelegatingSemanticSequencer 
 	/**
 	 * <pre>
 	 * Contexts:
-	 *     TopLevel returns Game
 	 *     Game returns Game
 	 *
 	 * Constraint:
@@ -457,8 +456,8 @@ public class GamesSemanticSequencer extends AbstractDelegatingSemanticSequencer 
 	 */
 	protected void sequence_Game(ISerializationContext context, Game semanticObject) {
 		if (errorAcceptor != null) {
-			if (transientValues.isValueTransient(semanticObject, GamesPackage.Literals.TOP_LEVEL__NAME) == ValueTransient.YES)
-				errorAcceptor.accept(diagnosticProvider.createFeatureValueMissing(semanticObject, GamesPackage.Literals.TOP_LEVEL__NAME));
+			if (transientValues.isValueTransient(semanticObject, GamesPackage.Literals.GAME__NAME) == ValueTransient.YES)
+				errorAcceptor.accept(diagnosticProvider.createFeatureValueMissing(semanticObject, GamesPackage.Literals.GAME__NAME));
 			if (transientValues.isValueTransient(semanticObject, GamesPackage.Literals.GAME__RULE) == ValueTransient.YES)
 				errorAcceptor.accept(diagnosticProvider.createFeatureValueMissing(semanticObject, GamesPackage.Literals.GAME__RULE));
 			if (transientValues.isValueTransient(semanticObject, GamesPackage.Literals.GAME__SCRIPT) == ValueTransient.YES)
@@ -535,7 +534,7 @@ public class GamesSemanticSequencer extends AbstractDelegatingSemanticSequencer 
 	 *     LValue returns PlayerVarLValue
 	 *
 	 * Constraint:
-	 *     (player=[Player|ID] varName=[IntVar|ID])
+	 *     (player=[Player|ID] varName=ID)
 	 * </pre>
 	 */
 	protected void sequence_LValue(ISerializationContext context, PlayerVarLValue semanticObject) {
@@ -547,7 +546,7 @@ public class GamesSemanticSequencer extends AbstractDelegatingSemanticSequencer 
 		}
 		SequenceFeeder feeder = createSequencerFeeder(context, semanticObject);
 		feeder.accept(grammarAccess.getLValueAccess().getPlayerPlayerIDTerminalRuleCall_1_1_0_1(), semanticObject.eGet(GamesPackage.Literals.PLAYER_VAR_LVALUE__PLAYER, false));
-		feeder.accept(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_1_3_0_1(), semanticObject.eGet(GamesPackage.Literals.PLAYER_VAR_LVALUE__VAR_NAME, false));
+		feeder.accept(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_1_3_0(), semanticObject.getVarName());
 		feeder.finish();
 	}
 	
@@ -558,7 +557,7 @@ public class GamesSemanticSequencer extends AbstractDelegatingSemanticSequencer 
 	 *     LValue returns VarLValue
 	 *
 	 * Constraint:
-	 *     varName=[IntVar|ID]
+	 *     varName=ID
 	 * </pre>
 	 */
 	protected void sequence_LValue(ISerializationContext context, VarLValue semanticObject) {
@@ -567,7 +566,7 @@ public class GamesSemanticSequencer extends AbstractDelegatingSemanticSequencer 
 				errorAcceptor.accept(diagnosticProvider.createFeatureValueMissing(semanticObject, GamesPackage.Literals.VAR_LVALUE__VAR_NAME));
 		}
 		SequenceFeeder feeder = createSequencerFeeder(context, semanticObject);
-		feeder.accept(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_2_1_0_1(), semanticObject.eGet(GamesPackage.Literals.VAR_LVALUE__VAR_NAME, false));
+		feeder.accept(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_2_1_0(), semanticObject.getVarName());
 		feeder.finish();
 	}
 	

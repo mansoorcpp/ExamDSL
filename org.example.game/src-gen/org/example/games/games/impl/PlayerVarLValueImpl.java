@@ -11,7 +11,6 @@ import org.eclipse.emf.ecore.InternalEObject;
 import org.eclipse.emf.ecore.impl.ENotificationImpl;
 
 import org.example.games.games.GamesPackage;
-import org.example.games.games.IntVar;
 import org.example.games.games.Player;
 import org.example.games.games.PlayerVarLValue;
 
@@ -42,14 +41,24 @@ public class PlayerVarLValueImpl extends LValueImpl implements PlayerVarLValue
   protected Player player;
 
   /**
-   * The cached value of the '{@link #getVarName() <em>Var Name</em>}' reference.
+   * The default value of the '{@link #getVarName() <em>Var Name</em>}' attribute.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
    * @see #getVarName()
    * @generated
    * @ordered
    */
-  protected IntVar varName;
+  protected static final String VAR_NAME_EDEFAULT = null;
+
+  /**
+   * The cached value of the '{@link #getVarName() <em>Var Name</em>}' attribute.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @see #getVarName()
+   * @generated
+   * @ordered
+   */
+  protected String varName = VAR_NAME_EDEFAULT;
 
   /**
    * <!-- begin-user-doc -->
@@ -123,27 +132,7 @@ public class PlayerVarLValueImpl extends LValueImpl implements PlayerVarLValue
    * @generated
    */
   @Override
-  public IntVar getVarName()
-  {
-    if (varName != null && varName.eIsProxy())
-    {
-      InternalEObject oldVarName = (InternalEObject)varName;
-      varName = (IntVar)eResolveProxy(oldVarName);
-      if (varName != oldVarName)
-      {
-        if (eNotificationRequired())
-          eNotify(new ENotificationImpl(this, Notification.RESOLVE, GamesPackage.PLAYER_VAR_LVALUE__VAR_NAME, oldVarName, varName));
-      }
-    }
-    return varName;
-  }
-
-  /**
-   * <!-- begin-user-doc -->
-   * <!-- end-user-doc -->
-   * @generated
-   */
-  public IntVar basicGetVarName()
+  public String getVarName()
   {
     return varName;
   }
@@ -154,9 +143,9 @@ public class PlayerVarLValueImpl extends LValueImpl implements PlayerVarLValue
    * @generated
    */
   @Override
-  public void setVarName(IntVar newVarName)
+  public void setVarName(String newVarName)
   {
-    IntVar oldVarName = varName;
+    String oldVarName = varName;
     varName = newVarName;
     if (eNotificationRequired())
       eNotify(new ENotificationImpl(this, Notification.SET, GamesPackage.PLAYER_VAR_LVALUE__VAR_NAME, oldVarName, varName));
@@ -176,8 +165,7 @@ public class PlayerVarLValueImpl extends LValueImpl implements PlayerVarLValue
         if (resolve) return getPlayer();
         return basicGetPlayer();
       case GamesPackage.PLAYER_VAR_LVALUE__VAR_NAME:
-        if (resolve) return getVarName();
-        return basicGetVarName();
+        return getVarName();
     }
     return super.eGet(featureID, resolve, coreType);
   }
@@ -196,7 +184,7 @@ public class PlayerVarLValueImpl extends LValueImpl implements PlayerVarLValue
         setPlayer((Player)newValue);
         return;
       case GamesPackage.PLAYER_VAR_LVALUE__VAR_NAME:
-        setVarName((IntVar)newValue);
+        setVarName((String)newValue);
         return;
     }
     super.eSet(featureID, newValue);
@@ -216,7 +204,7 @@ public class PlayerVarLValueImpl extends LValueImpl implements PlayerVarLValue
         setPlayer((Player)null);
         return;
       case GamesPackage.PLAYER_VAR_LVALUE__VAR_NAME:
-        setVarName((IntVar)null);
+        setVarName(VAR_NAME_EDEFAULT);
         return;
     }
     super.eUnset(featureID);
@@ -235,9 +223,26 @@ public class PlayerVarLValueImpl extends LValueImpl implements PlayerVarLValue
       case GamesPackage.PLAYER_VAR_LVALUE__PLAYER:
         return player != null;
       case GamesPackage.PLAYER_VAR_LVALUE__VAR_NAME:
-        return varName != null;
+        return VAR_NAME_EDEFAULT == null ? varName != null : !VAR_NAME_EDEFAULT.equals(varName);
     }
     return super.eIsSet(featureID);
+  }
+
+  /**
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @generated
+   */
+  @Override
+  public String toString()
+  {
+    if (eIsProxy()) return super.toString();
+
+    StringBuilder result = new StringBuilder(super.toString());
+    result.append(" (varName: ");
+    result.append(varName);
+    result.append(')');
+    return result.toString();
   }
 
 } //PlayerVarLValueImpl

@@ -23,25 +23,25 @@ package org.example.games.games;
 public interface VarLValue extends LValue
 {
   /**
-   * Returns the value of the '<em><b>Var Name</b></em>' reference.
+   * Returns the value of the '<em><b>Var Name</b></em>' attribute.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
-   * @return the value of the '<em>Var Name</em>' reference.
-   * @see #setVarName(IntVar)
+   * @return the value of the '<em>Var Name</em>' attribute.
+   * @see #setVarName(String)
    * @see org.example.games.games.GamesPackage#getVarLValue_VarName()
    * @model
    * @generated
    */
-  IntVar getVarName();
+  String getVarName();
 
   /**
-   * Sets the value of the '{@link org.example.games.games.VarLValue#getVarName <em>Var Name</em>}' reference.
+   * Sets the value of the '{@link org.example.games.games.VarLValue#getVarName <em>Var Name</em>}' attribute.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
-   * @param value the new value of the '<em>Var Name</em>' reference.
+   * @param value the new value of the '<em>Var Name</em>' attribute.
    * @see #getVarName()
    * @generated
    */
-  void setVarName(IntVar value);
+  void setVarName(String value);
 
 } // VarLValue

@@ -746,39 +746,33 @@ rule__TopLevel__Alternatives
 	}
 :
 	(
-		{ before(grammarAccess.getTopLevelAccess().getGameParserRuleCall_0()); }
-		ruleGame
-		{ after(grammarAccess.getTopLevelAccess().getGameParserRuleCall_0()); }
-	)
-	|
-	(
-		{ before(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_1()); }
+		{ before(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_0()); }
 		ruleRule
-		{ after(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_1()); }
+		{ after(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_0()); }
 	)
 	|
 	(
-		{ before(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_2()); }
+		{ before(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_1()); }
 		rulePlayer
-		{ after(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_2()); }
+		{ after(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_1()); }
 	)
 	|
 	(
-		{ before(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_3()); }
+		{ before(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_2()); }
 		ruleIntVar
-		{ after(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_3()); }
+		{ after(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_2()); }
 	)
 	|
 	(
-		{ before(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_4()); }
+		{ before(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_3()); }
 		ruleCondition
-		{ after(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_4()); }
+		{ after(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_3()); }
 	)
 	|
 	(
-		{ before(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_5()); }
+		{ before(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_4()); }
 		ruleDecision
-		{ after(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_5()); }
+		{ after(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_4()); }
 	)
 ;
 finally {
@@ -6625,13 +6619,9 @@ rule__LValue__VarNameAssignment_1_3
 	}
 :
 	(
-		{ before(grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_1_3_0()); }
-		(
-			{ before(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_1_3_0_1()); }
-			RULE_ID
-			{ after(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_1_3_0_1()); }
-		)
-		{ after(grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_1_3_0()); }
+		{ before(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_1_3_0()); }
+		RULE_ID
+		{ after(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_1_3_0()); }
 	)
 ;
 finally {
@@ -6644,13 +6634,9 @@ rule__LValue__VarNameAssignment_2_1
 	}
 :
 	(
-		{ before(grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_2_1_0()); }
-		(
-			{ before(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_2_1_0_1()); }
-			RULE_ID
-			{ after(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_2_1_0_1()); }
-		)
-		{ after(grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_2_1_0()); }
+		{ before(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_2_1_0()); }
+		RULE_ID
+		{ after(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_2_1_0()); }
 	)
 ;
 finally {

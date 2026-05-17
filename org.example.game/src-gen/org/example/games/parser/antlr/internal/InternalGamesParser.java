@@ -185,7 +185,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             loop1:
             do {
                 int alt1=2;
-                alt1 = dfa1.predict(input);
+                int LA1_0 = input.LA(1);
+
+                if ( (LA1_0==13||LA1_0==22||(LA1_0>=30 && LA1_0<=31)||(LA1_0>=57 && LA1_0<=59)) ) {
+                    alt1=1;
+                }
+
+
                 switch (alt1) {
             	case 1 :
             	    // InternalGames.g:81:4: (lv_elements_0_0= ruleTopLevel )
@@ -409,63 +415,56 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleTopLevel"
-    // InternalGames.g:167:1: ruleTopLevel returns [EObject current=null] : (this_Game_0= ruleGame | this_Rule_1= ruleRule | this_Player_2= rulePlayer | this_IntVar_3= ruleIntVar | this_Condition_4= ruleCondition | this_Decision_5= ruleDecision ) ;
+    // InternalGames.g:167:1: ruleTopLevel returns [EObject current=null] : (this_Rule_0= ruleRule | this_Player_1= rulePlayer | this_IntVar_2= ruleIntVar | this_Condition_3= ruleCondition | this_Decision_4= ruleDecision ) ;
     public final EObject ruleTopLevel() throws RecognitionException {
         EObject current = null;
 
-        EObject this_Game_0 = null;
+        EObject this_Rule_0 = null;
 
-        EObject this_Rule_1 = null;
+        EObject this_Player_1 = null;
 
-        EObject this_Player_2 = null;
+        EObject this_IntVar_2 = null;
 
-        EObject this_IntVar_3 = null;
+        EObject this_Condition_3 = null;
 
-        EObject this_Condition_4 = null;
-
-        EObject this_Decision_5 = null;
+        EObject this_Decision_4 = null;
 
 
 
         	enterRule();
 
         try {
-            // InternalGames.g:173:2: ( (this_Game_0= ruleGame | this_Rule_1= ruleRule | this_Player_2= rulePlayer | this_IntVar_3= ruleIntVar | this_Condition_4= ruleCondition | this_Decision_5= ruleDecision ) )
-            // InternalGames.g:174:2: (this_Game_0= ruleGame | this_Rule_1= ruleRule | this_Player_2= rulePlayer | this_IntVar_3= ruleIntVar | this_Condition_4= ruleCondition | this_Decision_5= ruleDecision )
+            // InternalGames.g:173:2: ( (this_Rule_0= ruleRule | this_Player_1= rulePlayer | this_IntVar_2= ruleIntVar | this_Condition_3= ruleCondition | this_Decision_4= ruleDecision ) )
+            // InternalGames.g:174:2: (this_Rule_0= ruleRule | this_Player_1= rulePlayer | this_IntVar_2= ruleIntVar | this_Condition_3= ruleCondition | this_Decision_4= ruleDecision )
             {
-            // InternalGames.g:174:2: (this_Game_0= ruleGame | this_Rule_1= ruleRule | this_Player_2= rulePlayer | this_IntVar_3= ruleIntVar | this_Condition_4= ruleCondition | this_Decision_5= ruleDecision )
-            int alt5=6;
+            // InternalGames.g:174:2: (this_Rule_0= ruleRule | this_Player_1= rulePlayer | this_IntVar_2= ruleIntVar | this_Condition_3= ruleCondition | this_Decision_4= ruleDecision )
+            int alt5=5;
             switch ( input.LA(1) ) {
-            case 11:
+            case 13:
                 {
                 alt5=1;
                 }
                 break;
-            case 13:
-                {
-                alt5=2;
-                }
-                break;
             case 22:
                 {
-                alt5=3;
+                alt5=2;
                 }
                 break;
             case 57:
             case 58:
             case 59:
                 {
-                alt5=4;
+                alt5=3;
                 }
                 break;
             case 30:
                 {
-                alt5=5;
+                alt5=4;
                 }
                 break;
             case 31:
                 {
-                alt5=6;
+                alt5=5;
                 }
                 break;
             default:
@@ -477,108 +476,90 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             switch (alt5) {
                 case 1 :
-                    // InternalGames.g:175:3: this_Game_0= ruleGame
+                    // InternalGames.g:175:3: this_Rule_0= ruleRule
                     {
 
-                    			newCompositeNode(grammarAccess.getTopLevelAccess().getGameParserRuleCall_0());
+                    			newCompositeNode(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_0());
                     		
                     pushFollow(FOLLOW_2);
-                    this_Game_0=ruleGame();
+                    this_Rule_0=ruleRule();
 
                     state._fsp--;
 
 
-                    			current = this_Game_0;
+                    			current = this_Rule_0;
                     			afterParserOrEnumRuleCall();
                     		
 
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:184:3: this_Rule_1= ruleRule
+                    // InternalGames.g:184:3: this_Player_1= rulePlayer
                     {
 
-                    			newCompositeNode(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_1());
+                    			newCompositeNode(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_1());
                     		
                     pushFollow(FOLLOW_2);
-                    this_Rule_1=ruleRule();
+                    this_Player_1=rulePlayer();
 
                     state._fsp--;
 
 
-                    			current = this_Rule_1;
+                    			current = this_Player_1;
                     			afterParserOrEnumRuleCall();
                     		
 
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:193:3: this_Player_2= rulePlayer
+                    // InternalGames.g:193:3: this_IntVar_2= ruleIntVar
                     {
 
-                    			newCompositeNode(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_2());
+                    			newCompositeNode(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_2());
                     		
                     pushFollow(FOLLOW_2);
-                    this_Player_2=rulePlayer();
+                    this_IntVar_2=ruleIntVar();
 
                     state._fsp--;
 
 
-                    			current = this_Player_2;
+                    			current = this_IntVar_2;
                     			afterParserOrEnumRuleCall();
                     		
 
                     }
                     break;
                 case 4 :
-                    // InternalGames.g:202:3: this_IntVar_3= ruleIntVar
+                    // InternalGames.g:202:3: this_Condition_3= ruleCondition
                     {
 
-                    			newCompositeNode(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_3());
+                    			newCompositeNode(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_3());
                     		
                     pushFollow(FOLLOW_2);
-                    this_IntVar_3=ruleIntVar();
+                    this_Condition_3=ruleCondition();
 
                     state._fsp--;
 
 
-                    			current = this_IntVar_3;
+                    			current = this_Condition_3;
                     			afterParserOrEnumRuleCall();
                     		
 
                     }
                     break;
                 case 5 :
-                    // InternalGames.g:211:3: this_Condition_4= ruleCondition
+                    // InternalGames.g:211:3: this_Decision_4= ruleDecision
                     {
 
-                    			newCompositeNode(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_4());
+                    			newCompositeNode(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_4());
                     		
                     pushFollow(FOLLOW_2);
-                    this_Condition_4=ruleCondition();
+                    this_Decision_4=ruleDecision();
 
                     state._fsp--;
 
 
-                    			current = this_Condition_4;
-                    			afterParserOrEnumRuleCall();
-                    		
-
-                    }
-                    break;
-                case 6 :
-                    // InternalGames.g:220:3: this_Decision_5= ruleDecision
-                    {
-
-                    			newCompositeNode(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_5());
-                    		
-                    pushFollow(FOLLOW_2);
-                    this_Decision_5=ruleDecision();
-
-                    state._fsp--;
-
-
-                    			current = this_Decision_5;
+                    			current = this_Decision_4;
                     			afterParserOrEnumRuleCall();
                     		
 
@@ -607,7 +588,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleGame"
-    // InternalGames.g:232:1: entryRuleGame returns [EObject current=null] : iv_ruleGame= ruleGame EOF ;
+    // InternalGames.g:223:1: entryRuleGame returns [EObject current=null] : iv_ruleGame= ruleGame EOF ;
     public final EObject entryRuleGame() throws RecognitionException {
         EObject current = null;
 
@@ -615,8 +596,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:232:45: (iv_ruleGame= ruleGame EOF )
-            // InternalGames.g:233:2: iv_ruleGame= ruleGame EOF
+            // InternalGames.g:223:45: (iv_ruleGame= ruleGame EOF )
+            // InternalGames.g:224:2: iv_ruleGame= ruleGame EOF
             {
              newCompositeNode(grammarAccess.getGameRule()); 
             pushFollow(FOLLOW_1);
@@ -643,7 +624,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleGame"
-    // InternalGames.g:239:1: ruleGame returns [EObject current=null] : (otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}' ) ;
+    // InternalGames.g:230:1: ruleGame returns [EObject current=null] : (otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}' ) ;
     public final EObject ruleGame() throws RecognitionException {
         EObject current = null;
 
@@ -670,21 +651,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:245:2: ( (otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}' ) )
-            // InternalGames.g:246:2: (otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}' )
+            // InternalGames.g:236:2: ( (otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}' ) )
+            // InternalGames.g:237:2: (otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}' )
             {
-            // InternalGames.g:246:2: (otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}' )
-            // InternalGames.g:247:3: otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}'
+            // InternalGames.g:237:2: (otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}' )
+            // InternalGames.g:238:3: otherlv_0= 'game' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'rule' otherlv_4= '{' ( (otherlv_5= RULE_ID ) ) otherlv_6= '}' otherlv_7= 'script' otherlv_8= '{' ( (otherlv_9= RULE_ID ) ) otherlv_10= '}' otherlv_11= 'Player1' ( (otherlv_12= RULE_ID ) ) otherlv_13= ';' otherlv_14= 'Player2' ( (otherlv_15= RULE_ID ) ) otherlv_16= ';' otherlv_17= '}'
             {
             otherlv_0=(Token)match(input,11,FOLLOW_6); 
 
             			newLeafNode(otherlv_0, grammarAccess.getGameAccess().getGameKeyword_0());
             		
-            // InternalGames.g:251:3: ( (lv_name_1_0= RULE_ID ) )
-            // InternalGames.g:252:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:242:3: ( (lv_name_1_0= RULE_ID ) )
+            // InternalGames.g:243:4: (lv_name_1_0= RULE_ID )
             {
-            // InternalGames.g:252:4: (lv_name_1_0= RULE_ID )
-            // InternalGames.g:253:5: lv_name_1_0= RULE_ID
+            // InternalGames.g:243:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:244:5: lv_name_1_0= RULE_ID
             {
             lv_name_1_0=(Token)match(input,RULE_ID,FOLLOW_7); 
 
@@ -718,11 +699,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_4, grammarAccess.getGameAccess().getLeftCurlyBracketKeyword_4());
             		
-            // InternalGames.g:281:3: ( (otherlv_5= RULE_ID ) )
-            // InternalGames.g:282:4: (otherlv_5= RULE_ID )
+            // InternalGames.g:272:3: ( (otherlv_5= RULE_ID ) )
+            // InternalGames.g:273:4: (otherlv_5= RULE_ID )
             {
-            // InternalGames.g:282:4: (otherlv_5= RULE_ID )
-            // InternalGames.g:283:5: otherlv_5= RULE_ID
+            // InternalGames.g:273:4: (otherlv_5= RULE_ID )
+            // InternalGames.g:274:5: otherlv_5= RULE_ID
             {
 
             					if (current==null) {
@@ -751,11 +732,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_8, grammarAccess.getGameAccess().getLeftCurlyBracketKeyword_8());
             		
-            // InternalGames.g:306:3: ( (otherlv_9= RULE_ID ) )
-            // InternalGames.g:307:4: (otherlv_9= RULE_ID )
+            // InternalGames.g:297:3: ( (otherlv_9= RULE_ID ) )
+            // InternalGames.g:298:4: (otherlv_9= RULE_ID )
             {
-            // InternalGames.g:307:4: (otherlv_9= RULE_ID )
-            // InternalGames.g:308:5: otherlv_9= RULE_ID
+            // InternalGames.g:298:4: (otherlv_9= RULE_ID )
+            // InternalGames.g:299:5: otherlv_9= RULE_ID
             {
 
             					if (current==null) {
@@ -780,11 +761,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_11, grammarAccess.getGameAccess().getPlayer1Keyword_11());
             		
-            // InternalGames.g:327:3: ( (otherlv_12= RULE_ID ) )
-            // InternalGames.g:328:4: (otherlv_12= RULE_ID )
+            // InternalGames.g:318:3: ( (otherlv_12= RULE_ID ) )
+            // InternalGames.g:319:4: (otherlv_12= RULE_ID )
             {
-            // InternalGames.g:328:4: (otherlv_12= RULE_ID )
-            // InternalGames.g:329:5: otherlv_12= RULE_ID
+            // InternalGames.g:319:4: (otherlv_12= RULE_ID )
+            // InternalGames.g:320:5: otherlv_12= RULE_ID
             {
 
             					if (current==null) {
@@ -809,11 +790,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_14, grammarAccess.getGameAccess().getPlayer2Keyword_14());
             		
-            // InternalGames.g:348:3: ( (otherlv_15= RULE_ID ) )
-            // InternalGames.g:349:4: (otherlv_15= RULE_ID )
+            // InternalGames.g:339:3: ( (otherlv_15= RULE_ID ) )
+            // InternalGames.g:340:4: (otherlv_15= RULE_ID )
             {
-            // InternalGames.g:349:4: (otherlv_15= RULE_ID )
-            // InternalGames.g:350:5: otherlv_15= RULE_ID
+            // InternalGames.g:340:4: (otherlv_15= RULE_ID )
+            // InternalGames.g:341:5: otherlv_15= RULE_ID
             {
 
             					if (current==null) {
@@ -861,7 +842,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleIntVar"
-    // InternalGames.g:373:1: entryRuleIntVar returns [EObject current=null] : iv_ruleIntVar= ruleIntVar EOF ;
+    // InternalGames.g:364:1: entryRuleIntVar returns [EObject current=null] : iv_ruleIntVar= ruleIntVar EOF ;
     public final EObject entryRuleIntVar() throws RecognitionException {
         EObject current = null;
 
@@ -869,8 +850,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:373:47: (iv_ruleIntVar= ruleIntVar EOF )
-            // InternalGames.g:374:2: iv_ruleIntVar= ruleIntVar EOF
+            // InternalGames.g:364:47: (iv_ruleIntVar= ruleIntVar EOF )
+            // InternalGames.g:365:2: iv_ruleIntVar= ruleIntVar EOF
             {
              newCompositeNode(grammarAccess.getIntVarRule()); 
             pushFollow(FOLLOW_1);
@@ -897,7 +878,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleIntVar"
-    // InternalGames.g:380:1: ruleIntVar returns [EObject current=null] : ( ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';' ) ;
+    // InternalGames.g:371:1: ruleIntVar returns [EObject current=null] : ( ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';' ) ;
     public final EObject ruleIntVar() throws RecognitionException {
         EObject current = null;
 
@@ -915,17 +896,17 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:386:2: ( ( ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';' ) )
-            // InternalGames.g:387:2: ( ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';' )
+            // InternalGames.g:377:2: ( ( ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';' ) )
+            // InternalGames.g:378:2: ( ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';' )
             {
-            // InternalGames.g:387:2: ( ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';' )
-            // InternalGames.g:388:3: ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';'
+            // InternalGames.g:378:2: ( ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';' )
+            // InternalGames.g:379:3: ( (lv_kind_0_0= ruleVarKind ) ) ( (lv_type_1_0= ruleType ) ) ( (lv_name_2_0= RULE_ID ) ) otherlv_3= '=' ( (lv_init_4_0= ruleExpression ) ) otherlv_5= ';'
             {
-            // InternalGames.g:388:3: ( (lv_kind_0_0= ruleVarKind ) )
-            // InternalGames.g:389:4: (lv_kind_0_0= ruleVarKind )
+            // InternalGames.g:379:3: ( (lv_kind_0_0= ruleVarKind ) )
+            // InternalGames.g:380:4: (lv_kind_0_0= ruleVarKind )
             {
-            // InternalGames.g:389:4: (lv_kind_0_0= ruleVarKind )
-            // InternalGames.g:390:5: lv_kind_0_0= ruleVarKind
+            // InternalGames.g:380:4: (lv_kind_0_0= ruleVarKind )
+            // InternalGames.g:381:5: lv_kind_0_0= ruleVarKind
             {
 
             					newCompositeNode(grammarAccess.getIntVarAccess().getKindVarKindEnumRuleCall_0_0());
@@ -952,11 +933,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:407:3: ( (lv_type_1_0= ruleType ) )
-            // InternalGames.g:408:4: (lv_type_1_0= ruleType )
+            // InternalGames.g:398:3: ( (lv_type_1_0= ruleType ) )
+            // InternalGames.g:399:4: (lv_type_1_0= ruleType )
             {
-            // InternalGames.g:408:4: (lv_type_1_0= ruleType )
-            // InternalGames.g:409:5: lv_type_1_0= ruleType
+            // InternalGames.g:399:4: (lv_type_1_0= ruleType )
+            // InternalGames.g:400:5: lv_type_1_0= ruleType
             {
 
             					newCompositeNode(grammarAccess.getIntVarAccess().getTypeTypeParserRuleCall_1_0());
@@ -983,11 +964,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:426:3: ( (lv_name_2_0= RULE_ID ) )
-            // InternalGames.g:427:4: (lv_name_2_0= RULE_ID )
+            // InternalGames.g:417:3: ( (lv_name_2_0= RULE_ID ) )
+            // InternalGames.g:418:4: (lv_name_2_0= RULE_ID )
             {
-            // InternalGames.g:427:4: (lv_name_2_0= RULE_ID )
-            // InternalGames.g:428:5: lv_name_2_0= RULE_ID
+            // InternalGames.g:418:4: (lv_name_2_0= RULE_ID )
+            // InternalGames.g:419:5: lv_name_2_0= RULE_ID
             {
             lv_name_2_0=(Token)match(input,RULE_ID,FOLLOW_15); 
 
@@ -1013,11 +994,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_3, grammarAccess.getIntVarAccess().getEqualsSignKeyword_3());
             		
-            // InternalGames.g:448:3: ( (lv_init_4_0= ruleExpression ) )
-            // InternalGames.g:449:4: (lv_init_4_0= ruleExpression )
+            // InternalGames.g:439:3: ( (lv_init_4_0= ruleExpression ) )
+            // InternalGames.g:440:4: (lv_init_4_0= ruleExpression )
             {
-            // InternalGames.g:449:4: (lv_init_4_0= ruleExpression )
-            // InternalGames.g:450:5: lv_init_4_0= ruleExpression
+            // InternalGames.g:440:4: (lv_init_4_0= ruleExpression )
+            // InternalGames.g:441:5: lv_init_4_0= ruleExpression
             {
 
             					newCompositeNode(grammarAccess.getIntVarAccess().getInitExpressionParserRuleCall_4_0());
@@ -1071,7 +1052,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleType"
-    // InternalGames.g:475:1: entryRuleType returns [EObject current=null] : iv_ruleType= ruleType EOF ;
+    // InternalGames.g:466:1: entryRuleType returns [EObject current=null] : iv_ruleType= ruleType EOF ;
     public final EObject entryRuleType() throws RecognitionException {
         EObject current = null;
 
@@ -1079,8 +1060,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:475:45: (iv_ruleType= ruleType EOF )
-            // InternalGames.g:476:2: iv_ruleType= ruleType EOF
+            // InternalGames.g:466:45: (iv_ruleType= ruleType EOF )
+            // InternalGames.g:467:2: iv_ruleType= ruleType EOF
             {
              newCompositeNode(grammarAccess.getTypeRule()); 
             pushFollow(FOLLOW_1);
@@ -1107,7 +1088,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleType"
-    // InternalGames.g:482:1: ruleType returns [EObject current=null] : ( ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) ) ) ;
+    // InternalGames.g:473:1: ruleType returns [EObject current=null] : ( ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) ) ) ;
     public final EObject ruleType() throws RecognitionException {
         EObject current = null;
 
@@ -1118,16 +1099,16 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:488:2: ( ( ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) ) ) )
-            // InternalGames.g:489:2: ( ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) ) )
+            // InternalGames.g:479:2: ( ( ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) ) ) )
+            // InternalGames.g:480:2: ( ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) ) )
             {
-            // InternalGames.g:489:2: ( ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) ) )
-            // InternalGames.g:490:3: ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) )
+            // InternalGames.g:480:2: ( ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) ) )
+            // InternalGames.g:481:3: ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) )
             {
-            // InternalGames.g:490:3: ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) )
-            // InternalGames.g:491:4: (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' )
+            // InternalGames.g:481:3: ( (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' ) )
+            // InternalGames.g:482:4: (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' )
             {
-            // InternalGames.g:491:4: (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' )
+            // InternalGames.g:482:4: (lv_name_0_1= 'int' | lv_name_0_2= 'boolean' )
             int alt6=2;
             int LA6_0 = input.LA(1);
 
@@ -1145,7 +1126,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             }
             switch (alt6) {
                 case 1 :
-                    // InternalGames.g:492:5: lv_name_0_1= 'int'
+                    // InternalGames.g:483:5: lv_name_0_1= 'int'
                     {
                     lv_name_0_1=(Token)match(input,20,FOLLOW_2); 
 
@@ -1161,7 +1142,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:503:5: lv_name_0_2= 'boolean'
+                    // InternalGames.g:494:5: lv_name_0_2= 'boolean'
                     {
                     lv_name_0_2=(Token)match(input,21,FOLLOW_2); 
 
@@ -1205,7 +1186,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleAssignment"
-    // InternalGames.g:519:1: entryRuleAssignment returns [EObject current=null] : iv_ruleAssignment= ruleAssignment EOF ;
+    // InternalGames.g:510:1: entryRuleAssignment returns [EObject current=null] : iv_ruleAssignment= ruleAssignment EOF ;
     public final EObject entryRuleAssignment() throws RecognitionException {
         EObject current = null;
 
@@ -1213,8 +1194,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:519:51: (iv_ruleAssignment= ruleAssignment EOF )
-            // InternalGames.g:520:2: iv_ruleAssignment= ruleAssignment EOF
+            // InternalGames.g:510:51: (iv_ruleAssignment= ruleAssignment EOF )
+            // InternalGames.g:511:2: iv_ruleAssignment= ruleAssignment EOF
             {
              newCompositeNode(grammarAccess.getAssignmentRule()); 
             pushFollow(FOLLOW_1);
@@ -1241,7 +1222,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleAssignment"
-    // InternalGames.g:526:1: ruleAssignment returns [EObject current=null] : ( ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';' ) ;
+    // InternalGames.g:517:1: ruleAssignment returns [EObject current=null] : ( ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';' ) ;
     public final EObject ruleAssignment() throws RecognitionException {
         EObject current = null;
 
@@ -1256,17 +1237,17 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:532:2: ( ( ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';' ) )
-            // InternalGames.g:533:2: ( ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';' )
+            // InternalGames.g:523:2: ( ( ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';' ) )
+            // InternalGames.g:524:2: ( ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';' )
             {
-            // InternalGames.g:533:2: ( ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';' )
-            // InternalGames.g:534:3: ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';'
+            // InternalGames.g:524:2: ( ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';' )
+            // InternalGames.g:525:3: ( (lv_target_0_0= ruleLValue ) ) otherlv_1= '=' ( (lv_expression_2_0= ruleExpression ) ) otherlv_3= ';'
             {
-            // InternalGames.g:534:3: ( (lv_target_0_0= ruleLValue ) )
-            // InternalGames.g:535:4: (lv_target_0_0= ruleLValue )
+            // InternalGames.g:525:3: ( (lv_target_0_0= ruleLValue ) )
+            // InternalGames.g:526:4: (lv_target_0_0= ruleLValue )
             {
-            // InternalGames.g:535:4: (lv_target_0_0= ruleLValue )
-            // InternalGames.g:536:5: lv_target_0_0= ruleLValue
+            // InternalGames.g:526:4: (lv_target_0_0= ruleLValue )
+            // InternalGames.g:527:5: lv_target_0_0= ruleLValue
             {
 
             					newCompositeNode(grammarAccess.getAssignmentAccess().getTargetLValueParserRuleCall_0_0());
@@ -1297,11 +1278,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_1, grammarAccess.getAssignmentAccess().getEqualsSignKeyword_1());
             		
-            // InternalGames.g:557:3: ( (lv_expression_2_0= ruleExpression ) )
-            // InternalGames.g:558:4: (lv_expression_2_0= ruleExpression )
+            // InternalGames.g:548:3: ( (lv_expression_2_0= ruleExpression ) )
+            // InternalGames.g:549:4: (lv_expression_2_0= ruleExpression )
             {
-            // InternalGames.g:558:4: (lv_expression_2_0= ruleExpression )
-            // InternalGames.g:559:5: lv_expression_2_0= ruleExpression
+            // InternalGames.g:549:4: (lv_expression_2_0= ruleExpression )
+            // InternalGames.g:550:5: lv_expression_2_0= ruleExpression
             {
 
             					newCompositeNode(grammarAccess.getAssignmentAccess().getExpressionExpressionParserRuleCall_2_0());
@@ -1355,7 +1336,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRulePlayer"
-    // InternalGames.g:584:1: entryRulePlayer returns [EObject current=null] : iv_rulePlayer= rulePlayer EOF ;
+    // InternalGames.g:575:1: entryRulePlayer returns [EObject current=null] : iv_rulePlayer= rulePlayer EOF ;
     public final EObject entryRulePlayer() throws RecognitionException {
         EObject current = null;
 
@@ -1363,8 +1344,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:584:47: (iv_rulePlayer= rulePlayer EOF )
-            // InternalGames.g:585:2: iv_rulePlayer= rulePlayer EOF
+            // InternalGames.g:575:47: (iv_rulePlayer= rulePlayer EOF )
+            // InternalGames.g:576:2: iv_rulePlayer= rulePlayer EOF
             {
              newCompositeNode(grammarAccess.getPlayerRule()); 
             pushFollow(FOLLOW_1);
@@ -1391,7 +1372,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "rulePlayer"
-    // InternalGames.g:591:1: rulePlayer returns [EObject current=null] : (otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}' ) ;
+    // InternalGames.g:582:1: rulePlayer returns [EObject current=null] : (otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}' ) ;
     public final EObject rulePlayer() throws RecognitionException {
         EObject current = null;
 
@@ -1422,21 +1403,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:597:2: ( (otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}' ) )
-            // InternalGames.g:598:2: (otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}' )
+            // InternalGames.g:588:2: ( (otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}' ) )
+            // InternalGames.g:589:2: (otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}' )
             {
-            // InternalGames.g:598:2: (otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}' )
-            // InternalGames.g:599:3: otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}'
+            // InternalGames.g:589:2: (otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}' )
+            // InternalGames.g:590:3: otherlv_0= 'player' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_vars_3_0= ruleIntVar ) )* otherlv_4= 'health' otherlv_5= '=' ( (lv_health_6_0= RULE_INT ) ) (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )? (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )? (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )? otherlv_18= '}'
             {
             otherlv_0=(Token)match(input,22,FOLLOW_6); 
 
             			newLeafNode(otherlv_0, grammarAccess.getPlayerAccess().getPlayerKeyword_0());
             		
-            // InternalGames.g:603:3: ( (lv_name_1_0= RULE_ID ) )
-            // InternalGames.g:604:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:594:3: ( (lv_name_1_0= RULE_ID ) )
+            // InternalGames.g:595:4: (lv_name_1_0= RULE_ID )
             {
-            // InternalGames.g:604:4: (lv_name_1_0= RULE_ID )
-            // InternalGames.g:605:5: lv_name_1_0= RULE_ID
+            // InternalGames.g:595:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:596:5: lv_name_1_0= RULE_ID
             {
             lv_name_1_0=(Token)match(input,RULE_ID,FOLLOW_7); 
 
@@ -1462,7 +1443,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_2, grammarAccess.getPlayerAccess().getLeftCurlyBracketKeyword_2());
             		
-            // InternalGames.g:625:3: ( (lv_vars_3_0= ruleIntVar ) )*
+            // InternalGames.g:616:3: ( (lv_vars_3_0= ruleIntVar ) )*
             loop7:
             do {
                 int alt7=2;
@@ -1475,10 +1456,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt7) {
             	case 1 :
-            	    // InternalGames.g:626:4: (lv_vars_3_0= ruleIntVar )
+            	    // InternalGames.g:617:4: (lv_vars_3_0= ruleIntVar )
             	    {
-            	    // InternalGames.g:626:4: (lv_vars_3_0= ruleIntVar )
-            	    // InternalGames.g:627:5: lv_vars_3_0= ruleIntVar
+            	    // InternalGames.g:617:4: (lv_vars_3_0= ruleIntVar )
+            	    // InternalGames.g:618:5: lv_vars_3_0= ruleIntVar
             	    {
 
             	    					newCompositeNode(grammarAccess.getPlayerAccess().getVarsIntVarParserRuleCall_3_0());
@@ -1519,11 +1500,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_5, grammarAccess.getPlayerAccess().getEqualsSignKeyword_5());
             		
-            // InternalGames.g:652:3: ( (lv_health_6_0= RULE_INT ) )
-            // InternalGames.g:653:4: (lv_health_6_0= RULE_INT )
+            // InternalGames.g:643:3: ( (lv_health_6_0= RULE_INT ) )
+            // InternalGames.g:644:4: (lv_health_6_0= RULE_INT )
             {
-            // InternalGames.g:653:4: (lv_health_6_0= RULE_INT )
-            // InternalGames.g:654:5: lv_health_6_0= RULE_INT
+            // InternalGames.g:644:4: (lv_health_6_0= RULE_INT )
+            // InternalGames.g:645:5: lv_health_6_0= RULE_INT
             {
             lv_health_6_0=(Token)match(input,RULE_INT,FOLLOW_19); 
 
@@ -1545,7 +1526,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:670:3: (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )?
+            // InternalGames.g:661:3: (otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) ) )?
             int alt8=2;
             int LA8_0 = input.LA(1);
 
@@ -1554,7 +1535,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             }
             switch (alt8) {
                 case 1 :
-                    // InternalGames.g:671:4: otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) )
+                    // InternalGames.g:662:4: otherlv_7= 'energy' otherlv_8= '=' ( (lv_totalGameEnergy_9_0= RULE_INT ) )
                     {
                     otherlv_7=(Token)match(input,24,FOLLOW_15); 
 
@@ -1564,11 +1545,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     				newLeafNode(otherlv_8, grammarAccess.getPlayerAccess().getEqualsSignKeyword_7_1());
                     			
-                    // InternalGames.g:679:4: ( (lv_totalGameEnergy_9_0= RULE_INT ) )
-                    // InternalGames.g:680:5: (lv_totalGameEnergy_9_0= RULE_INT )
+                    // InternalGames.g:670:4: ( (lv_totalGameEnergy_9_0= RULE_INT ) )
+                    // InternalGames.g:671:5: (lv_totalGameEnergy_9_0= RULE_INT )
                     {
-                    // InternalGames.g:680:5: (lv_totalGameEnergy_9_0= RULE_INT )
-                    // InternalGames.g:681:6: lv_totalGameEnergy_9_0= RULE_INT
+                    // InternalGames.g:671:5: (lv_totalGameEnergy_9_0= RULE_INT )
+                    // InternalGames.g:672:6: lv_totalGameEnergy_9_0= RULE_INT
                     {
                     lv_totalGameEnergy_9_0=(Token)match(input,RULE_INT,FOLLOW_20); 
 
@@ -1596,7 +1577,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:698:3: (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )?
+            // InternalGames.g:689:3: (otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}' )?
             int alt10=2;
             int LA10_0 = input.LA(1);
 
@@ -1605,7 +1586,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             }
             switch (alt10) {
                 case 1 :
-                    // InternalGames.g:699:4: otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}'
+                    // InternalGames.g:690:4: otherlv_10= 'resources' otherlv_11= '{' ( (lv_resources_12_0= ruleIntVar ) )* otherlv_13= '}'
                     {
                     otherlv_10=(Token)match(input,25,FOLLOW_7); 
 
@@ -1615,7 +1596,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     				newLeafNode(otherlv_11, grammarAccess.getPlayerAccess().getLeftCurlyBracketKeyword_8_1());
                     			
-                    // InternalGames.g:707:4: ( (lv_resources_12_0= ruleIntVar ) )*
+                    // InternalGames.g:698:4: ( (lv_resources_12_0= ruleIntVar ) )*
                     loop9:
                     do {
                         int alt9=2;
@@ -1628,10 +1609,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                         switch (alt9) {
                     	case 1 :
-                    	    // InternalGames.g:708:5: (lv_resources_12_0= ruleIntVar )
+                    	    // InternalGames.g:699:5: (lv_resources_12_0= ruleIntVar )
                     	    {
-                    	    // InternalGames.g:708:5: (lv_resources_12_0= ruleIntVar )
-                    	    // InternalGames.g:709:6: lv_resources_12_0= ruleIntVar
+                    	    // InternalGames.g:699:5: (lv_resources_12_0= ruleIntVar )
+                    	    // InternalGames.g:700:6: lv_resources_12_0= ruleIntVar
                     	    {
 
                     	    						newCompositeNode(grammarAccess.getPlayerAccess().getResourcesIntVarParserRuleCall_8_2_0());
@@ -1674,7 +1655,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:731:3: (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )?
+            // InternalGames.g:722:3: (otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}' )?
             int alt12=2;
             int LA12_0 = input.LA(1);
 
@@ -1683,7 +1664,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             }
             switch (alt12) {
                 case 1 :
-                    // InternalGames.g:732:4: otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}'
+                    // InternalGames.g:723:4: otherlv_14= 'military' otherlv_15= '{' ( (lv_militaryResources_16_0= ruleIntVar ) )* otherlv_17= '}'
                     {
                     otherlv_14=(Token)match(input,26,FOLLOW_7); 
 
@@ -1693,7 +1674,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     				newLeafNode(otherlv_15, grammarAccess.getPlayerAccess().getLeftCurlyBracketKeyword_9_1());
                     			
-                    // InternalGames.g:740:4: ( (lv_militaryResources_16_0= ruleIntVar ) )*
+                    // InternalGames.g:731:4: ( (lv_militaryResources_16_0= ruleIntVar ) )*
                     loop11:
                     do {
                         int alt11=2;
@@ -1706,10 +1687,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                         switch (alt11) {
                     	case 1 :
-                    	    // InternalGames.g:741:5: (lv_militaryResources_16_0= ruleIntVar )
+                    	    // InternalGames.g:732:5: (lv_militaryResources_16_0= ruleIntVar )
                     	    {
-                    	    // InternalGames.g:741:5: (lv_militaryResources_16_0= ruleIntVar )
-                    	    // InternalGames.g:742:6: lv_militaryResources_16_0= ruleIntVar
+                    	    // InternalGames.g:732:5: (lv_militaryResources_16_0= ruleIntVar )
+                    	    // InternalGames.g:733:6: lv_militaryResources_16_0= ruleIntVar
                     	    {
 
                     	    						newCompositeNode(grammarAccess.getPlayerAccess().getMilitaryResourcesIntVarParserRuleCall_9_2_0());
@@ -1779,7 +1760,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleRule"
-    // InternalGames.g:772:1: entryRuleRule returns [EObject current=null] : iv_ruleRule= ruleRule EOF ;
+    // InternalGames.g:763:1: entryRuleRule returns [EObject current=null] : iv_ruleRule= ruleRule EOF ;
     public final EObject entryRuleRule() throws RecognitionException {
         EObject current = null;
 
@@ -1787,8 +1768,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:772:45: (iv_ruleRule= ruleRule EOF )
-            // InternalGames.g:773:2: iv_ruleRule= ruleRule EOF
+            // InternalGames.g:763:45: (iv_ruleRule= ruleRule EOF )
+            // InternalGames.g:764:2: iv_ruleRule= ruleRule EOF
             {
              newCompositeNode(grammarAccess.getRuleRule()); 
             pushFollow(FOLLOW_1);
@@ -1815,7 +1796,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleRule"
-    // InternalGames.g:779:1: ruleRule returns [EObject current=null] : (otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}' ) ;
+    // InternalGames.g:770:1: ruleRule returns [EObject current=null] : (otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}' ) ;
     public final EObject ruleRule() throws RecognitionException {
         EObject current = null;
 
@@ -1834,21 +1815,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:785:2: ( (otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}' ) )
-            // InternalGames.g:786:2: (otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}' )
+            // InternalGames.g:776:2: ( (otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}' ) )
+            // InternalGames.g:777:2: (otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}' )
             {
-            // InternalGames.g:786:2: (otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}' )
-            // InternalGames.g:787:3: otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}'
+            // InternalGames.g:777:2: (otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}' )
+            // InternalGames.g:778:3: otherlv_0= 'rule' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' otherlv_3= 'win' otherlv_4= ':' ( (otherlv_5= RULE_ID ) ) otherlv_6= 'lose' otherlv_7= ':' ( (otherlv_8= RULE_ID ) ) otherlv_9= '}'
             {
             otherlv_0=(Token)match(input,13,FOLLOW_6); 
 
             			newLeafNode(otherlv_0, grammarAccess.getRuleAccess().getRuleKeyword_0());
             		
-            // InternalGames.g:791:3: ( (lv_name_1_0= RULE_ID ) )
-            // InternalGames.g:792:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:782:3: ( (lv_name_1_0= RULE_ID ) )
+            // InternalGames.g:783:4: (lv_name_1_0= RULE_ID )
             {
-            // InternalGames.g:792:4: (lv_name_1_0= RULE_ID )
-            // InternalGames.g:793:5: lv_name_1_0= RULE_ID
+            // InternalGames.g:783:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:784:5: lv_name_1_0= RULE_ID
             {
             lv_name_1_0=(Token)match(input,RULE_ID,FOLLOW_7); 
 
@@ -1882,11 +1863,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_4, grammarAccess.getRuleAccess().getColonKeyword_4());
             		
-            // InternalGames.g:821:3: ( (otherlv_5= RULE_ID ) )
-            // InternalGames.g:822:4: (otherlv_5= RULE_ID )
+            // InternalGames.g:812:3: ( (otherlv_5= RULE_ID ) )
+            // InternalGames.g:813:4: (otherlv_5= RULE_ID )
             {
-            // InternalGames.g:822:4: (otherlv_5= RULE_ID )
-            // InternalGames.g:823:5: otherlv_5= RULE_ID
+            // InternalGames.g:813:4: (otherlv_5= RULE_ID )
+            // InternalGames.g:814:5: otherlv_5= RULE_ID
             {
 
             					if (current==null) {
@@ -1911,11 +1892,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_7, grammarAccess.getRuleAccess().getColonKeyword_7());
             		
-            // InternalGames.g:842:3: ( (otherlv_8= RULE_ID ) )
-            // InternalGames.g:843:4: (otherlv_8= RULE_ID )
+            // InternalGames.g:833:3: ( (otherlv_8= RULE_ID ) )
+            // InternalGames.g:834:4: (otherlv_8= RULE_ID )
             {
-            // InternalGames.g:843:4: (otherlv_8= RULE_ID )
-            // InternalGames.g:844:5: otherlv_8= RULE_ID
+            // InternalGames.g:834:4: (otherlv_8= RULE_ID )
+            // InternalGames.g:835:5: otherlv_8= RULE_ID
             {
 
             					if (current==null) {
@@ -1959,7 +1940,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleCondition"
-    // InternalGames.g:863:1: entryRuleCondition returns [EObject current=null] : iv_ruleCondition= ruleCondition EOF ;
+    // InternalGames.g:854:1: entryRuleCondition returns [EObject current=null] : iv_ruleCondition= ruleCondition EOF ;
     public final EObject entryRuleCondition() throws RecognitionException {
         EObject current = null;
 
@@ -1967,8 +1948,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:863:50: (iv_ruleCondition= ruleCondition EOF )
-            // InternalGames.g:864:2: iv_ruleCondition= ruleCondition EOF
+            // InternalGames.g:854:50: (iv_ruleCondition= ruleCondition EOF )
+            // InternalGames.g:855:2: iv_ruleCondition= ruleCondition EOF
             {
              newCompositeNode(grammarAccess.getConditionRule()); 
             pushFollow(FOLLOW_1);
@@ -1995,7 +1976,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleCondition"
-    // InternalGames.g:870:1: ruleCondition returns [EObject current=null] : (otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';' ) ;
+    // InternalGames.g:861:1: ruleCondition returns [EObject current=null] : (otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';' ) ;
     public final EObject ruleCondition() throws RecognitionException {
         EObject current = null;
 
@@ -2009,21 +1990,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:876:2: ( (otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';' ) )
-            // InternalGames.g:877:2: (otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';' )
+            // InternalGames.g:867:2: ( (otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';' ) )
+            // InternalGames.g:868:2: (otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';' )
             {
-            // InternalGames.g:877:2: (otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';' )
-            // InternalGames.g:878:3: otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';'
+            // InternalGames.g:868:2: (otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';' )
+            // InternalGames.g:869:3: otherlv_0= 'condition' ( (lv_name_1_0= RULE_ID ) ) ( (lv_boolexp_2_0= ruleExpression ) ) otherlv_3= ';'
             {
             otherlv_0=(Token)match(input,30,FOLLOW_6); 
 
             			newLeafNode(otherlv_0, grammarAccess.getConditionAccess().getConditionKeyword_0());
             		
-            // InternalGames.g:882:3: ( (lv_name_1_0= RULE_ID ) )
-            // InternalGames.g:883:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:873:3: ( (lv_name_1_0= RULE_ID ) )
+            // InternalGames.g:874:4: (lv_name_1_0= RULE_ID )
             {
-            // InternalGames.g:883:4: (lv_name_1_0= RULE_ID )
-            // InternalGames.g:884:5: lv_name_1_0= RULE_ID
+            // InternalGames.g:874:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:875:5: lv_name_1_0= RULE_ID
             {
             lv_name_1_0=(Token)match(input,RULE_ID,FOLLOW_16); 
 
@@ -2045,11 +2026,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:900:3: ( (lv_boolexp_2_0= ruleExpression ) )
-            // InternalGames.g:901:4: (lv_boolexp_2_0= ruleExpression )
+            // InternalGames.g:891:3: ( (lv_boolexp_2_0= ruleExpression ) )
+            // InternalGames.g:892:4: (lv_boolexp_2_0= ruleExpression )
             {
-            // InternalGames.g:901:4: (lv_boolexp_2_0= ruleExpression )
-            // InternalGames.g:902:5: lv_boolexp_2_0= ruleExpression
+            // InternalGames.g:892:4: (lv_boolexp_2_0= ruleExpression )
+            // InternalGames.g:893:5: lv_boolexp_2_0= ruleExpression
             {
 
             					newCompositeNode(grammarAccess.getConditionAccess().getBoolexpExpressionParserRuleCall_2_0());
@@ -2103,7 +2084,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleDecision"
-    // InternalGames.g:927:1: entryRuleDecision returns [EObject current=null] : iv_ruleDecision= ruleDecision EOF ;
+    // InternalGames.g:918:1: entryRuleDecision returns [EObject current=null] : iv_ruleDecision= ruleDecision EOF ;
     public final EObject entryRuleDecision() throws RecognitionException {
         EObject current = null;
 
@@ -2111,8 +2092,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:927:49: (iv_ruleDecision= ruleDecision EOF )
-            // InternalGames.g:928:2: iv_ruleDecision= ruleDecision EOF
+            // InternalGames.g:918:49: (iv_ruleDecision= ruleDecision EOF )
+            // InternalGames.g:919:2: iv_ruleDecision= ruleDecision EOF
             {
              newCompositeNode(grammarAccess.getDecisionRule()); 
             pushFollow(FOLLOW_1);
@@ -2139,7 +2120,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleDecision"
-    // InternalGames.g:934:1: ruleDecision returns [EObject current=null] : (otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )? ) ;
+    // InternalGames.g:925:1: ruleDecision returns [EObject current=null] : (otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )? ) ;
     public final EObject ruleDecision() throws RecognitionException {
         EObject current = null;
 
@@ -2162,21 +2143,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:940:2: ( (otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )? ) )
-            // InternalGames.g:941:2: (otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )? )
+            // InternalGames.g:931:2: ( (otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )? ) )
+            // InternalGames.g:932:2: (otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )? )
             {
-            // InternalGames.g:941:2: (otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )? )
-            // InternalGames.g:942:3: otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )?
+            // InternalGames.g:932:2: (otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )? )
+            // InternalGames.g:933:3: otherlv_0= 'decision' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '(' ( (otherlv_3= RULE_ID ) ) otherlv_4= ',' ( (otherlv_5= RULE_ID ) ) otherlv_6= ')' ( (lv_body_7_0= ruleBlock ) ) (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )?
             {
             otherlv_0=(Token)match(input,31,FOLLOW_6); 
 
             			newLeafNode(otherlv_0, grammarAccess.getDecisionAccess().getDecisionKeyword_0());
             		
-            // InternalGames.g:946:3: ( (lv_name_1_0= RULE_ID ) )
-            // InternalGames.g:947:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:937:3: ( (lv_name_1_0= RULE_ID ) )
+            // InternalGames.g:938:4: (lv_name_1_0= RULE_ID )
             {
-            // InternalGames.g:947:4: (lv_name_1_0= RULE_ID )
-            // InternalGames.g:948:5: lv_name_1_0= RULE_ID
+            // InternalGames.g:938:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:939:5: lv_name_1_0= RULE_ID
             {
             lv_name_1_0=(Token)match(input,RULE_ID,FOLLOW_26); 
 
@@ -2202,11 +2183,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_2, grammarAccess.getDecisionAccess().getLeftParenthesisKeyword_2());
             		
-            // InternalGames.g:968:3: ( (otherlv_3= RULE_ID ) )
-            // InternalGames.g:969:4: (otherlv_3= RULE_ID )
+            // InternalGames.g:959:3: ( (otherlv_3= RULE_ID ) )
+            // InternalGames.g:960:4: (otherlv_3= RULE_ID )
             {
-            // InternalGames.g:969:4: (otherlv_3= RULE_ID )
-            // InternalGames.g:970:5: otherlv_3= RULE_ID
+            // InternalGames.g:960:4: (otherlv_3= RULE_ID )
+            // InternalGames.g:961:5: otherlv_3= RULE_ID
             {
 
             					if (current==null) {
@@ -2227,11 +2208,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_4, grammarAccess.getDecisionAccess().getCommaKeyword_4());
             		
-            // InternalGames.g:985:3: ( (otherlv_5= RULE_ID ) )
-            // InternalGames.g:986:4: (otherlv_5= RULE_ID )
+            // InternalGames.g:976:3: ( (otherlv_5= RULE_ID ) )
+            // InternalGames.g:977:4: (otherlv_5= RULE_ID )
             {
-            // InternalGames.g:986:4: (otherlv_5= RULE_ID )
-            // InternalGames.g:987:5: otherlv_5= RULE_ID
+            // InternalGames.g:977:4: (otherlv_5= RULE_ID )
+            // InternalGames.g:978:5: otherlv_5= RULE_ID
             {
 
             					if (current==null) {
@@ -2252,11 +2233,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_6, grammarAccess.getDecisionAccess().getRightParenthesisKeyword_6());
             		
-            // InternalGames.g:1002:3: ( (lv_body_7_0= ruleBlock ) )
-            // InternalGames.g:1003:4: (lv_body_7_0= ruleBlock )
+            // InternalGames.g:993:3: ( (lv_body_7_0= ruleBlock ) )
+            // InternalGames.g:994:4: (lv_body_7_0= ruleBlock )
             {
-            // InternalGames.g:1003:4: (lv_body_7_0= ruleBlock )
-            // InternalGames.g:1004:5: lv_body_7_0= ruleBlock
+            // InternalGames.g:994:4: (lv_body_7_0= ruleBlock )
+            // InternalGames.g:995:5: lv_body_7_0= ruleBlock
             {
 
             					newCompositeNode(grammarAccess.getDecisionAccess().getBodyBlockParserRuleCall_7_0());
@@ -2283,7 +2264,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:1021:3: (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )?
+            // InternalGames.g:1012:3: (otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}' )?
             int alt13=2;
             int LA13_0 = input.LA(1);
 
@@ -2292,7 +2273,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             }
             switch (alt13) {
                 case 1 :
-                    // InternalGames.g:1022:4: otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}'
+                    // InternalGames.g:1013:4: otherlv_8= '{' otherlv_9= 'Energy_Cost' otherlv_10= '=' ( (lv_desECost_11_0= RULE_INT ) ) otherlv_12= '}'
                     {
                     otherlv_8=(Token)match(input,12,FOLLOW_30); 
 
@@ -2306,11 +2287,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     				newLeafNode(otherlv_10, grammarAccess.getDecisionAccess().getEqualsSignKeyword_8_2());
                     			
-                    // InternalGames.g:1034:4: ( (lv_desECost_11_0= RULE_INT ) )
-                    // InternalGames.g:1035:5: (lv_desECost_11_0= RULE_INT )
+                    // InternalGames.g:1025:4: ( (lv_desECost_11_0= RULE_INT ) )
+                    // InternalGames.g:1026:5: (lv_desECost_11_0= RULE_INT )
                     {
-                    // InternalGames.g:1035:5: (lv_desECost_11_0= RULE_INT )
-                    // InternalGames.g:1036:6: lv_desECost_11_0= RULE_INT
+                    // InternalGames.g:1026:5: (lv_desECost_11_0= RULE_INT )
+                    // InternalGames.g:1027:6: lv_desECost_11_0= RULE_INT
                     {
                     lv_desECost_11_0=(Token)match(input,RULE_INT,FOLLOW_9); 
 
@@ -2365,7 +2346,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleActionOwner"
-    // InternalGames.g:1061:1: entryRuleActionOwner returns [EObject current=null] : iv_ruleActionOwner= ruleActionOwner EOF ;
+    // InternalGames.g:1052:1: entryRuleActionOwner returns [EObject current=null] : iv_ruleActionOwner= ruleActionOwner EOF ;
     public final EObject entryRuleActionOwner() throws RecognitionException {
         EObject current = null;
 
@@ -2373,8 +2354,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1061:52: (iv_ruleActionOwner= ruleActionOwner EOF )
-            // InternalGames.g:1062:2: iv_ruleActionOwner= ruleActionOwner EOF
+            // InternalGames.g:1052:52: (iv_ruleActionOwner= ruleActionOwner EOF )
+            // InternalGames.g:1053:2: iv_ruleActionOwner= ruleActionOwner EOF
             {
              newCompositeNode(grammarAccess.getActionOwnerRule()); 
             pushFollow(FOLLOW_1);
@@ -2401,7 +2382,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleActionOwner"
-    // InternalGames.g:1068:1: ruleActionOwner returns [EObject current=null] : (otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) ) ) ;
+    // InternalGames.g:1059:1: ruleActionOwner returns [EObject current=null] : (otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) ) ) ;
     public final EObject ruleActionOwner() throws RecognitionException {
         EObject current = null;
 
@@ -2415,21 +2396,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1074:2: ( (otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) ) ) )
-            // InternalGames.g:1075:2: (otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) ) )
+            // InternalGames.g:1065:2: ( (otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) ) ) )
+            // InternalGames.g:1066:2: (otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) ) )
             {
-            // InternalGames.g:1075:2: (otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) ) )
-            // InternalGames.g:1076:3: otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) )
+            // InternalGames.g:1066:2: (otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) ) )
+            // InternalGames.g:1067:3: otherlv_0= 'player' ( (otherlv_1= RULE_ID ) ) otherlv_2= 'owns' otherlv_3= 'decision' ( (otherlv_4= RULE_ID ) )
             {
             otherlv_0=(Token)match(input,22,FOLLOW_6); 
 
             			newLeafNode(otherlv_0, grammarAccess.getActionOwnerAccess().getPlayerKeyword_0());
             		
-            // InternalGames.g:1080:3: ( (otherlv_1= RULE_ID ) )
-            // InternalGames.g:1081:4: (otherlv_1= RULE_ID )
+            // InternalGames.g:1071:3: ( (otherlv_1= RULE_ID ) )
+            // InternalGames.g:1072:4: (otherlv_1= RULE_ID )
             {
-            // InternalGames.g:1081:4: (otherlv_1= RULE_ID )
-            // InternalGames.g:1082:5: otherlv_1= RULE_ID
+            // InternalGames.g:1072:4: (otherlv_1= RULE_ID )
+            // InternalGames.g:1073:5: otherlv_1= RULE_ID
             {
 
             					if (current==null) {
@@ -2454,11 +2435,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_3, grammarAccess.getActionOwnerAccess().getDecisionKeyword_3());
             		
-            // InternalGames.g:1101:3: ( (otherlv_4= RULE_ID ) )
-            // InternalGames.g:1102:4: (otherlv_4= RULE_ID )
+            // InternalGames.g:1092:3: ( (otherlv_4= RULE_ID ) )
+            // InternalGames.g:1093:4: (otherlv_4= RULE_ID )
             {
-            // InternalGames.g:1102:4: (otherlv_4= RULE_ID )
-            // InternalGames.g:1103:5: otherlv_4= RULE_ID
+            // InternalGames.g:1093:4: (otherlv_4= RULE_ID )
+            // InternalGames.g:1094:5: otherlv_4= RULE_ID
             {
 
             					if (current==null) {
@@ -2498,7 +2479,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleActionList"
-    // InternalGames.g:1118:1: entryRuleActionList returns [EObject current=null] : iv_ruleActionList= ruleActionList EOF ;
+    // InternalGames.g:1109:1: entryRuleActionList returns [EObject current=null] : iv_ruleActionList= ruleActionList EOF ;
     public final EObject entryRuleActionList() throws RecognitionException {
         EObject current = null;
 
@@ -2506,8 +2487,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1118:51: (iv_ruleActionList= ruleActionList EOF )
-            // InternalGames.g:1119:2: iv_ruleActionList= ruleActionList EOF
+            // InternalGames.g:1109:51: (iv_ruleActionList= ruleActionList EOF )
+            // InternalGames.g:1110:2: iv_ruleActionList= ruleActionList EOF
             {
              newCompositeNode(grammarAccess.getActionListRule()); 
             pushFollow(FOLLOW_1);
@@ -2534,7 +2515,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleActionList"
-    // InternalGames.g:1125:1: ruleActionList returns [EObject current=null] : (otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}' ) ;
+    // InternalGames.g:1116:1: ruleActionList returns [EObject current=null] : (otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}' ) ;
     public final EObject ruleActionList() throws RecognitionException {
         EObject current = null;
 
@@ -2548,11 +2529,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1131:2: ( (otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}' ) )
-            // InternalGames.g:1132:2: (otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}' )
+            // InternalGames.g:1122:2: ( (otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}' ) )
+            // InternalGames.g:1123:2: (otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}' )
             {
-            // InternalGames.g:1132:2: (otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}' )
-            // InternalGames.g:1133:3: otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}'
+            // InternalGames.g:1123:2: (otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}' )
+            // InternalGames.g:1124:3: otherlv_0= 'actions' otherlv_1= '{' ( (lv_actions_2_0= ruleActionOwner ) )* otherlv_3= '}'
             {
             otherlv_0=(Token)match(input,37,FOLLOW_7); 
 
@@ -2562,7 +2543,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_1, grammarAccess.getActionListAccess().getLeftCurlyBracketKeyword_1());
             		
-            // InternalGames.g:1141:3: ( (lv_actions_2_0= ruleActionOwner ) )*
+            // InternalGames.g:1132:3: ( (lv_actions_2_0= ruleActionOwner ) )*
             loop14:
             do {
                 int alt14=2;
@@ -2575,10 +2556,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt14) {
             	case 1 :
-            	    // InternalGames.g:1142:4: (lv_actions_2_0= ruleActionOwner )
+            	    // InternalGames.g:1133:4: (lv_actions_2_0= ruleActionOwner )
             	    {
-            	    // InternalGames.g:1142:4: (lv_actions_2_0= ruleActionOwner )
-            	    // InternalGames.g:1143:5: lv_actions_2_0= ruleActionOwner
+            	    // InternalGames.g:1133:4: (lv_actions_2_0= ruleActionOwner )
+            	    // InternalGames.g:1134:5: lv_actions_2_0= ruleActionOwner
             	    {
 
             	    					newCompositeNode(grammarAccess.getActionListAccess().getActionsActionOwnerParserRuleCall_2_0());
@@ -2638,7 +2619,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleBlock"
-    // InternalGames.g:1168:1: entryRuleBlock returns [EObject current=null] : iv_ruleBlock= ruleBlock EOF ;
+    // InternalGames.g:1159:1: entryRuleBlock returns [EObject current=null] : iv_ruleBlock= ruleBlock EOF ;
     public final EObject entryRuleBlock() throws RecognitionException {
         EObject current = null;
 
@@ -2646,8 +2627,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1168:46: (iv_ruleBlock= ruleBlock EOF )
-            // InternalGames.g:1169:2: iv_ruleBlock= ruleBlock EOF
+            // InternalGames.g:1159:46: (iv_ruleBlock= ruleBlock EOF )
+            // InternalGames.g:1160:2: iv_ruleBlock= ruleBlock EOF
             {
              newCompositeNode(grammarAccess.getBlockRule()); 
             pushFollow(FOLLOW_1);
@@ -2674,7 +2655,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleBlock"
-    // InternalGames.g:1175:1: ruleBlock returns [EObject current=null] : (otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}' ) ;
+    // InternalGames.g:1166:1: ruleBlock returns [EObject current=null] : (otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}' ) ;
     public final EObject ruleBlock() throws RecognitionException {
         EObject current = null;
 
@@ -2687,17 +2668,17 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1181:2: ( (otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}' ) )
-            // InternalGames.g:1182:2: (otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}' )
+            // InternalGames.g:1172:2: ( (otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}' ) )
+            // InternalGames.g:1173:2: (otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}' )
             {
-            // InternalGames.g:1182:2: (otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}' )
-            // InternalGames.g:1183:3: otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}'
+            // InternalGames.g:1173:2: (otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}' )
+            // InternalGames.g:1174:3: otherlv_0= '{' ( (lv_statements_1_0= ruleStatement ) )* otherlv_2= '}'
             {
             otherlv_0=(Token)match(input,12,FOLLOW_34); 
 
             			newLeafNode(otherlv_0, grammarAccess.getBlockAccess().getLeftCurlyBracketKeyword_0());
             		
-            // InternalGames.g:1187:3: ( (lv_statements_1_0= ruleStatement ) )*
+            // InternalGames.g:1178:3: ( (lv_statements_1_0= ruleStatement ) )*
             loop15:
             do {
                 int alt15=2;
@@ -2710,10 +2691,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt15) {
             	case 1 :
-            	    // InternalGames.g:1188:4: (lv_statements_1_0= ruleStatement )
+            	    // InternalGames.g:1179:4: (lv_statements_1_0= ruleStatement )
             	    {
-            	    // InternalGames.g:1188:4: (lv_statements_1_0= ruleStatement )
-            	    // InternalGames.g:1189:5: lv_statements_1_0= ruleStatement
+            	    // InternalGames.g:1179:4: (lv_statements_1_0= ruleStatement )
+            	    // InternalGames.g:1180:5: lv_statements_1_0= ruleStatement
             	    {
 
             	    					newCompositeNode(grammarAccess.getBlockAccess().getStatementsStatementParserRuleCall_1_0());
@@ -2773,7 +2754,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleExpressionStmt"
-    // InternalGames.g:1214:1: entryRuleExpressionStmt returns [EObject current=null] : iv_ruleExpressionStmt= ruleExpressionStmt EOF ;
+    // InternalGames.g:1205:1: entryRuleExpressionStmt returns [EObject current=null] : iv_ruleExpressionStmt= ruleExpressionStmt EOF ;
     public final EObject entryRuleExpressionStmt() throws RecognitionException {
         EObject current = null;
 
@@ -2781,8 +2762,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1214:55: (iv_ruleExpressionStmt= ruleExpressionStmt EOF )
-            // InternalGames.g:1215:2: iv_ruleExpressionStmt= ruleExpressionStmt EOF
+            // InternalGames.g:1205:55: (iv_ruleExpressionStmt= ruleExpressionStmt EOF )
+            // InternalGames.g:1206:2: iv_ruleExpressionStmt= ruleExpressionStmt EOF
             {
              newCompositeNode(grammarAccess.getExpressionStmtRule()); 
             pushFollow(FOLLOW_1);
@@ -2809,7 +2790,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleExpressionStmt"
-    // InternalGames.g:1221:1: ruleExpressionStmt returns [EObject current=null] : ( ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';' ) ;
+    // InternalGames.g:1212:1: ruleExpressionStmt returns [EObject current=null] : ( ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';' ) ;
     public final EObject ruleExpressionStmt() throws RecognitionException {
         EObject current = null;
 
@@ -2821,17 +2802,17 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1227:2: ( ( ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';' ) )
-            // InternalGames.g:1228:2: ( ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';' )
+            // InternalGames.g:1218:2: ( ( ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';' ) )
+            // InternalGames.g:1219:2: ( ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';' )
             {
-            // InternalGames.g:1228:2: ( ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';' )
-            // InternalGames.g:1229:3: ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';'
+            // InternalGames.g:1219:2: ( ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';' )
+            // InternalGames.g:1220:3: ( (lv_expr_0_0= ruleExpression ) ) otherlv_1= ';'
             {
-            // InternalGames.g:1229:3: ( (lv_expr_0_0= ruleExpression ) )
-            // InternalGames.g:1230:4: (lv_expr_0_0= ruleExpression )
+            // InternalGames.g:1220:3: ( (lv_expr_0_0= ruleExpression ) )
+            // InternalGames.g:1221:4: (lv_expr_0_0= ruleExpression )
             {
-            // InternalGames.g:1230:4: (lv_expr_0_0= ruleExpression )
-            // InternalGames.g:1231:5: lv_expr_0_0= ruleExpression
+            // InternalGames.g:1221:4: (lv_expr_0_0= ruleExpression )
+            // InternalGames.g:1222:5: lv_expr_0_0= ruleExpression
             {
 
             					newCompositeNode(grammarAccess.getExpressionStmtAccess().getExprExpressionParserRuleCall_0_0());
@@ -2885,7 +2866,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleStatement"
-    // InternalGames.g:1256:1: entryRuleStatement returns [EObject current=null] : iv_ruleStatement= ruleStatement EOF ;
+    // InternalGames.g:1247:1: entryRuleStatement returns [EObject current=null] : iv_ruleStatement= ruleStatement EOF ;
     public final EObject entryRuleStatement() throws RecognitionException {
         EObject current = null;
 
@@ -2893,8 +2874,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1256:50: (iv_ruleStatement= ruleStatement EOF )
-            // InternalGames.g:1257:2: iv_ruleStatement= ruleStatement EOF
+            // InternalGames.g:1247:50: (iv_ruleStatement= ruleStatement EOF )
+            // InternalGames.g:1248:2: iv_ruleStatement= ruleStatement EOF
             {
              newCompositeNode(grammarAccess.getStatementRule()); 
             pushFollow(FOLLOW_1);
@@ -2921,7 +2902,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleStatement"
-    // InternalGames.g:1263:1: ruleStatement returns [EObject current=null] : (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment ) ;
+    // InternalGames.g:1254:1: ruleStatement returns [EObject current=null] : (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment ) ;
     public final EObject ruleStatement() throws RecognitionException {
         EObject current = null;
 
@@ -2940,15 +2921,15 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1269:2: ( (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment ) )
-            // InternalGames.g:1270:2: (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment )
+            // InternalGames.g:1260:2: ( (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment ) )
+            // InternalGames.g:1261:2: (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment )
             {
-            // InternalGames.g:1270:2: (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment )
+            // InternalGames.g:1261:2: (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment )
             int alt16=5;
             alt16 = dfa16.predict(input);
             switch (alt16) {
                 case 1 :
-                    // InternalGames.g:1271:3: this_Conditional_0= ruleConditional
+                    // InternalGames.g:1262:3: this_Conditional_0= ruleConditional
                     {
 
                     			newCompositeNode(grammarAccess.getStatementAccess().getConditionalParserRuleCall_0());
@@ -2966,7 +2947,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:1280:3: this_PrintStmt_1= rulePrintStmt
+                    // InternalGames.g:1271:3: this_PrintStmt_1= rulePrintStmt
                     {
 
                     			newCompositeNode(grammarAccess.getStatementAccess().getPrintStmtParserRuleCall_1());
@@ -2984,7 +2965,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:1289:3: this_ExpressionStmt_2= ruleExpressionStmt
+                    // InternalGames.g:1280:3: this_ExpressionStmt_2= ruleExpressionStmt
                     {
 
                     			newCompositeNode(grammarAccess.getStatementAccess().getExpressionStmtParserRuleCall_2());
@@ -3002,7 +2983,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 4 :
-                    // InternalGames.g:1298:3: this_IntVar_3= ruleIntVar
+                    // InternalGames.g:1289:3: this_IntVar_3= ruleIntVar
                     {
 
                     			newCompositeNode(grammarAccess.getStatementAccess().getIntVarParserRuleCall_3());
@@ -3020,7 +3001,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 5 :
-                    // InternalGames.g:1307:3: this_Assignment_4= ruleAssignment
+                    // InternalGames.g:1298:3: this_Assignment_4= ruleAssignment
                     {
 
                     			newCompositeNode(grammarAccess.getStatementAccess().getAssignmentParserRuleCall_4());
@@ -3060,7 +3041,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRulePrintStmt"
-    // InternalGames.g:1319:1: entryRulePrintStmt returns [EObject current=null] : iv_rulePrintStmt= rulePrintStmt EOF ;
+    // InternalGames.g:1310:1: entryRulePrintStmt returns [EObject current=null] : iv_rulePrintStmt= rulePrintStmt EOF ;
     public final EObject entryRulePrintStmt() throws RecognitionException {
         EObject current = null;
 
@@ -3068,8 +3049,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1319:50: (iv_rulePrintStmt= rulePrintStmt EOF )
-            // InternalGames.g:1320:2: iv_rulePrintStmt= rulePrintStmt EOF
+            // InternalGames.g:1310:50: (iv_rulePrintStmt= rulePrintStmt EOF )
+            // InternalGames.g:1311:2: iv_rulePrintStmt= rulePrintStmt EOF
             {
              newCompositeNode(grammarAccess.getPrintStmtRule()); 
             pushFollow(FOLLOW_1);
@@ -3096,7 +3077,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "rulePrintStmt"
-    // InternalGames.g:1326:1: rulePrintStmt returns [EObject current=null] : (otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';' ) ;
+    // InternalGames.g:1317:1: rulePrintStmt returns [EObject current=null] : (otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';' ) ;
     public final EObject rulePrintStmt() throws RecognitionException {
         EObject current = null;
 
@@ -3108,21 +3089,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1332:2: ( (otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';' ) )
-            // InternalGames.g:1333:2: (otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';' )
+            // InternalGames.g:1323:2: ( (otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';' ) )
+            // InternalGames.g:1324:2: (otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';' )
             {
-            // InternalGames.g:1333:2: (otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';' )
-            // InternalGames.g:1334:3: otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';'
+            // InternalGames.g:1324:2: (otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';' )
+            // InternalGames.g:1325:3: otherlv_0= 'print' ( (lv_value_1_0= RULE_STRING ) ) otherlv_2= ';'
             {
             otherlv_0=(Token)match(input,38,FOLLOW_35); 
 
             			newLeafNode(otherlv_0, grammarAccess.getPrintStmtAccess().getPrintKeyword_0());
             		
-            // InternalGames.g:1338:3: ( (lv_value_1_0= RULE_STRING ) )
-            // InternalGames.g:1339:4: (lv_value_1_0= RULE_STRING )
+            // InternalGames.g:1329:3: ( (lv_value_1_0= RULE_STRING ) )
+            // InternalGames.g:1330:4: (lv_value_1_0= RULE_STRING )
             {
-            // InternalGames.g:1339:4: (lv_value_1_0= RULE_STRING )
-            // InternalGames.g:1340:5: lv_value_1_0= RULE_STRING
+            // InternalGames.g:1330:4: (lv_value_1_0= RULE_STRING )
+            // InternalGames.g:1331:5: lv_value_1_0= RULE_STRING
             {
             lv_value_1_0=(Token)match(input,RULE_STRING,FOLLOW_12); 
 
@@ -3171,7 +3152,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleScript"
-    // InternalGames.g:1364:1: entryRuleScript returns [EObject current=null] : iv_ruleScript= ruleScript EOF ;
+    // InternalGames.g:1355:1: entryRuleScript returns [EObject current=null] : iv_ruleScript= ruleScript EOF ;
     public final EObject entryRuleScript() throws RecognitionException {
         EObject current = null;
 
@@ -3179,8 +3160,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1364:47: (iv_ruleScript= ruleScript EOF )
-            // InternalGames.g:1365:2: iv_ruleScript= ruleScript EOF
+            // InternalGames.g:1355:47: (iv_ruleScript= ruleScript EOF )
+            // InternalGames.g:1356:2: iv_ruleScript= ruleScript EOF
             {
              newCompositeNode(grammarAccess.getScriptRule()); 
             pushFollow(FOLLOW_1);
@@ -3207,7 +3188,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleScript"
-    // InternalGames.g:1371:1: ruleScript returns [EObject current=null] : (otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}' ) ;
+    // InternalGames.g:1362:1: ruleScript returns [EObject current=null] : (otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}' ) ;
     public final EObject ruleScript() throws RecognitionException {
         EObject current = null;
 
@@ -3222,21 +3203,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1377:2: ( (otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}' ) )
-            // InternalGames.g:1378:2: (otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}' )
+            // InternalGames.g:1368:2: ( (otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}' ) )
+            // InternalGames.g:1369:2: (otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}' )
             {
-            // InternalGames.g:1378:2: (otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}' )
-            // InternalGames.g:1379:3: otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}'
+            // InternalGames.g:1369:2: (otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}' )
+            // InternalGames.g:1370:3: otherlv_0= 'script' ( (lv_name_1_0= RULE_ID ) ) otherlv_2= '{' ( (lv_turns_3_0= ruleTurns ) )* otherlv_4= '}'
             {
             otherlv_0=(Token)match(input,15,FOLLOW_6); 
 
             			newLeafNode(otherlv_0, grammarAccess.getScriptAccess().getScriptKeyword_0());
             		
-            // InternalGames.g:1383:3: ( (lv_name_1_0= RULE_ID ) )
-            // InternalGames.g:1384:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:1374:3: ( (lv_name_1_0= RULE_ID ) )
+            // InternalGames.g:1375:4: (lv_name_1_0= RULE_ID )
             {
-            // InternalGames.g:1384:4: (lv_name_1_0= RULE_ID )
-            // InternalGames.g:1385:5: lv_name_1_0= RULE_ID
+            // InternalGames.g:1375:4: (lv_name_1_0= RULE_ID )
+            // InternalGames.g:1376:5: lv_name_1_0= RULE_ID
             {
             lv_name_1_0=(Token)match(input,RULE_ID,FOLLOW_7); 
 
@@ -3262,7 +3243,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_2, grammarAccess.getScriptAccess().getLeftCurlyBracketKeyword_2());
             		
-            // InternalGames.g:1405:3: ( (lv_turns_3_0= ruleTurns ) )*
+            // InternalGames.g:1396:3: ( (lv_turns_3_0= ruleTurns ) )*
             loop17:
             do {
                 int alt17=2;
@@ -3275,10 +3256,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt17) {
             	case 1 :
-            	    // InternalGames.g:1406:4: (lv_turns_3_0= ruleTurns )
+            	    // InternalGames.g:1397:4: (lv_turns_3_0= ruleTurns )
             	    {
-            	    // InternalGames.g:1406:4: (lv_turns_3_0= ruleTurns )
-            	    // InternalGames.g:1407:5: lv_turns_3_0= ruleTurns
+            	    // InternalGames.g:1397:4: (lv_turns_3_0= ruleTurns )
+            	    // InternalGames.g:1398:5: lv_turns_3_0= ruleTurns
             	    {
 
             	    					newCompositeNode(grammarAccess.getScriptAccess().getTurnsTurnsParserRuleCall_3_0());
@@ -3338,7 +3319,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleTurns"
-    // InternalGames.g:1432:1: entryRuleTurns returns [EObject current=null] : iv_ruleTurns= ruleTurns EOF ;
+    // InternalGames.g:1423:1: entryRuleTurns returns [EObject current=null] : iv_ruleTurns= ruleTurns EOF ;
     public final EObject entryRuleTurns() throws RecognitionException {
         EObject current = null;
 
@@ -3346,8 +3327,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1432:46: (iv_ruleTurns= ruleTurns EOF )
-            // InternalGames.g:1433:2: iv_ruleTurns= ruleTurns EOF
+            // InternalGames.g:1423:46: (iv_ruleTurns= ruleTurns EOF )
+            // InternalGames.g:1424:2: iv_ruleTurns= ruleTurns EOF
             {
              newCompositeNode(grammarAccess.getTurnsRule()); 
             pushFollow(FOLLOW_1);
@@ -3374,7 +3355,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleTurns"
-    // InternalGames.g:1439:1: ruleTurns returns [EObject current=null] : (otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';' ) ;
+    // InternalGames.g:1430:1: ruleTurns returns [EObject current=null] : (otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';' ) ;
     public final EObject ruleTurns() throws RecognitionException {
         EObject current = null;
 
@@ -3389,21 +3370,21 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1445:2: ( (otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';' ) )
-            // InternalGames.g:1446:2: (otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';' )
+            // InternalGames.g:1436:2: ( (otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';' ) )
+            // InternalGames.g:1437:2: (otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';' )
             {
-            // InternalGames.g:1446:2: (otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';' )
-            // InternalGames.g:1447:3: otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';'
+            // InternalGames.g:1437:2: (otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';' )
+            // InternalGames.g:1438:3: otherlv_0= 'turn' ( (lv_index_1_0= RULE_INT ) ) otherlv_2= ':' ( (otherlv_3= RULE_ID ) ) ( (otherlv_4= RULE_ID ) ) otherlv_5= ';'
             {
             otherlv_0=(Token)match(input,39,FOLLOW_18); 
 
             			newLeafNode(otherlv_0, grammarAccess.getTurnsAccess().getTurnKeyword_0());
             		
-            // InternalGames.g:1451:3: ( (lv_index_1_0= RULE_INT ) )
-            // InternalGames.g:1452:4: (lv_index_1_0= RULE_INT )
+            // InternalGames.g:1442:3: ( (lv_index_1_0= RULE_INT ) )
+            // InternalGames.g:1443:4: (lv_index_1_0= RULE_INT )
             {
-            // InternalGames.g:1452:4: (lv_index_1_0= RULE_INT )
-            // InternalGames.g:1453:5: lv_index_1_0= RULE_INT
+            // InternalGames.g:1443:4: (lv_index_1_0= RULE_INT )
+            // InternalGames.g:1444:5: lv_index_1_0= RULE_INT
             {
             lv_index_1_0=(Token)match(input,RULE_INT,FOLLOW_24); 
 
@@ -3429,11 +3410,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_2, grammarAccess.getTurnsAccess().getColonKeyword_2());
             		
-            // InternalGames.g:1473:3: ( (otherlv_3= RULE_ID ) )
-            // InternalGames.g:1474:4: (otherlv_3= RULE_ID )
+            // InternalGames.g:1464:3: ( (otherlv_3= RULE_ID ) )
+            // InternalGames.g:1465:4: (otherlv_3= RULE_ID )
             {
-            // InternalGames.g:1474:4: (otherlv_3= RULE_ID )
-            // InternalGames.g:1475:5: otherlv_3= RULE_ID
+            // InternalGames.g:1465:4: (otherlv_3= RULE_ID )
+            // InternalGames.g:1466:5: otherlv_3= RULE_ID
             {
 
             					if (current==null) {
@@ -3450,11 +3431,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:1486:3: ( (otherlv_4= RULE_ID ) )
-            // InternalGames.g:1487:4: (otherlv_4= RULE_ID )
+            // InternalGames.g:1477:3: ( (otherlv_4= RULE_ID ) )
+            // InternalGames.g:1478:4: (otherlv_4= RULE_ID )
             {
-            // InternalGames.g:1487:4: (otherlv_4= RULE_ID )
-            // InternalGames.g:1488:5: otherlv_4= RULE_ID
+            // InternalGames.g:1478:4: (otherlv_4= RULE_ID )
+            // InternalGames.g:1479:5: otherlv_4= RULE_ID
             {
 
             					if (current==null) {
@@ -3498,7 +3479,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleConditional"
-    // InternalGames.g:1507:1: entryRuleConditional returns [EObject current=null] : iv_ruleConditional= ruleConditional EOF ;
+    // InternalGames.g:1498:1: entryRuleConditional returns [EObject current=null] : iv_ruleConditional= ruleConditional EOF ;
     public final EObject entryRuleConditional() throws RecognitionException {
         EObject current = null;
 
@@ -3506,8 +3487,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1507:52: (iv_ruleConditional= ruleConditional EOF )
-            // InternalGames.g:1508:2: iv_ruleConditional= ruleConditional EOF
+            // InternalGames.g:1498:52: (iv_ruleConditional= ruleConditional EOF )
+            // InternalGames.g:1499:2: iv_ruleConditional= ruleConditional EOF
             {
              newCompositeNode(grammarAccess.getConditionalRule()); 
             pushFollow(FOLLOW_1);
@@ -3534,7 +3515,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleConditional"
-    // InternalGames.g:1514:1: ruleConditional returns [EObject current=null] : (otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )? ) ;
+    // InternalGames.g:1505:1: ruleConditional returns [EObject current=null] : (otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )? ) ;
     public final EObject ruleConditional() throws RecognitionException {
         EObject current = null;
 
@@ -3560,11 +3541,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1520:2: ( (otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )? ) )
-            // InternalGames.g:1521:2: (otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )? )
+            // InternalGames.g:1511:2: ( (otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )? ) )
+            // InternalGames.g:1512:2: (otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )? )
             {
-            // InternalGames.g:1521:2: (otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )? )
-            // InternalGames.g:1522:3: otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )?
+            // InternalGames.g:1512:2: (otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )? )
+            // InternalGames.g:1513:3: otherlv_0= 'if' otherlv_1= '(' ( (lv_condition_2_0= ruleExpression ) ) otherlv_3= ')' ( (lv_thenBlock_4_0= ruleBlock ) ) (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )* (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )?
             {
             otherlv_0=(Token)match(input,40,FOLLOW_26); 
 
@@ -3574,11 +3555,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_1, grammarAccess.getConditionalAccess().getLeftParenthesisKeyword_1());
             		
-            // InternalGames.g:1530:3: ( (lv_condition_2_0= ruleExpression ) )
-            // InternalGames.g:1531:4: (lv_condition_2_0= ruleExpression )
+            // InternalGames.g:1521:3: ( (lv_condition_2_0= ruleExpression ) )
+            // InternalGames.g:1522:4: (lv_condition_2_0= ruleExpression )
             {
-            // InternalGames.g:1531:4: (lv_condition_2_0= ruleExpression )
-            // InternalGames.g:1532:5: lv_condition_2_0= ruleExpression
+            // InternalGames.g:1522:4: (lv_condition_2_0= ruleExpression )
+            // InternalGames.g:1523:5: lv_condition_2_0= ruleExpression
             {
 
             					newCompositeNode(grammarAccess.getConditionalAccess().getConditionExpressionParserRuleCall_2_0());
@@ -3609,11 +3590,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             			newLeafNode(otherlv_3, grammarAccess.getConditionalAccess().getRightParenthesisKeyword_3());
             		
-            // InternalGames.g:1553:3: ( (lv_thenBlock_4_0= ruleBlock ) )
-            // InternalGames.g:1554:4: (lv_thenBlock_4_0= ruleBlock )
+            // InternalGames.g:1544:3: ( (lv_thenBlock_4_0= ruleBlock ) )
+            // InternalGames.g:1545:4: (lv_thenBlock_4_0= ruleBlock )
             {
-            // InternalGames.g:1554:4: (lv_thenBlock_4_0= ruleBlock )
-            // InternalGames.g:1555:5: lv_thenBlock_4_0= ruleBlock
+            // InternalGames.g:1545:4: (lv_thenBlock_4_0= ruleBlock )
+            // InternalGames.g:1546:5: lv_thenBlock_4_0= ruleBlock
             {
 
             					newCompositeNode(grammarAccess.getConditionalAccess().getThenBlockBlockParserRuleCall_4_0());
@@ -3640,7 +3621,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             }
 
-            // InternalGames.g:1572:3: (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )*
+            // InternalGames.g:1563:3: (otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) ) )*
             loop18:
             do {
                 int alt18=2;
@@ -3653,7 +3634,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt18) {
             	case 1 :
-            	    // InternalGames.g:1573:4: otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) )
+            	    // InternalGames.g:1564:4: otherlv_5= 'elif' otherlv_6= '(' ( (lv_elifConditions_7_0= ruleExpression ) ) otherlv_8= ')' ( (lv_elifBlocks_9_0= ruleBlock ) )
             	    {
             	    otherlv_5=(Token)match(input,41,FOLLOW_26); 
 
@@ -3663,11 +3644,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    				newLeafNode(otherlv_6, grammarAccess.getConditionalAccess().getLeftParenthesisKeyword_5_1());
             	    			
-            	    // InternalGames.g:1581:4: ( (lv_elifConditions_7_0= ruleExpression ) )
-            	    // InternalGames.g:1582:5: (lv_elifConditions_7_0= ruleExpression )
+            	    // InternalGames.g:1572:4: ( (lv_elifConditions_7_0= ruleExpression ) )
+            	    // InternalGames.g:1573:5: (lv_elifConditions_7_0= ruleExpression )
             	    {
-            	    // InternalGames.g:1582:5: (lv_elifConditions_7_0= ruleExpression )
-            	    // InternalGames.g:1583:6: lv_elifConditions_7_0= ruleExpression
+            	    // InternalGames.g:1573:5: (lv_elifConditions_7_0= ruleExpression )
+            	    // InternalGames.g:1574:6: lv_elifConditions_7_0= ruleExpression
             	    {
 
             	    						newCompositeNode(grammarAccess.getConditionalAccess().getElifConditionsExpressionParserRuleCall_5_2_0());
@@ -3698,11 +3679,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    				newLeafNode(otherlv_8, grammarAccess.getConditionalAccess().getRightParenthesisKeyword_5_3());
             	    			
-            	    // InternalGames.g:1604:4: ( (lv_elifBlocks_9_0= ruleBlock ) )
-            	    // InternalGames.g:1605:5: (lv_elifBlocks_9_0= ruleBlock )
+            	    // InternalGames.g:1595:4: ( (lv_elifBlocks_9_0= ruleBlock ) )
+            	    // InternalGames.g:1596:5: (lv_elifBlocks_9_0= ruleBlock )
             	    {
-            	    // InternalGames.g:1605:5: (lv_elifBlocks_9_0= ruleBlock )
-            	    // InternalGames.g:1606:6: lv_elifBlocks_9_0= ruleBlock
+            	    // InternalGames.g:1596:5: (lv_elifBlocks_9_0= ruleBlock )
+            	    // InternalGames.g:1597:6: lv_elifBlocks_9_0= ruleBlock
             	    {
 
             	    						newCompositeNode(grammarAccess.getConditionalAccess().getElifBlocksBlockParserRuleCall_5_4_0());
@@ -3738,7 +3719,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                 }
             } while (true);
 
-            // InternalGames.g:1624:3: (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )?
+            // InternalGames.g:1615:3: (otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) ) )?
             int alt19=2;
             int LA19_0 = input.LA(1);
 
@@ -3747,17 +3728,17 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             }
             switch (alt19) {
                 case 1 :
-                    // InternalGames.g:1625:4: otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) )
+                    // InternalGames.g:1616:4: otherlv_10= 'else' ( (lv_elseBlock_11_0= ruleBlock ) )
                     {
                     otherlv_10=(Token)match(input,42,FOLLOW_7); 
 
                     				newLeafNode(otherlv_10, grammarAccess.getConditionalAccess().getElseKeyword_6_0());
                     			
-                    // InternalGames.g:1629:4: ( (lv_elseBlock_11_0= ruleBlock ) )
-                    // InternalGames.g:1630:5: (lv_elseBlock_11_0= ruleBlock )
+                    // InternalGames.g:1620:4: ( (lv_elseBlock_11_0= ruleBlock ) )
+                    // InternalGames.g:1621:5: (lv_elseBlock_11_0= ruleBlock )
                     {
-                    // InternalGames.g:1630:5: (lv_elseBlock_11_0= ruleBlock )
-                    // InternalGames.g:1631:6: lv_elseBlock_11_0= ruleBlock
+                    // InternalGames.g:1621:5: (lv_elseBlock_11_0= ruleBlock )
+                    // InternalGames.g:1622:6: lv_elseBlock_11_0= ruleBlock
                     {
 
                     						newCompositeNode(grammarAccess.getConditionalAccess().getElseBlockBlockParserRuleCall_6_1_0());
@@ -3813,7 +3794,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleLValue"
-    // InternalGames.g:1653:1: entryRuleLValue returns [EObject current=null] : iv_ruleLValue= ruleLValue EOF ;
+    // InternalGames.g:1644:1: entryRuleLValue returns [EObject current=null] : iv_ruleLValue= ruleLValue EOF ;
     public final EObject entryRuleLValue() throws RecognitionException {
         EObject current = null;
 
@@ -3821,8 +3802,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1653:47: (iv_ruleLValue= ruleLValue EOF )
-            // InternalGames.g:1654:2: iv_ruleLValue= ruleLValue EOF
+            // InternalGames.g:1644:47: (iv_ruleLValue= ruleLValue EOF )
+            // InternalGames.g:1645:2: iv_ruleLValue= ruleLValue EOF
             {
              newCompositeNode(grammarAccess.getLValueRule()); 
             pushFollow(FOLLOW_1);
@@ -3849,7 +3830,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleLValue"
-    // InternalGames.g:1660:1: ruleLValue returns [EObject current=null] : ( ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' ) | ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (otherlv_7= RULE_ID ) ) ) | ( () ( (otherlv_9= RULE_ID ) ) ) ) ;
+    // InternalGames.g:1651:1: ruleLValue returns [EObject current=null] : ( ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' ) | ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (lv_varName_7_0= RULE_ID ) ) ) | ( () ( (lv_varName_9_0= RULE_ID ) ) ) ) ;
     public final EObject ruleLValue() throws RecognitionException {
         EObject current = null;
 
@@ -3858,41 +3839,41 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         Token otherlv_3=null;
         Token otherlv_5=null;
         Token otherlv_6=null;
-        Token otherlv_7=null;
-        Token otherlv_9=null;
+        Token lv_varName_7_0=null;
+        Token lv_varName_9_0=null;
 
 
         	enterRule();
 
         try {
-            // InternalGames.g:1666:2: ( ( ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' ) | ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (otherlv_7= RULE_ID ) ) ) | ( () ( (otherlv_9= RULE_ID ) ) ) ) )
-            // InternalGames.g:1667:2: ( ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' ) | ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (otherlv_7= RULE_ID ) ) ) | ( () ( (otherlv_9= RULE_ID ) ) ) )
+            // InternalGames.g:1657:2: ( ( ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' ) | ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (lv_varName_7_0= RULE_ID ) ) ) | ( () ( (lv_varName_9_0= RULE_ID ) ) ) ) )
+            // InternalGames.g:1658:2: ( ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' ) | ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (lv_varName_7_0= RULE_ID ) ) ) | ( () ( (lv_varName_9_0= RULE_ID ) ) ) )
             {
-            // InternalGames.g:1667:2: ( ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' ) | ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (otherlv_7= RULE_ID ) ) ) | ( () ( (otherlv_9= RULE_ID ) ) ) )
+            // InternalGames.g:1658:2: ( ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' ) | ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (lv_varName_7_0= RULE_ID ) ) ) | ( () ( (lv_varName_9_0= RULE_ID ) ) ) )
             int alt20=3;
             int LA20_0 = input.LA(1);
 
             if ( (LA20_0==RULE_ID) ) {
                 int LA20_1 = input.LA(2);
 
-                if ( (LA20_1==43) ) {
-                    int LA20_2 = input.LA(3);
+                if ( (LA20_1==EOF||LA20_1==17||LA20_1==19||LA20_1==34||(LA20_1>=44 && LA20_1<=53)) ) {
+                    alt20=3;
+                }
+                else if ( (LA20_1==43) ) {
+                    int LA20_3 = input.LA(3);
 
-                    if ( (LA20_2==23) ) {
-                        alt20=1;
-                    }
-                    else if ( (LA20_2==RULE_ID) ) {
+                    if ( (LA20_3==RULE_ID) ) {
                         alt20=2;
+                    }
+                    else if ( (LA20_3==23) ) {
+                        alt20=1;
                     }
                     else {
                         NoViableAltException nvae =
-                            new NoViableAltException("", 20, 2, input);
+                            new NoViableAltException("", 20, 3, input);
 
                         throw nvae;
                     }
-                }
-                else if ( (LA20_1==EOF||LA20_1==17||LA20_1==19||LA20_1==34||(LA20_1>=44 && LA20_1<=53)) ) {
-                    alt20=3;
                 }
                 else {
                     NoViableAltException nvae =
@@ -3909,13 +3890,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             }
             switch (alt20) {
                 case 1 :
-                    // InternalGames.g:1668:3: ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' )
+                    // InternalGames.g:1659:3: ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' )
                     {
-                    // InternalGames.g:1668:3: ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' )
-                    // InternalGames.g:1669:4: () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health'
+                    // InternalGames.g:1659:3: ( () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health' )
+                    // InternalGames.g:1660:4: () ( (otherlv_1= RULE_ID ) ) otherlv_2= '.' otherlv_3= 'health'
                     {
-                    // InternalGames.g:1669:4: ()
-                    // InternalGames.g:1670:5: 
+                    // InternalGames.g:1660:4: ()
+                    // InternalGames.g:1661:5: 
                     {
 
                     					current = forceCreateModelElement(
@@ -3925,11 +3906,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     }
 
-                    // InternalGames.g:1676:4: ( (otherlv_1= RULE_ID ) )
-                    // InternalGames.g:1677:5: (otherlv_1= RULE_ID )
+                    // InternalGames.g:1667:4: ( (otherlv_1= RULE_ID ) )
+                    // InternalGames.g:1668:5: (otherlv_1= RULE_ID )
                     {
-                    // InternalGames.g:1677:5: (otherlv_1= RULE_ID )
-                    // InternalGames.g:1678:6: otherlv_1= RULE_ID
+                    // InternalGames.g:1668:5: (otherlv_1= RULE_ID )
+                    // InternalGames.g:1669:6: otherlv_1= RULE_ID
                     {
 
                     						if (current==null) {
@@ -3961,13 +3942,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:1699:3: ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (otherlv_7= RULE_ID ) ) )
+                    // InternalGames.g:1690:3: ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (lv_varName_7_0= RULE_ID ) ) )
                     {
-                    // InternalGames.g:1699:3: ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (otherlv_7= RULE_ID ) ) )
-                    // InternalGames.g:1700:4: () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (otherlv_7= RULE_ID ) )
+                    // InternalGames.g:1690:3: ( () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (lv_varName_7_0= RULE_ID ) ) )
+                    // InternalGames.g:1691:4: () ( (otherlv_5= RULE_ID ) ) otherlv_6= '.' ( (lv_varName_7_0= RULE_ID ) )
                     {
-                    // InternalGames.g:1700:4: ()
-                    // InternalGames.g:1701:5: 
+                    // InternalGames.g:1691:4: ()
+                    // InternalGames.g:1692:5: 
                     {
 
                     					current = forceCreateModelElement(
@@ -3977,11 +3958,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     }
 
-                    // InternalGames.g:1707:4: ( (otherlv_5= RULE_ID ) )
-                    // InternalGames.g:1708:5: (otherlv_5= RULE_ID )
+                    // InternalGames.g:1698:4: ( (otherlv_5= RULE_ID ) )
+                    // InternalGames.g:1699:5: (otherlv_5= RULE_ID )
                     {
-                    // InternalGames.g:1708:5: (otherlv_5= RULE_ID )
-                    // InternalGames.g:1709:6: otherlv_5= RULE_ID
+                    // InternalGames.g:1699:5: (otherlv_5= RULE_ID )
+                    // InternalGames.g:1700:6: otherlv_5= RULE_ID
                     {
 
                     						if (current==null) {
@@ -4002,20 +3983,25 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     				newLeafNode(otherlv_6, grammarAccess.getLValueAccess().getFullStopKeyword_1_2());
                     			
-                    // InternalGames.g:1724:4: ( (otherlv_7= RULE_ID ) )
-                    // InternalGames.g:1725:5: (otherlv_7= RULE_ID )
+                    // InternalGames.g:1715:4: ( (lv_varName_7_0= RULE_ID ) )
+                    // InternalGames.g:1716:5: (lv_varName_7_0= RULE_ID )
                     {
-                    // InternalGames.g:1725:5: (otherlv_7= RULE_ID )
-                    // InternalGames.g:1726:6: otherlv_7= RULE_ID
+                    // InternalGames.g:1716:5: (lv_varName_7_0= RULE_ID )
+                    // InternalGames.g:1717:6: lv_varName_7_0= RULE_ID
                     {
+                    lv_varName_7_0=(Token)match(input,RULE_ID,FOLLOW_2); 
+
+                    						newLeafNode(lv_varName_7_0, grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_1_3_0());
+                    					
 
                     						if (current==null) {
                     							current = createModelElement(grammarAccess.getLValueRule());
                     						}
-                    					
-                    otherlv_7=(Token)match(input,RULE_ID,FOLLOW_2); 
-
-                    						newLeafNode(otherlv_7, grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_1_3_0());
+                    						setWithLastConsumed(
+                    							current,
+                    							"varName",
+                    							lv_varName_7_0,
+                    							"org.eclipse.xtext.common.Terminals.ID");
                     					
 
                     }
@@ -4030,13 +4016,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:1739:3: ( () ( (otherlv_9= RULE_ID ) ) )
+                    // InternalGames.g:1735:3: ( () ( (lv_varName_9_0= RULE_ID ) ) )
                     {
-                    // InternalGames.g:1739:3: ( () ( (otherlv_9= RULE_ID ) ) )
-                    // InternalGames.g:1740:4: () ( (otherlv_9= RULE_ID ) )
+                    // InternalGames.g:1735:3: ( () ( (lv_varName_9_0= RULE_ID ) ) )
+                    // InternalGames.g:1736:4: () ( (lv_varName_9_0= RULE_ID ) )
                     {
-                    // InternalGames.g:1740:4: ()
-                    // InternalGames.g:1741:5: 
+                    // InternalGames.g:1736:4: ()
+                    // InternalGames.g:1737:5: 
                     {
 
                     					current = forceCreateModelElement(
@@ -4046,20 +4032,25 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     }
 
-                    // InternalGames.g:1747:4: ( (otherlv_9= RULE_ID ) )
-                    // InternalGames.g:1748:5: (otherlv_9= RULE_ID )
+                    // InternalGames.g:1743:4: ( (lv_varName_9_0= RULE_ID ) )
+                    // InternalGames.g:1744:5: (lv_varName_9_0= RULE_ID )
                     {
-                    // InternalGames.g:1748:5: (otherlv_9= RULE_ID )
-                    // InternalGames.g:1749:6: otherlv_9= RULE_ID
+                    // InternalGames.g:1744:5: (lv_varName_9_0= RULE_ID )
+                    // InternalGames.g:1745:6: lv_varName_9_0= RULE_ID
                     {
+                    lv_varName_9_0=(Token)match(input,RULE_ID,FOLLOW_2); 
+
+                    						newLeafNode(lv_varName_9_0, grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_2_1_0());
+                    					
 
                     						if (current==null) {
                     							current = createModelElement(grammarAccess.getLValueRule());
                     						}
-                    					
-                    otherlv_9=(Token)match(input,RULE_ID,FOLLOW_2); 
-
-                    						newLeafNode(otherlv_9, grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_2_1_0());
+                    						setWithLastConsumed(
+                    							current,
+                    							"varName",
+                    							lv_varName_9_0,
+                    							"org.eclipse.xtext.common.Terminals.ID");
                     					
 
                     }
@@ -4096,7 +4087,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleExpression"
-    // InternalGames.g:1765:1: entryRuleExpression returns [EObject current=null] : iv_ruleExpression= ruleExpression EOF ;
+    // InternalGames.g:1766:1: entryRuleExpression returns [EObject current=null] : iv_ruleExpression= ruleExpression EOF ;
     public final EObject entryRuleExpression() throws RecognitionException {
         EObject current = null;
 
@@ -4104,8 +4095,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1765:51: (iv_ruleExpression= ruleExpression EOF )
-            // InternalGames.g:1766:2: iv_ruleExpression= ruleExpression EOF
+            // InternalGames.g:1766:51: (iv_ruleExpression= ruleExpression EOF )
+            // InternalGames.g:1767:2: iv_ruleExpression= ruleExpression EOF
             {
              newCompositeNode(grammarAccess.getExpressionRule()); 
             pushFollow(FOLLOW_1);
@@ -4132,7 +4123,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleExpression"
-    // InternalGames.g:1772:1: ruleExpression returns [EObject current=null] : this_OrExpression_0= ruleOrExpression ;
+    // InternalGames.g:1773:1: ruleExpression returns [EObject current=null] : this_OrExpression_0= ruleOrExpression ;
     public final EObject ruleExpression() throws RecognitionException {
         EObject current = null;
 
@@ -4143,8 +4134,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1778:2: (this_OrExpression_0= ruleOrExpression )
-            // InternalGames.g:1779:2: this_OrExpression_0= ruleOrExpression
+            // InternalGames.g:1779:2: (this_OrExpression_0= ruleOrExpression )
+            // InternalGames.g:1780:2: this_OrExpression_0= ruleOrExpression
             {
 
             		newCompositeNode(grammarAccess.getExpressionAccess().getOrExpressionParserRuleCall());
@@ -4178,7 +4169,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleOrExpression"
-    // InternalGames.g:1790:1: entryRuleOrExpression returns [EObject current=null] : iv_ruleOrExpression= ruleOrExpression EOF ;
+    // InternalGames.g:1791:1: entryRuleOrExpression returns [EObject current=null] : iv_ruleOrExpression= ruleOrExpression EOF ;
     public final EObject entryRuleOrExpression() throws RecognitionException {
         EObject current = null;
 
@@ -4186,8 +4177,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1790:53: (iv_ruleOrExpression= ruleOrExpression EOF )
-            // InternalGames.g:1791:2: iv_ruleOrExpression= ruleOrExpression EOF
+            // InternalGames.g:1791:53: (iv_ruleOrExpression= ruleOrExpression EOF )
+            // InternalGames.g:1792:2: iv_ruleOrExpression= ruleOrExpression EOF
             {
              newCompositeNode(grammarAccess.getOrExpressionRule()); 
             pushFollow(FOLLOW_1);
@@ -4214,7 +4205,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleOrExpression"
-    // InternalGames.g:1797:1: ruleOrExpression returns [EObject current=null] : (this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )* ) ;
+    // InternalGames.g:1798:1: ruleOrExpression returns [EObject current=null] : (this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )* ) ;
     public final EObject ruleOrExpression() throws RecognitionException {
         EObject current = null;
 
@@ -4228,11 +4219,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1803:2: ( (this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )* ) )
-            // InternalGames.g:1804:2: (this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )* )
+            // InternalGames.g:1804:2: ( (this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )* ) )
+            // InternalGames.g:1805:2: (this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )* )
             {
-            // InternalGames.g:1804:2: (this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )* )
-            // InternalGames.g:1805:3: this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )*
+            // InternalGames.g:1805:2: (this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )* )
+            // InternalGames.g:1806:3: this_AndExpression_0= ruleAndExpression ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )*
             {
 
             			newCompositeNode(grammarAccess.getOrExpressionAccess().getAndExpressionParserRuleCall_0());
@@ -4246,7 +4237,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             			current = this_AndExpression_0;
             			afterParserOrEnumRuleCall();
             		
-            // InternalGames.g:1813:3: ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )*
+            // InternalGames.g:1814:3: ( () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) ) )*
             loop21:
             do {
                 int alt21=2;
@@ -4259,10 +4250,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt21) {
             	case 1 :
-            	    // InternalGames.g:1814:4: () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) )
+            	    // InternalGames.g:1815:4: () otherlv_2= 'or' ( (lv_right_3_0= ruleAndExpression ) )
             	    {
-            	    // InternalGames.g:1814:4: ()
-            	    // InternalGames.g:1815:5: 
+            	    // InternalGames.g:1815:4: ()
+            	    // InternalGames.g:1816:5: 
             	    {
 
             	    					current = forceCreateModelElementAndSet(
@@ -4276,11 +4267,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    				newLeafNode(otherlv_2, grammarAccess.getOrExpressionAccess().getOrKeyword_1_1());
             	    			
-            	    // InternalGames.g:1825:4: ( (lv_right_3_0= ruleAndExpression ) )
-            	    // InternalGames.g:1826:5: (lv_right_3_0= ruleAndExpression )
+            	    // InternalGames.g:1826:4: ( (lv_right_3_0= ruleAndExpression ) )
+            	    // InternalGames.g:1827:5: (lv_right_3_0= ruleAndExpression )
             	    {
-            	    // InternalGames.g:1826:5: (lv_right_3_0= ruleAndExpression )
-            	    // InternalGames.g:1827:6: lv_right_3_0= ruleAndExpression
+            	    // InternalGames.g:1827:5: (lv_right_3_0= ruleAndExpression )
+            	    // InternalGames.g:1828:6: lv_right_3_0= ruleAndExpression
             	    {
 
             	    						newCompositeNode(grammarAccess.getOrExpressionAccess().getRightAndExpressionParserRuleCall_1_2_0());
@@ -4339,7 +4330,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleAndExpression"
-    // InternalGames.g:1849:1: entryRuleAndExpression returns [EObject current=null] : iv_ruleAndExpression= ruleAndExpression EOF ;
+    // InternalGames.g:1850:1: entryRuleAndExpression returns [EObject current=null] : iv_ruleAndExpression= ruleAndExpression EOF ;
     public final EObject entryRuleAndExpression() throws RecognitionException {
         EObject current = null;
 
@@ -4347,8 +4338,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1849:54: (iv_ruleAndExpression= ruleAndExpression EOF )
-            // InternalGames.g:1850:2: iv_ruleAndExpression= ruleAndExpression EOF
+            // InternalGames.g:1850:54: (iv_ruleAndExpression= ruleAndExpression EOF )
+            // InternalGames.g:1851:2: iv_ruleAndExpression= ruleAndExpression EOF
             {
              newCompositeNode(grammarAccess.getAndExpressionRule()); 
             pushFollow(FOLLOW_1);
@@ -4375,7 +4366,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleAndExpression"
-    // InternalGames.g:1856:1: ruleAndExpression returns [EObject current=null] : (this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )* ) ;
+    // InternalGames.g:1857:1: ruleAndExpression returns [EObject current=null] : (this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )* ) ;
     public final EObject ruleAndExpression() throws RecognitionException {
         EObject current = null;
 
@@ -4389,11 +4380,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1862:2: ( (this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )* ) )
-            // InternalGames.g:1863:2: (this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )* )
+            // InternalGames.g:1863:2: ( (this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )* ) )
+            // InternalGames.g:1864:2: (this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )* )
             {
-            // InternalGames.g:1863:2: (this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )* )
-            // InternalGames.g:1864:3: this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )*
+            // InternalGames.g:1864:2: (this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )* )
+            // InternalGames.g:1865:3: this_ComparisonExpression_0= ruleComparisonExpression ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )*
             {
 
             			newCompositeNode(grammarAccess.getAndExpressionAccess().getComparisonExpressionParserRuleCall_0());
@@ -4407,7 +4398,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             			current = this_ComparisonExpression_0;
             			afterParserOrEnumRuleCall();
             		
-            // InternalGames.g:1872:3: ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )*
+            // InternalGames.g:1873:3: ( () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) ) )*
             loop22:
             do {
                 int alt22=2;
@@ -4420,10 +4411,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt22) {
             	case 1 :
-            	    // InternalGames.g:1873:4: () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) )
+            	    // InternalGames.g:1874:4: () otherlv_2= 'and' ( (lv_right_3_0= ruleComparisonExpression ) )
             	    {
-            	    // InternalGames.g:1873:4: ()
-            	    // InternalGames.g:1874:5: 
+            	    // InternalGames.g:1874:4: ()
+            	    // InternalGames.g:1875:5: 
             	    {
 
             	    					current = forceCreateModelElementAndSet(
@@ -4437,11 +4428,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    				newLeafNode(otherlv_2, grammarAccess.getAndExpressionAccess().getAndKeyword_1_1());
             	    			
-            	    // InternalGames.g:1884:4: ( (lv_right_3_0= ruleComparisonExpression ) )
-            	    // InternalGames.g:1885:5: (lv_right_3_0= ruleComparisonExpression )
+            	    // InternalGames.g:1885:4: ( (lv_right_3_0= ruleComparisonExpression ) )
+            	    // InternalGames.g:1886:5: (lv_right_3_0= ruleComparisonExpression )
             	    {
-            	    // InternalGames.g:1885:5: (lv_right_3_0= ruleComparisonExpression )
-            	    // InternalGames.g:1886:6: lv_right_3_0= ruleComparisonExpression
+            	    // InternalGames.g:1886:5: (lv_right_3_0= ruleComparisonExpression )
+            	    // InternalGames.g:1887:6: lv_right_3_0= ruleComparisonExpression
             	    {
 
             	    						newCompositeNode(grammarAccess.getAndExpressionAccess().getRightComparisonExpressionParserRuleCall_1_2_0());
@@ -4500,7 +4491,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleComparisonExpression"
-    // InternalGames.g:1908:1: entryRuleComparisonExpression returns [EObject current=null] : iv_ruleComparisonExpression= ruleComparisonExpression EOF ;
+    // InternalGames.g:1909:1: entryRuleComparisonExpression returns [EObject current=null] : iv_ruleComparisonExpression= ruleComparisonExpression EOF ;
     public final EObject entryRuleComparisonExpression() throws RecognitionException {
         EObject current = null;
 
@@ -4508,8 +4499,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:1908:61: (iv_ruleComparisonExpression= ruleComparisonExpression EOF )
-            // InternalGames.g:1909:2: iv_ruleComparisonExpression= ruleComparisonExpression EOF
+            // InternalGames.g:1909:61: (iv_ruleComparisonExpression= ruleComparisonExpression EOF )
+            // InternalGames.g:1910:2: iv_ruleComparisonExpression= ruleComparisonExpression EOF
             {
              newCompositeNode(grammarAccess.getComparisonExpressionRule()); 
             pushFollow(FOLLOW_1);
@@ -4536,7 +4527,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleComparisonExpression"
-    // InternalGames.g:1915:1: ruleComparisonExpression returns [EObject current=null] : (this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )* ) ;
+    // InternalGames.g:1916:1: ruleComparisonExpression returns [EObject current=null] : (this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )* ) ;
     public final EObject ruleComparisonExpression() throws RecognitionException {
         EObject current = null;
 
@@ -4553,11 +4544,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:1921:2: ( (this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )* ) )
-            // InternalGames.g:1922:2: (this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )* )
+            // InternalGames.g:1922:2: ( (this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )* ) )
+            // InternalGames.g:1923:2: (this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )* )
             {
-            // InternalGames.g:1922:2: (this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )* )
-            // InternalGames.g:1923:3: this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )*
+            // InternalGames.g:1923:2: (this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )* )
+            // InternalGames.g:1924:3: this_Addition_0= ruleAddition ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )*
             {
 
             			newCompositeNode(grammarAccess.getComparisonExpressionAccess().getAdditionParserRuleCall_0());
@@ -4571,7 +4562,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             			current = this_Addition_0;
             			afterParserOrEnumRuleCall();
             		
-            // InternalGames.g:1931:3: ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )*
+            // InternalGames.g:1932:3: ( () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) ) )*
             loop24:
             do {
                 int alt24=2;
@@ -4584,10 +4575,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt24) {
             	case 1 :
-            	    // InternalGames.g:1932:4: () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) )
+            	    // InternalGames.g:1933:4: () ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) ) ( (lv_right_3_0= ruleAddition ) )
             	    {
-            	    // InternalGames.g:1932:4: ()
-            	    // InternalGames.g:1933:5: 
+            	    // InternalGames.g:1933:4: ()
+            	    // InternalGames.g:1934:5: 
             	    {
 
             	    					current = forceCreateModelElementAndSet(
@@ -4597,13 +4588,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    }
 
-            	    // InternalGames.g:1939:4: ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) )
-            	    // InternalGames.g:1940:5: ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) )
+            	    // InternalGames.g:1940:4: ( ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) ) )
+            	    // InternalGames.g:1941:5: ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) )
             	    {
-            	    // InternalGames.g:1940:5: ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) )
-            	    // InternalGames.g:1941:6: (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' )
+            	    // InternalGames.g:1941:5: ( (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' ) )
+            	    // InternalGames.g:1942:6: (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' )
             	    {
-            	    // InternalGames.g:1941:6: (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' )
+            	    // InternalGames.g:1942:6: (lv_op_2_1= '==' | lv_op_2_2= '!=' | lv_op_2_3= '<' | lv_op_2_4= '>' )
             	    int alt23=4;
             	    switch ( input.LA(1) ) {
             	    case 46:
@@ -4635,7 +4626,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    switch (alt23) {
             	        case 1 :
-            	            // InternalGames.g:1942:7: lv_op_2_1= '=='
+            	            // InternalGames.g:1943:7: lv_op_2_1= '=='
             	            {
             	            lv_op_2_1=(Token)match(input,46,FOLLOW_16); 
 
@@ -4651,7 +4642,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             	            }
             	            break;
             	        case 2 :
-            	            // InternalGames.g:1953:7: lv_op_2_2= '!='
+            	            // InternalGames.g:1954:7: lv_op_2_2= '!='
             	            {
             	            lv_op_2_2=(Token)match(input,47,FOLLOW_16); 
 
@@ -4667,7 +4658,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             	            }
             	            break;
             	        case 3 :
-            	            // InternalGames.g:1964:7: lv_op_2_3= '<'
+            	            // InternalGames.g:1965:7: lv_op_2_3= '<'
             	            {
             	            lv_op_2_3=(Token)match(input,48,FOLLOW_16); 
 
@@ -4683,7 +4674,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             	            }
             	            break;
             	        case 4 :
-            	            // InternalGames.g:1975:7: lv_op_2_4= '>'
+            	            // InternalGames.g:1976:7: lv_op_2_4= '>'
             	            {
             	            lv_op_2_4=(Token)match(input,49,FOLLOW_16); 
 
@@ -4707,11 +4698,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    }
 
-            	    // InternalGames.g:1988:4: ( (lv_right_3_0= ruleAddition ) )
-            	    // InternalGames.g:1989:5: (lv_right_3_0= ruleAddition )
+            	    // InternalGames.g:1989:4: ( (lv_right_3_0= ruleAddition ) )
+            	    // InternalGames.g:1990:5: (lv_right_3_0= ruleAddition )
             	    {
-            	    // InternalGames.g:1989:5: (lv_right_3_0= ruleAddition )
-            	    // InternalGames.g:1990:6: lv_right_3_0= ruleAddition
+            	    // InternalGames.g:1990:5: (lv_right_3_0= ruleAddition )
+            	    // InternalGames.g:1991:6: lv_right_3_0= ruleAddition
             	    {
 
             	    						newCompositeNode(grammarAccess.getComparisonExpressionAccess().getRightAdditionParserRuleCall_1_2_0());
@@ -4770,7 +4761,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleAddition"
-    // InternalGames.g:2012:1: entryRuleAddition returns [EObject current=null] : iv_ruleAddition= ruleAddition EOF ;
+    // InternalGames.g:2013:1: entryRuleAddition returns [EObject current=null] : iv_ruleAddition= ruleAddition EOF ;
     public final EObject entryRuleAddition() throws RecognitionException {
         EObject current = null;
 
@@ -4778,8 +4769,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:2012:49: (iv_ruleAddition= ruleAddition EOF )
-            // InternalGames.g:2013:2: iv_ruleAddition= ruleAddition EOF
+            // InternalGames.g:2013:49: (iv_ruleAddition= ruleAddition EOF )
+            // InternalGames.g:2014:2: iv_ruleAddition= ruleAddition EOF
             {
              newCompositeNode(grammarAccess.getAdditionRule()); 
             pushFollow(FOLLOW_1);
@@ -4806,7 +4797,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleAddition"
-    // InternalGames.g:2019:1: ruleAddition returns [EObject current=null] : (this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )* ) ;
+    // InternalGames.g:2020:1: ruleAddition returns [EObject current=null] : (this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )* ) ;
     public final EObject ruleAddition() throws RecognitionException {
         EObject current = null;
 
@@ -4821,11 +4812,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:2025:2: ( (this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )* ) )
-            // InternalGames.g:2026:2: (this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )* )
+            // InternalGames.g:2026:2: ( (this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )* ) )
+            // InternalGames.g:2027:2: (this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )* )
             {
-            // InternalGames.g:2026:2: (this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )* )
-            // InternalGames.g:2027:3: this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )*
+            // InternalGames.g:2027:2: (this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )* )
+            // InternalGames.g:2028:3: this_Multiplication_0= ruleMultiplication ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )*
             {
 
             			newCompositeNode(grammarAccess.getAdditionAccess().getMultiplicationParserRuleCall_0());
@@ -4839,7 +4830,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             			current = this_Multiplication_0;
             			afterParserOrEnumRuleCall();
             		
-            // InternalGames.g:2035:3: ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )*
+            // InternalGames.g:2036:3: ( ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) ) )*
             loop26:
             do {
                 int alt26=2;
@@ -4852,9 +4843,9 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt26) {
             	case 1 :
-            	    // InternalGames.g:2036:4: ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) )
+            	    // InternalGames.g:2037:4: ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) ) ( (lv_right_5_0= ruleMultiplication ) )
             	    {
-            	    // InternalGames.g:2036:4: ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) )
+            	    // InternalGames.g:2037:4: ( ( () otherlv_2= '+' ) | ( () otherlv_4= '-' ) )
             	    int alt25=2;
             	    int LA25_0 = input.LA(1);
 
@@ -4872,13 +4863,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             	    }
             	    switch (alt25) {
             	        case 1 :
-            	            // InternalGames.g:2037:5: ( () otherlv_2= '+' )
+            	            // InternalGames.g:2038:5: ( () otherlv_2= '+' )
             	            {
-            	            // InternalGames.g:2037:5: ( () otherlv_2= '+' )
-            	            // InternalGames.g:2038:6: () otherlv_2= '+'
+            	            // InternalGames.g:2038:5: ( () otherlv_2= '+' )
+            	            // InternalGames.g:2039:6: () otherlv_2= '+'
             	            {
-            	            // InternalGames.g:2038:6: ()
-            	            // InternalGames.g:2039:7: 
+            	            // InternalGames.g:2039:6: ()
+            	            // InternalGames.g:2040:7: 
             	            {
 
             	            							current = forceCreateModelElementAndSet(
@@ -4899,13 +4890,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             	            }
             	            break;
             	        case 2 :
-            	            // InternalGames.g:2051:5: ( () otherlv_4= '-' )
+            	            // InternalGames.g:2052:5: ( () otherlv_4= '-' )
             	            {
-            	            // InternalGames.g:2051:5: ( () otherlv_4= '-' )
-            	            // InternalGames.g:2052:6: () otherlv_4= '-'
+            	            // InternalGames.g:2052:5: ( () otherlv_4= '-' )
+            	            // InternalGames.g:2053:6: () otherlv_4= '-'
             	            {
-            	            // InternalGames.g:2052:6: ()
-            	            // InternalGames.g:2053:7: 
+            	            // InternalGames.g:2053:6: ()
+            	            // InternalGames.g:2054:7: 
             	            {
 
             	            							current = forceCreateModelElementAndSet(
@@ -4928,11 +4919,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    }
 
-            	    // InternalGames.g:2065:4: ( (lv_right_5_0= ruleMultiplication ) )
-            	    // InternalGames.g:2066:5: (lv_right_5_0= ruleMultiplication )
+            	    // InternalGames.g:2066:4: ( (lv_right_5_0= ruleMultiplication ) )
+            	    // InternalGames.g:2067:5: (lv_right_5_0= ruleMultiplication )
             	    {
-            	    // InternalGames.g:2066:5: (lv_right_5_0= ruleMultiplication )
-            	    // InternalGames.g:2067:6: lv_right_5_0= ruleMultiplication
+            	    // InternalGames.g:2067:5: (lv_right_5_0= ruleMultiplication )
+            	    // InternalGames.g:2068:6: lv_right_5_0= ruleMultiplication
             	    {
 
             	    						newCompositeNode(grammarAccess.getAdditionAccess().getRightMultiplicationParserRuleCall_1_1_0());
@@ -4991,7 +4982,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRuleMultiplication"
-    // InternalGames.g:2089:1: entryRuleMultiplication returns [EObject current=null] : iv_ruleMultiplication= ruleMultiplication EOF ;
+    // InternalGames.g:2090:1: entryRuleMultiplication returns [EObject current=null] : iv_ruleMultiplication= ruleMultiplication EOF ;
     public final EObject entryRuleMultiplication() throws RecognitionException {
         EObject current = null;
 
@@ -4999,8 +4990,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:2089:55: (iv_ruleMultiplication= ruleMultiplication EOF )
-            // InternalGames.g:2090:2: iv_ruleMultiplication= ruleMultiplication EOF
+            // InternalGames.g:2090:55: (iv_ruleMultiplication= ruleMultiplication EOF )
+            // InternalGames.g:2091:2: iv_ruleMultiplication= ruleMultiplication EOF
             {
              newCompositeNode(grammarAccess.getMultiplicationRule()); 
             pushFollow(FOLLOW_1);
@@ -5027,7 +5018,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleMultiplication"
-    // InternalGames.g:2096:1: ruleMultiplication returns [EObject current=null] : (this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )* ) ;
+    // InternalGames.g:2097:1: ruleMultiplication returns [EObject current=null] : (this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )* ) ;
     public final EObject ruleMultiplication() throws RecognitionException {
         EObject current = null;
 
@@ -5042,11 +5033,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:2102:2: ( (this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )* ) )
-            // InternalGames.g:2103:2: (this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )* )
+            // InternalGames.g:2103:2: ( (this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )* ) )
+            // InternalGames.g:2104:2: (this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )* )
             {
-            // InternalGames.g:2103:2: (this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )* )
-            // InternalGames.g:2104:3: this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )*
+            // InternalGames.g:2104:2: (this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )* )
+            // InternalGames.g:2105:3: this_Primary_0= rulePrimary ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )*
             {
 
             			newCompositeNode(grammarAccess.getMultiplicationAccess().getPrimaryParserRuleCall_0());
@@ -5060,7 +5051,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             			current = this_Primary_0;
             			afterParserOrEnumRuleCall();
             		
-            // InternalGames.g:2112:3: ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )*
+            // InternalGames.g:2113:3: ( ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) ) )*
             loop28:
             do {
                 int alt28=2;
@@ -5073,9 +5064,9 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                 switch (alt28) {
             	case 1 :
-            	    // InternalGames.g:2113:4: ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) )
+            	    // InternalGames.g:2114:4: ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) ) ( (lv_right_5_0= rulePrimary ) )
             	    {
-            	    // InternalGames.g:2113:4: ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) )
+            	    // InternalGames.g:2114:4: ( ( () otherlv_2= '*' ) | ( () otherlv_4= '/' ) )
             	    int alt27=2;
             	    int LA27_0 = input.LA(1);
 
@@ -5093,13 +5084,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             	    }
             	    switch (alt27) {
             	        case 1 :
-            	            // InternalGames.g:2114:5: ( () otherlv_2= '*' )
+            	            // InternalGames.g:2115:5: ( () otherlv_2= '*' )
             	            {
-            	            // InternalGames.g:2114:5: ( () otherlv_2= '*' )
-            	            // InternalGames.g:2115:6: () otherlv_2= '*'
+            	            // InternalGames.g:2115:5: ( () otherlv_2= '*' )
+            	            // InternalGames.g:2116:6: () otherlv_2= '*'
             	            {
-            	            // InternalGames.g:2115:6: ()
-            	            // InternalGames.g:2116:7: 
+            	            // InternalGames.g:2116:6: ()
+            	            // InternalGames.g:2117:7: 
             	            {
 
             	            							current = forceCreateModelElementAndSet(
@@ -5120,13 +5111,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
             	            }
             	            break;
             	        case 2 :
-            	            // InternalGames.g:2128:5: ( () otherlv_4= '/' )
+            	            // InternalGames.g:2129:5: ( () otherlv_4= '/' )
             	            {
-            	            // InternalGames.g:2128:5: ( () otherlv_4= '/' )
-            	            // InternalGames.g:2129:6: () otherlv_4= '/'
+            	            // InternalGames.g:2129:5: ( () otherlv_4= '/' )
+            	            // InternalGames.g:2130:6: () otherlv_4= '/'
             	            {
-            	            // InternalGames.g:2129:6: ()
-            	            // InternalGames.g:2130:7: 
+            	            // InternalGames.g:2130:6: ()
+            	            // InternalGames.g:2131:7: 
             	            {
 
             	            							current = forceCreateModelElementAndSet(
@@ -5149,11 +5140,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             	    }
 
-            	    // InternalGames.g:2142:4: ( (lv_right_5_0= rulePrimary ) )
-            	    // InternalGames.g:2143:5: (lv_right_5_0= rulePrimary )
+            	    // InternalGames.g:2143:4: ( (lv_right_5_0= rulePrimary ) )
+            	    // InternalGames.g:2144:5: (lv_right_5_0= rulePrimary )
             	    {
-            	    // InternalGames.g:2143:5: (lv_right_5_0= rulePrimary )
-            	    // InternalGames.g:2144:6: lv_right_5_0= rulePrimary
+            	    // InternalGames.g:2144:5: (lv_right_5_0= rulePrimary )
+            	    // InternalGames.g:2145:6: lv_right_5_0= rulePrimary
             	    {
 
             	    						newCompositeNode(grammarAccess.getMultiplicationAccess().getRightPrimaryParserRuleCall_1_1_0());
@@ -5212,7 +5203,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "entryRulePrimary"
-    // InternalGames.g:2166:1: entryRulePrimary returns [EObject current=null] : iv_rulePrimary= rulePrimary EOF ;
+    // InternalGames.g:2167:1: entryRulePrimary returns [EObject current=null] : iv_rulePrimary= rulePrimary EOF ;
     public final EObject entryRulePrimary() throws RecognitionException {
         EObject current = null;
 
@@ -5220,8 +5211,8 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
         try {
-            // InternalGames.g:2166:48: (iv_rulePrimary= rulePrimary EOF )
-            // InternalGames.g:2167:2: iv_rulePrimary= rulePrimary EOF
+            // InternalGames.g:2167:48: (iv_rulePrimary= rulePrimary EOF )
+            // InternalGames.g:2168:2: iv_rulePrimary= rulePrimary EOF
             {
              newCompositeNode(grammarAccess.getPrimaryRule()); 
             pushFollow(FOLLOW_1);
@@ -5248,7 +5239,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "rulePrimary"
-    // InternalGames.g:2173:1: rulePrimary returns [EObject current=null] : ( (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' ) | ( () ( (lv_value_4_0= RULE_INT ) ) ) | ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) ) | ( () ( (lv_target_8_0= ruleLValue ) ) ) | ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) ) ) ;
+    // InternalGames.g:2174:1: rulePrimary returns [EObject current=null] : ( (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' ) | ( () ( (lv_value_4_0= RULE_INT ) ) ) | ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) ) | ( () ( (lv_target_8_0= ruleLValue ) ) ) | ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) ) ) ;
     public final EObject rulePrimary() throws RecognitionException {
         EObject current = null;
 
@@ -5269,10 +5260,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:2179:2: ( ( (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' ) | ( () ( (lv_value_4_0= RULE_INT ) ) ) | ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) ) | ( () ( (lv_target_8_0= ruleLValue ) ) ) | ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) ) ) )
-            // InternalGames.g:2180:2: ( (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' ) | ( () ( (lv_value_4_0= RULE_INT ) ) ) | ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) ) | ( () ( (lv_target_8_0= ruleLValue ) ) ) | ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) ) )
+            // InternalGames.g:2180:2: ( ( (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' ) | ( () ( (lv_value_4_0= RULE_INT ) ) ) | ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) ) | ( () ( (lv_target_8_0= ruleLValue ) ) ) | ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) ) ) )
+            // InternalGames.g:2181:2: ( (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' ) | ( () ( (lv_value_4_0= RULE_INT ) ) ) | ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) ) | ( () ( (lv_target_8_0= ruleLValue ) ) ) | ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) ) )
             {
-            // InternalGames.g:2180:2: ( (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' ) | ( () ( (lv_value_4_0= RULE_INT ) ) ) | ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) ) | ( () ( (lv_target_8_0= ruleLValue ) ) ) | ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) ) )
+            // InternalGames.g:2181:2: ( (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' ) | ( () ( (lv_value_4_0= RULE_INT ) ) ) | ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) ) | ( () ( (lv_target_8_0= ruleLValue ) ) ) | ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) ) )
             int alt30=5;
             switch ( input.LA(1) ) {
             case 32:
@@ -5310,10 +5301,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             switch (alt30) {
                 case 1 :
-                    // InternalGames.g:2181:3: (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' )
+                    // InternalGames.g:2182:3: (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' )
                     {
-                    // InternalGames.g:2181:3: (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' )
-                    // InternalGames.g:2182:4: otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')'
+                    // InternalGames.g:2182:3: (otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')' )
+                    // InternalGames.g:2183:4: otherlv_0= '(' this_Expression_1= ruleExpression otherlv_2= ')'
                     {
                     otherlv_0=(Token)match(input,32,FOLLOW_16); 
 
@@ -5342,13 +5333,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:2200:3: ( () ( (lv_value_4_0= RULE_INT ) ) )
+                    // InternalGames.g:2201:3: ( () ( (lv_value_4_0= RULE_INT ) ) )
                     {
-                    // InternalGames.g:2200:3: ( () ( (lv_value_4_0= RULE_INT ) ) )
-                    // InternalGames.g:2201:4: () ( (lv_value_4_0= RULE_INT ) )
+                    // InternalGames.g:2201:3: ( () ( (lv_value_4_0= RULE_INT ) ) )
+                    // InternalGames.g:2202:4: () ( (lv_value_4_0= RULE_INT ) )
                     {
-                    // InternalGames.g:2201:4: ()
-                    // InternalGames.g:2202:5: 
+                    // InternalGames.g:2202:4: ()
+                    // InternalGames.g:2203:5: 
                     {
 
                     					current = forceCreateModelElement(
@@ -5358,11 +5349,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     }
 
-                    // InternalGames.g:2208:4: ( (lv_value_4_0= RULE_INT ) )
-                    // InternalGames.g:2209:5: (lv_value_4_0= RULE_INT )
+                    // InternalGames.g:2209:4: ( (lv_value_4_0= RULE_INT ) )
+                    // InternalGames.g:2210:5: (lv_value_4_0= RULE_INT )
                     {
-                    // InternalGames.g:2209:5: (lv_value_4_0= RULE_INT )
-                    // InternalGames.g:2210:6: lv_value_4_0= RULE_INT
+                    // InternalGames.g:2210:5: (lv_value_4_0= RULE_INT )
+                    // InternalGames.g:2211:6: lv_value_4_0= RULE_INT
                     {
                     lv_value_4_0=(Token)match(input,RULE_INT,FOLLOW_2); 
 
@@ -5391,13 +5382,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:2228:3: ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) )
+                    // InternalGames.g:2229:3: ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) )
                     {
-                    // InternalGames.g:2228:3: ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) )
-                    // InternalGames.g:2229:4: () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) )
+                    // InternalGames.g:2229:3: ( () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) ) )
+                    // InternalGames.g:2230:4: () ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) )
                     {
-                    // InternalGames.g:2229:4: ()
-                    // InternalGames.g:2230:5: 
+                    // InternalGames.g:2230:4: ()
+                    // InternalGames.g:2231:5: 
                     {
 
                     					current = forceCreateModelElement(
@@ -5407,13 +5398,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     }
 
-                    // InternalGames.g:2236:4: ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) )
-                    // InternalGames.g:2237:5: ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) )
+                    // InternalGames.g:2237:4: ( ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) ) )
+                    // InternalGames.g:2238:5: ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) )
                     {
-                    // InternalGames.g:2237:5: ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) )
-                    // InternalGames.g:2238:6: (lv_value_6_1= 'true' | lv_value_6_2= 'false' )
+                    // InternalGames.g:2238:5: ( (lv_value_6_1= 'true' | lv_value_6_2= 'false' ) )
+                    // InternalGames.g:2239:6: (lv_value_6_1= 'true' | lv_value_6_2= 'false' )
                     {
-                    // InternalGames.g:2238:6: (lv_value_6_1= 'true' | lv_value_6_2= 'false' )
+                    // InternalGames.g:2239:6: (lv_value_6_1= 'true' | lv_value_6_2= 'false' )
                     int alt29=2;
                     int LA29_0 = input.LA(1);
 
@@ -5431,7 +5422,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     switch (alt29) {
                         case 1 :
-                            // InternalGames.g:2239:7: lv_value_6_1= 'true'
+                            // InternalGames.g:2240:7: lv_value_6_1= 'true'
                             {
                             lv_value_6_1=(Token)match(input,54,FOLLOW_2); 
 
@@ -5447,7 +5438,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                             }
                             break;
                         case 2 :
-                            // InternalGames.g:2250:7: lv_value_6_2= 'false'
+                            // InternalGames.g:2251:7: lv_value_6_2= 'false'
                             {
                             lv_value_6_2=(Token)match(input,55,FOLLOW_2); 
 
@@ -5478,13 +5469,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 4 :
-                    // InternalGames.g:2265:3: ( () ( (lv_target_8_0= ruleLValue ) ) )
+                    // InternalGames.g:2266:3: ( () ( (lv_target_8_0= ruleLValue ) ) )
                     {
-                    // InternalGames.g:2265:3: ( () ( (lv_target_8_0= ruleLValue ) ) )
-                    // InternalGames.g:2266:4: () ( (lv_target_8_0= ruleLValue ) )
+                    // InternalGames.g:2266:3: ( () ( (lv_target_8_0= ruleLValue ) ) )
+                    // InternalGames.g:2267:4: () ( (lv_target_8_0= ruleLValue ) )
                     {
-                    // InternalGames.g:2266:4: ()
-                    // InternalGames.g:2267:5: 
+                    // InternalGames.g:2267:4: ()
+                    // InternalGames.g:2268:5: 
                     {
 
                     					current = forceCreateModelElement(
@@ -5494,11 +5485,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     }
 
-                    // InternalGames.g:2273:4: ( (lv_target_8_0= ruleLValue ) )
-                    // InternalGames.g:2274:5: (lv_target_8_0= ruleLValue )
+                    // InternalGames.g:2274:4: ( (lv_target_8_0= ruleLValue ) )
+                    // InternalGames.g:2275:5: (lv_target_8_0= ruleLValue )
                     {
-                    // InternalGames.g:2274:5: (lv_target_8_0= ruleLValue )
-                    // InternalGames.g:2275:6: lv_target_8_0= ruleLValue
+                    // InternalGames.g:2275:5: (lv_target_8_0= ruleLValue )
+                    // InternalGames.g:2276:6: lv_target_8_0= ruleLValue
                     {
 
                     						newCompositeNode(grammarAccess.getPrimaryAccess().getTargetLValueParserRuleCall_3_1_0());
@@ -5532,13 +5523,13 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 5 :
-                    // InternalGames.g:2294:3: ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) )
+                    // InternalGames.g:2295:3: ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) )
                     {
-                    // InternalGames.g:2294:3: ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) )
-                    // InternalGames.g:2295:4: () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) )
+                    // InternalGames.g:2295:3: ( () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) ) )
+                    // InternalGames.g:2296:4: () otherlv_10= '!' ( (lv_expression_11_0= rulePrimary ) )
                     {
-                    // InternalGames.g:2295:4: ()
-                    // InternalGames.g:2296:5: 
+                    // InternalGames.g:2296:4: ()
+                    // InternalGames.g:2297:5: 
                     {
 
                     					current = forceCreateModelElement(
@@ -5552,11 +5543,11 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
                     				newLeafNode(otherlv_10, grammarAccess.getPrimaryAccess().getExclamationMarkKeyword_4_1());
                     			
-                    // InternalGames.g:2306:4: ( (lv_expression_11_0= rulePrimary ) )
-                    // InternalGames.g:2307:5: (lv_expression_11_0= rulePrimary )
+                    // InternalGames.g:2307:4: ( (lv_expression_11_0= rulePrimary ) )
+                    // InternalGames.g:2308:5: (lv_expression_11_0= rulePrimary )
                     {
-                    // InternalGames.g:2307:5: (lv_expression_11_0= rulePrimary )
-                    // InternalGames.g:2308:6: lv_expression_11_0= rulePrimary
+                    // InternalGames.g:2308:5: (lv_expression_11_0= rulePrimary )
+                    // InternalGames.g:2309:6: lv_expression_11_0= rulePrimary
                     {
 
                     						newCompositeNode(grammarAccess.getPrimaryAccess().getExpressionPrimaryParserRuleCall_4_2_0());
@@ -5612,7 +5603,7 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
 
     // $ANTLR start "ruleVarKind"
-    // InternalGames.g:2330:1: ruleVarKind returns [Enumerator current=null] : ( (enumLiteral_0= 'VAR' ) | (enumLiteral_1= 'RESOURCE' ) | (enumLiteral_2= 'MILITARY' ) ) ;
+    // InternalGames.g:2331:1: ruleVarKind returns [Enumerator current=null] : ( (enumLiteral_0= 'VAR' ) | (enumLiteral_1= 'RESOURCE' ) | (enumLiteral_2= 'MILITARY' ) ) ;
     public final Enumerator ruleVarKind() throws RecognitionException {
         Enumerator current = null;
 
@@ -5624,10 +5615,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
         	enterRule();
 
         try {
-            // InternalGames.g:2336:2: ( ( (enumLiteral_0= 'VAR' ) | (enumLiteral_1= 'RESOURCE' ) | (enumLiteral_2= 'MILITARY' ) ) )
-            // InternalGames.g:2337:2: ( (enumLiteral_0= 'VAR' ) | (enumLiteral_1= 'RESOURCE' ) | (enumLiteral_2= 'MILITARY' ) )
+            // InternalGames.g:2337:2: ( ( (enumLiteral_0= 'VAR' ) | (enumLiteral_1= 'RESOURCE' ) | (enumLiteral_2= 'MILITARY' ) ) )
+            // InternalGames.g:2338:2: ( (enumLiteral_0= 'VAR' ) | (enumLiteral_1= 'RESOURCE' ) | (enumLiteral_2= 'MILITARY' ) )
             {
-            // InternalGames.g:2337:2: ( (enumLiteral_0= 'VAR' ) | (enumLiteral_1= 'RESOURCE' ) | (enumLiteral_2= 'MILITARY' ) )
+            // InternalGames.g:2338:2: ( (enumLiteral_0= 'VAR' ) | (enumLiteral_1= 'RESOURCE' ) | (enumLiteral_2= 'MILITARY' ) )
             int alt31=3;
             switch ( input.LA(1) ) {
             case 57:
@@ -5654,10 +5645,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
 
             switch (alt31) {
                 case 1 :
-                    // InternalGames.g:2338:3: (enumLiteral_0= 'VAR' )
+                    // InternalGames.g:2339:3: (enumLiteral_0= 'VAR' )
                     {
-                    // InternalGames.g:2338:3: (enumLiteral_0= 'VAR' )
-                    // InternalGames.g:2339:4: enumLiteral_0= 'VAR'
+                    // InternalGames.g:2339:3: (enumLiteral_0= 'VAR' )
+                    // InternalGames.g:2340:4: enumLiteral_0= 'VAR'
                     {
                     enumLiteral_0=(Token)match(input,57,FOLLOW_2); 
 
@@ -5671,10 +5662,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:2346:3: (enumLiteral_1= 'RESOURCE' )
+                    // InternalGames.g:2347:3: (enumLiteral_1= 'RESOURCE' )
                     {
-                    // InternalGames.g:2346:3: (enumLiteral_1= 'RESOURCE' )
-                    // InternalGames.g:2347:4: enumLiteral_1= 'RESOURCE'
+                    // InternalGames.g:2347:3: (enumLiteral_1= 'RESOURCE' )
+                    // InternalGames.g:2348:4: enumLiteral_1= 'RESOURCE'
                     {
                     enumLiteral_1=(Token)match(input,58,FOLLOW_2); 
 
@@ -5688,10 +5679,10 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:2354:3: (enumLiteral_2= 'MILITARY' )
+                    // InternalGames.g:2355:3: (enumLiteral_2= 'MILITARY' )
                     {
-                    // InternalGames.g:2354:3: (enumLiteral_2= 'MILITARY' )
-                    // InternalGames.g:2355:4: enumLiteral_2= 'MILITARY'
+                    // InternalGames.g:2355:3: (enumLiteral_2= 'MILITARY' )
+                    // InternalGames.g:2356:4: enumLiteral_2= 'MILITARY'
                     {
                     enumLiteral_2=(Token)match(input,59,FOLLOW_2); 
 
@@ -5728,103 +5719,47 @@ public class InternalGamesParser extends AbstractInternalAntlrParser {
     // Delegated rules
 
 
-    protected DFA1 dfa1 = new DFA1(this);
     protected DFA16 dfa16 = new DFA16(this);
-    static final String dfa_1s = "\25\uffff";
-    static final String dfa_2s = "\1\1\24\uffff";
-    static final String dfa_3s = "\1\13\1\uffff\1\4\1\uffff\1\14\1\15\1\14\1\4\1\16\1\17\1\14\1\4\1\16\1\20\1\4\1\21\1\22\1\4\1\21\1\16\1\uffff";
-    static final String dfa_4s = "\1\73\1\uffff\1\4\1\uffff\1\14\1\15\1\14\1\4\1\16\1\17\1\14\1\4\1\16\1\20\1\4\1\21\1\22\1\4\1\21\1\16\1\uffff";
-    static final String dfa_5s = "\1\uffff\1\2\1\uffff\1\1\20\uffff\1\1";
-    static final String dfa_6s = "\25\uffff}>";
-    static final String[] dfa_7s = {
-            "\1\2\1\uffff\1\3\1\uffff\1\1\6\uffff\1\3\7\uffff\2\3\5\uffff\1\1\23\uffff\3\3",
-            "",
-            "\1\4",
-            "",
-            "\1\5",
-            "\1\6",
-            "\1\7",
-            "\1\10",
-            "\1\11",
-            "\1\12",
-            "\1\13",
-            "\1\14",
-            "\1\15",
-            "\1\16",
-            "\1\17",
-            "\1\20",
-            "\1\21",
-            "\1\22",
-            "\1\23",
-            "\1\24",
-            ""
-    };
-
-    static final short[] dfa_1 = DFA.unpackEncodedString(dfa_1s);
-    static final short[] dfa_2 = DFA.unpackEncodedString(dfa_2s);
-    static final char[] dfa_3 = DFA.unpackEncodedStringToUnsignedChars(dfa_3s);
-    static final char[] dfa_4 = DFA.unpackEncodedStringToUnsignedChars(dfa_4s);
-    static final short[] dfa_5 = DFA.unpackEncodedString(dfa_5s);
-    static final short[] dfa_6 = DFA.unpackEncodedString(dfa_6s);
-    static final short[][] dfa_7 = unpackEncodedStringArray(dfa_7s);
-
-    class DFA1 extends DFA {
-
-        public DFA1(BaseRecognizer recognizer) {
-            this.recognizer = recognizer;
-            this.decisionNumber = 1;
-            this.eot = dfa_1;
-            this.eof = dfa_2;
-            this.min = dfa_3;
-            this.max = dfa_4;
-            this.accept = dfa_5;
-            this.special = dfa_6;
-            this.transition = dfa_7;
-        }
-        public String getDescription() {
-            return "()* loopback of 80:3: ( (lv_elements_0_0= ruleTopLevel ) )*";
-        }
-    }
-    static final String dfa_8s = "\12\uffff";
-    static final String dfa_9s = "\1\4\3\uffff\1\21\2\uffff\1\4\2\21";
-    static final String dfa_10s = "\1\73\3\uffff\1\65\2\uffff\1\27\2\65";
-    static final String dfa_11s = "\1\uffff\1\1\1\2\1\3\1\uffff\1\4\1\5\3\uffff";
-    static final String dfa_12s = "\12\uffff}>";
-    static final String[] dfa_13s = {
+    static final String dfa_1s = "\12\uffff";
+    static final String dfa_2s = "\1\4\3\uffff\1\21\1\uffff\1\4\1\uffff\2\21";
+    static final String dfa_3s = "\1\73\3\uffff\1\65\1\uffff\1\27\1\uffff\2\65";
+    static final String dfa_4s = "\1\uffff\1\1\1\2\1\3\1\uffff\1\4\1\uffff\1\5\2\uffff";
+    static final String dfa_5s = "\12\uffff}>";
+    static final String[] dfa_6s = {
             "\1\4\1\3\32\uffff\1\3\5\uffff\1\2\1\uffff\1\1\15\uffff\3\3\3\5",
             "",
             "",
             "",
-            "\1\3\1\uffff\1\6\27\uffff\1\7\12\3",
-            "",
+            "\1\3\1\uffff\1\7\27\uffff\1\6\12\3",
             "",
             "\1\11\22\uffff\1\10",
-            "\1\3\1\uffff\1\6\30\uffff\12\3",
-            "\1\3\1\uffff\1\6\30\uffff\12\3"
+            "",
+            "\1\3\1\uffff\1\7\30\uffff\12\3",
+            "\1\3\1\uffff\1\7\30\uffff\12\3"
     };
 
-    static final short[] dfa_8 = DFA.unpackEncodedString(dfa_8s);
-    static final char[] dfa_9 = DFA.unpackEncodedStringToUnsignedChars(dfa_9s);
-    static final char[] dfa_10 = DFA.unpackEncodedStringToUnsignedChars(dfa_10s);
-    static final short[] dfa_11 = DFA.unpackEncodedString(dfa_11s);
-    static final short[] dfa_12 = DFA.unpackEncodedString(dfa_12s);
-    static final short[][] dfa_13 = unpackEncodedStringArray(dfa_13s);
+    static final short[] dfa_1 = DFA.unpackEncodedString(dfa_1s);
+    static final char[] dfa_2 = DFA.unpackEncodedStringToUnsignedChars(dfa_2s);
+    static final char[] dfa_3 = DFA.unpackEncodedStringToUnsignedChars(dfa_3s);
+    static final short[] dfa_4 = DFA.unpackEncodedString(dfa_4s);
+    static final short[] dfa_5 = DFA.unpackEncodedString(dfa_5s);
+    static final short[][] dfa_6 = unpackEncodedStringArray(dfa_6s);
 
     class DFA16 extends DFA {
 
         public DFA16(BaseRecognizer recognizer) {
             this.recognizer = recognizer;
             this.decisionNumber = 16;
-            this.eot = dfa_8;
-            this.eof = dfa_8;
-            this.min = dfa_9;
-            this.max = dfa_10;
-            this.accept = dfa_11;
-            this.special = dfa_12;
-            this.transition = dfa_13;
+            this.eot = dfa_1;
+            this.eof = dfa_1;
+            this.min = dfa_2;
+            this.max = dfa_3;
+            this.accept = dfa_4;
+            this.special = dfa_5;
+            this.transition = dfa_6;
         }
         public String getDescription() {
-            return "1270:2: (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment )";
+            return "1261:2: (this_Conditional_0= ruleConditional | this_PrintStmt_1= rulePrintStmt | this_ExpressionStmt_2= ruleExpressionStmt | this_IntVar_3= ruleIntVar | this_Assignment_4= ruleAssignment )";
         }
     }
  

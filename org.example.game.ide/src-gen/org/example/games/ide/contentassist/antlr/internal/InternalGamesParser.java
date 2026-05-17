@@ -2238,45 +2238,40 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__TopLevel__Alternatives"
-    // InternalGames.g:743:1: rule__TopLevel__Alternatives : ( ( ruleGame ) | ( ruleRule ) | ( rulePlayer ) | ( ruleIntVar ) | ( ruleCondition ) | ( ruleDecision ) );
+    // InternalGames.g:743:1: rule__TopLevel__Alternatives : ( ( ruleRule ) | ( rulePlayer ) | ( ruleIntVar ) | ( ruleCondition ) | ( ruleDecision ) );
     public final void rule__TopLevel__Alternatives() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:747:1: ( ( ruleGame ) | ( ruleRule ) | ( rulePlayer ) | ( ruleIntVar ) | ( ruleCondition ) | ( ruleDecision ) )
-            int alt1=6;
+            // InternalGames.g:747:1: ( ( ruleRule ) | ( rulePlayer ) | ( ruleIntVar ) | ( ruleCondition ) | ( ruleDecision ) )
+            int alt1=5;
             switch ( input.LA(1) ) {
-            case 22:
+            case 24:
                 {
                 alt1=1;
                 }
                 break;
-            case 24:
-                {
-                alt1=2;
-                }
-                break;
             case 31:
                 {
-                alt1=3;
+                alt1=2;
                 }
                 break;
             case 19:
             case 20:
             case 21:
                 {
-                alt1=4;
+                alt1=3;
                 }
                 break;
             case 39:
                 {
-                alt1=5;
+                alt1=4;
                 }
                 break;
             case 40:
                 {
-                alt1=6;
+                alt1=5;
                 }
                 break;
             default:
@@ -2288,18 +2283,18 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
             switch (alt1) {
                 case 1 :
-                    // InternalGames.g:748:2: ( ruleGame )
+                    // InternalGames.g:748:2: ( ruleRule )
                     {
-                    // InternalGames.g:748:2: ( ruleGame )
-                    // InternalGames.g:749:3: ruleGame
+                    // InternalGames.g:748:2: ( ruleRule )
+                    // InternalGames.g:749:3: ruleRule
                     {
-                     before(grammarAccess.getTopLevelAccess().getGameParserRuleCall_0()); 
+                     before(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_0()); 
                     pushFollow(FOLLOW_2);
-                    ruleGame();
+                    ruleRule();
 
                     state._fsp--;
 
-                     after(grammarAccess.getTopLevelAccess().getGameParserRuleCall_0()); 
+                     after(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_0()); 
 
                     }
 
@@ -2307,18 +2302,18 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:754:2: ( ruleRule )
+                    // InternalGames.g:754:2: ( rulePlayer )
                     {
-                    // InternalGames.g:754:2: ( ruleRule )
-                    // InternalGames.g:755:3: ruleRule
+                    // InternalGames.g:754:2: ( rulePlayer )
+                    // InternalGames.g:755:3: rulePlayer
                     {
-                     before(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_1()); 
+                     before(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_1()); 
                     pushFollow(FOLLOW_2);
-                    ruleRule();
+                    rulePlayer();
 
                     state._fsp--;
 
-                     after(grammarAccess.getTopLevelAccess().getRuleParserRuleCall_1()); 
+                     after(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_1()); 
 
                     }
 
@@ -2326,18 +2321,18 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:760:2: ( rulePlayer )
+                    // InternalGames.g:760:2: ( ruleIntVar )
                     {
-                    // InternalGames.g:760:2: ( rulePlayer )
-                    // InternalGames.g:761:3: rulePlayer
+                    // InternalGames.g:760:2: ( ruleIntVar )
+                    // InternalGames.g:761:3: ruleIntVar
                     {
-                     before(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_2()); 
+                     before(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_2()); 
                     pushFollow(FOLLOW_2);
-                    rulePlayer();
+                    ruleIntVar();
 
                     state._fsp--;
 
-                     after(grammarAccess.getTopLevelAccess().getPlayerParserRuleCall_2()); 
+                     after(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_2()); 
 
                     }
 
@@ -2345,18 +2340,18 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 4 :
-                    // InternalGames.g:766:2: ( ruleIntVar )
+                    // InternalGames.g:766:2: ( ruleCondition )
                     {
-                    // InternalGames.g:766:2: ( ruleIntVar )
-                    // InternalGames.g:767:3: ruleIntVar
+                    // InternalGames.g:766:2: ( ruleCondition )
+                    // InternalGames.g:767:3: ruleCondition
                     {
-                     before(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_3()); 
+                     before(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_3()); 
                     pushFollow(FOLLOW_2);
-                    ruleIntVar();
+                    ruleCondition();
 
                     state._fsp--;
 
-                     after(grammarAccess.getTopLevelAccess().getIntVarParserRuleCall_3()); 
+                     after(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_3()); 
 
                     }
 
@@ -2364,37 +2359,18 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 5 :
-                    // InternalGames.g:772:2: ( ruleCondition )
+                    // InternalGames.g:772:2: ( ruleDecision )
                     {
-                    // InternalGames.g:772:2: ( ruleCondition )
-                    // InternalGames.g:773:3: ruleCondition
+                    // InternalGames.g:772:2: ( ruleDecision )
+                    // InternalGames.g:773:3: ruleDecision
                     {
-                     before(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_4()); 
-                    pushFollow(FOLLOW_2);
-                    ruleCondition();
-
-                    state._fsp--;
-
-                     after(grammarAccess.getTopLevelAccess().getConditionParserRuleCall_4()); 
-
-                    }
-
-
-                    }
-                    break;
-                case 6 :
-                    // InternalGames.g:778:2: ( ruleDecision )
-                    {
-                    // InternalGames.g:778:2: ( ruleDecision )
-                    // InternalGames.g:779:3: ruleDecision
-                    {
-                     before(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_5()); 
+                     before(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_4()); 
                     pushFollow(FOLLOW_2);
                     ruleDecision();
 
                     state._fsp--;
 
-                     after(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_5()); 
+                     after(grammarAccess.getTopLevelAccess().getDecisionParserRuleCall_4()); 
 
                     }
 
@@ -2419,13 +2395,13 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Type__NameAlternatives_0"
-    // InternalGames.g:788:1: rule__Type__NameAlternatives_0 : ( ( 'int' ) | ( 'boolean' ) );
+    // InternalGames.g:782:1: rule__Type__NameAlternatives_0 : ( ( 'int' ) | ( 'boolean' ) );
     public final void rule__Type__NameAlternatives_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:792:1: ( ( 'int' ) | ( 'boolean' ) )
+            // InternalGames.g:786:1: ( ( 'int' ) | ( 'boolean' ) )
             int alt2=2;
             int LA2_0 = input.LA(1);
 
@@ -2443,10 +2419,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt2) {
                 case 1 :
-                    // InternalGames.g:793:2: ( 'int' )
+                    // InternalGames.g:787:2: ( 'int' )
                     {
-                    // InternalGames.g:793:2: ( 'int' )
-                    // InternalGames.g:794:3: 'int'
+                    // InternalGames.g:787:2: ( 'int' )
+                    // InternalGames.g:788:3: 'int'
                     {
                      before(grammarAccess.getTypeAccess().getNameIntKeyword_0_0()); 
                     match(input,11,FOLLOW_2); 
@@ -2458,10 +2434,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:799:2: ( 'boolean' )
+                    // InternalGames.g:793:2: ( 'boolean' )
                     {
-                    // InternalGames.g:799:2: ( 'boolean' )
-                    // InternalGames.g:800:3: 'boolean'
+                    // InternalGames.g:793:2: ( 'boolean' )
+                    // InternalGames.g:794:3: 'boolean'
                     {
                      before(grammarAccess.getTypeAccess().getNameBooleanKeyword_0_1()); 
                     match(input,12,FOLLOW_2); 
@@ -2490,21 +2466,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Statement__Alternatives"
-    // InternalGames.g:809:1: rule__Statement__Alternatives : ( ( ruleConditional ) | ( rulePrintStmt ) | ( ruleExpressionStmt ) | ( ruleIntVar ) | ( ruleAssignment ) );
+    // InternalGames.g:803:1: rule__Statement__Alternatives : ( ( ruleConditional ) | ( rulePrintStmt ) | ( ruleExpressionStmt ) | ( ruleIntVar ) | ( ruleAssignment ) );
     public final void rule__Statement__Alternatives() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:813:1: ( ( ruleConditional ) | ( rulePrintStmt ) | ( ruleExpressionStmt ) | ( ruleIntVar ) | ( ruleAssignment ) )
+            // InternalGames.g:807:1: ( ( ruleConditional ) | ( rulePrintStmt ) | ( ruleExpressionStmt ) | ( ruleIntVar ) | ( ruleAssignment ) )
             int alt3=5;
             alt3 = dfa3.predict(input);
             switch (alt3) {
                 case 1 :
-                    // InternalGames.g:814:2: ( ruleConditional )
+                    // InternalGames.g:808:2: ( ruleConditional )
                     {
-                    // InternalGames.g:814:2: ( ruleConditional )
-                    // InternalGames.g:815:3: ruleConditional
+                    // InternalGames.g:808:2: ( ruleConditional )
+                    // InternalGames.g:809:3: ruleConditional
                     {
                      before(grammarAccess.getStatementAccess().getConditionalParserRuleCall_0()); 
                     pushFollow(FOLLOW_2);
@@ -2520,10 +2496,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:820:2: ( rulePrintStmt )
+                    // InternalGames.g:814:2: ( rulePrintStmt )
                     {
-                    // InternalGames.g:820:2: ( rulePrintStmt )
-                    // InternalGames.g:821:3: rulePrintStmt
+                    // InternalGames.g:814:2: ( rulePrintStmt )
+                    // InternalGames.g:815:3: rulePrintStmt
                     {
                      before(grammarAccess.getStatementAccess().getPrintStmtParserRuleCall_1()); 
                     pushFollow(FOLLOW_2);
@@ -2539,10 +2515,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:826:2: ( ruleExpressionStmt )
+                    // InternalGames.g:820:2: ( ruleExpressionStmt )
                     {
-                    // InternalGames.g:826:2: ( ruleExpressionStmt )
-                    // InternalGames.g:827:3: ruleExpressionStmt
+                    // InternalGames.g:820:2: ( ruleExpressionStmt )
+                    // InternalGames.g:821:3: ruleExpressionStmt
                     {
                      before(grammarAccess.getStatementAccess().getExpressionStmtParserRuleCall_2()); 
                     pushFollow(FOLLOW_2);
@@ -2558,10 +2534,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 4 :
-                    // InternalGames.g:832:2: ( ruleIntVar )
+                    // InternalGames.g:826:2: ( ruleIntVar )
                     {
-                    // InternalGames.g:832:2: ( ruleIntVar )
-                    // InternalGames.g:833:3: ruleIntVar
+                    // InternalGames.g:826:2: ( ruleIntVar )
+                    // InternalGames.g:827:3: ruleIntVar
                     {
                      before(grammarAccess.getStatementAccess().getIntVarParserRuleCall_3()); 
                     pushFollow(FOLLOW_2);
@@ -2577,10 +2553,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 5 :
-                    // InternalGames.g:838:2: ( ruleAssignment )
+                    // InternalGames.g:832:2: ( ruleAssignment )
                     {
-                    // InternalGames.g:838:2: ( ruleAssignment )
-                    // InternalGames.g:839:3: ruleAssignment
+                    // InternalGames.g:832:2: ( ruleAssignment )
+                    // InternalGames.g:833:3: ruleAssignment
                     {
                      before(grammarAccess.getStatementAccess().getAssignmentParserRuleCall_4()); 
                     pushFollow(FOLLOW_2);
@@ -2613,37 +2589,37 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Alternatives"
-    // InternalGames.g:848:1: rule__LValue__Alternatives : ( ( ( rule__LValue__Group_0__0 ) ) | ( ( rule__LValue__Group_1__0 ) ) | ( ( rule__LValue__Group_2__0 ) ) );
+    // InternalGames.g:842:1: rule__LValue__Alternatives : ( ( ( rule__LValue__Group_0__0 ) ) | ( ( rule__LValue__Group_1__0 ) ) | ( ( rule__LValue__Group_2__0 ) ) );
     public final void rule__LValue__Alternatives() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:852:1: ( ( ( rule__LValue__Group_0__0 ) ) | ( ( rule__LValue__Group_1__0 ) ) | ( ( rule__LValue__Group_2__0 ) ) )
+            // InternalGames.g:846:1: ( ( ( rule__LValue__Group_0__0 ) ) | ( ( rule__LValue__Group_1__0 ) ) | ( ( rule__LValue__Group_2__0 ) ) )
             int alt4=3;
             int LA4_0 = input.LA(1);
 
             if ( (LA4_0==RULE_ID) ) {
                 int LA4_1 = input.LA(2);
 
-                if ( (LA4_1==52) ) {
-                    int LA4_2 = input.LA(3);
+                if ( (LA4_1==EOF||(LA4_1>=13 && LA4_1<=16)||LA4_1==28||LA4_1==30||LA4_1==43||(LA4_1>=53 && LA4_1<=58)) ) {
+                    alt4=3;
+                }
+                else if ( (LA4_1==52) ) {
+                    int LA4_3 = input.LA(3);
 
-                    if ( (LA4_2==32) ) {
+                    if ( (LA4_3==32) ) {
                         alt4=1;
                     }
-                    else if ( (LA4_2==RULE_ID) ) {
+                    else if ( (LA4_3==RULE_ID) ) {
                         alt4=2;
                     }
                     else {
                         NoViableAltException nvae =
-                            new NoViableAltException("", 4, 2, input);
+                            new NoViableAltException("", 4, 3, input);
 
                         throw nvae;
                     }
-                }
-                else if ( (LA4_1==EOF||(LA4_1>=13 && LA4_1<=16)||LA4_1==28||LA4_1==30||LA4_1==43||(LA4_1>=53 && LA4_1<=58)) ) {
-                    alt4=3;
                 }
                 else {
                     NoViableAltException nvae =
@@ -2660,14 +2636,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt4) {
                 case 1 :
-                    // InternalGames.g:853:2: ( ( rule__LValue__Group_0__0 ) )
+                    // InternalGames.g:847:2: ( ( rule__LValue__Group_0__0 ) )
                     {
-                    // InternalGames.g:853:2: ( ( rule__LValue__Group_0__0 ) )
-                    // InternalGames.g:854:3: ( rule__LValue__Group_0__0 )
+                    // InternalGames.g:847:2: ( ( rule__LValue__Group_0__0 ) )
+                    // InternalGames.g:848:3: ( rule__LValue__Group_0__0 )
                     {
                      before(grammarAccess.getLValueAccess().getGroup_0()); 
-                    // InternalGames.g:855:3: ( rule__LValue__Group_0__0 )
-                    // InternalGames.g:855:4: rule__LValue__Group_0__0
+                    // InternalGames.g:849:3: ( rule__LValue__Group_0__0 )
+                    // InternalGames.g:849:4: rule__LValue__Group_0__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__LValue__Group_0__0();
@@ -2685,14 +2661,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:859:2: ( ( rule__LValue__Group_1__0 ) )
+                    // InternalGames.g:853:2: ( ( rule__LValue__Group_1__0 ) )
                     {
-                    // InternalGames.g:859:2: ( ( rule__LValue__Group_1__0 ) )
-                    // InternalGames.g:860:3: ( rule__LValue__Group_1__0 )
+                    // InternalGames.g:853:2: ( ( rule__LValue__Group_1__0 ) )
+                    // InternalGames.g:854:3: ( rule__LValue__Group_1__0 )
                     {
                      before(grammarAccess.getLValueAccess().getGroup_1()); 
-                    // InternalGames.g:861:3: ( rule__LValue__Group_1__0 )
-                    // InternalGames.g:861:4: rule__LValue__Group_1__0
+                    // InternalGames.g:855:3: ( rule__LValue__Group_1__0 )
+                    // InternalGames.g:855:4: rule__LValue__Group_1__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__LValue__Group_1__0();
@@ -2710,14 +2686,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:865:2: ( ( rule__LValue__Group_2__0 ) )
+                    // InternalGames.g:859:2: ( ( rule__LValue__Group_2__0 ) )
                     {
-                    // InternalGames.g:865:2: ( ( rule__LValue__Group_2__0 ) )
-                    // InternalGames.g:866:3: ( rule__LValue__Group_2__0 )
+                    // InternalGames.g:859:2: ( ( rule__LValue__Group_2__0 ) )
+                    // InternalGames.g:860:3: ( rule__LValue__Group_2__0 )
                     {
                      before(grammarAccess.getLValueAccess().getGroup_2()); 
-                    // InternalGames.g:867:3: ( rule__LValue__Group_2__0 )
-                    // InternalGames.g:867:4: rule__LValue__Group_2__0
+                    // InternalGames.g:861:3: ( rule__LValue__Group_2__0 )
+                    // InternalGames.g:861:4: rule__LValue__Group_2__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__LValue__Group_2__0();
@@ -2752,13 +2728,13 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__OpAlternatives_1_1_0"
-    // InternalGames.g:875:1: rule__ComparisonExpression__OpAlternatives_1_1_0 : ( ( '==' ) | ( '!=' ) | ( '<' ) | ( '>' ) );
+    // InternalGames.g:869:1: rule__ComparisonExpression__OpAlternatives_1_1_0 : ( ( '==' ) | ( '!=' ) | ( '<' ) | ( '>' ) );
     public final void rule__ComparisonExpression__OpAlternatives_1_1_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:879:1: ( ( '==' ) | ( '!=' ) | ( '<' ) | ( '>' ) )
+            // InternalGames.g:873:1: ( ( '==' ) | ( '!=' ) | ( '<' ) | ( '>' ) )
             int alt5=4;
             switch ( input.LA(1) ) {
             case 13:
@@ -2790,10 +2766,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
             switch (alt5) {
                 case 1 :
-                    // InternalGames.g:880:2: ( '==' )
+                    // InternalGames.g:874:2: ( '==' )
                     {
-                    // InternalGames.g:880:2: ( '==' )
-                    // InternalGames.g:881:3: '=='
+                    // InternalGames.g:874:2: ( '==' )
+                    // InternalGames.g:875:3: '=='
                     {
                      before(grammarAccess.getComparisonExpressionAccess().getOpEqualsSignEqualsSignKeyword_1_1_0_0()); 
                     match(input,13,FOLLOW_2); 
@@ -2805,10 +2781,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:886:2: ( '!=' )
+                    // InternalGames.g:880:2: ( '!=' )
                     {
-                    // InternalGames.g:886:2: ( '!=' )
-                    // InternalGames.g:887:3: '!='
+                    // InternalGames.g:880:2: ( '!=' )
+                    // InternalGames.g:881:3: '!='
                     {
                      before(grammarAccess.getComparisonExpressionAccess().getOpExclamationMarkEqualsSignKeyword_1_1_0_1()); 
                     match(input,14,FOLLOW_2); 
@@ -2820,10 +2796,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:892:2: ( '<' )
+                    // InternalGames.g:886:2: ( '<' )
                     {
-                    // InternalGames.g:892:2: ( '<' )
-                    // InternalGames.g:893:3: '<'
+                    // InternalGames.g:886:2: ( '<' )
+                    // InternalGames.g:887:3: '<'
                     {
                      before(grammarAccess.getComparisonExpressionAccess().getOpLessThanSignKeyword_1_1_0_2()); 
                     match(input,15,FOLLOW_2); 
@@ -2835,10 +2811,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 4 :
-                    // InternalGames.g:898:2: ( '>' )
+                    // InternalGames.g:892:2: ( '>' )
                     {
-                    // InternalGames.g:898:2: ( '>' )
-                    // InternalGames.g:899:3: '>'
+                    // InternalGames.g:892:2: ( '>' )
+                    // InternalGames.g:893:3: '>'
                     {
                      before(grammarAccess.getComparisonExpressionAccess().getOpGreaterThanSignKeyword_1_1_0_3()); 
                     match(input,16,FOLLOW_2); 
@@ -2867,13 +2843,13 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Alternatives_1_0"
-    // InternalGames.g:908:1: rule__Addition__Alternatives_1_0 : ( ( ( rule__Addition__Group_1_0_0__0 ) ) | ( ( rule__Addition__Group_1_0_1__0 ) ) );
+    // InternalGames.g:902:1: rule__Addition__Alternatives_1_0 : ( ( ( rule__Addition__Group_1_0_0__0 ) ) | ( ( rule__Addition__Group_1_0_1__0 ) ) );
     public final void rule__Addition__Alternatives_1_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:912:1: ( ( ( rule__Addition__Group_1_0_0__0 ) ) | ( ( rule__Addition__Group_1_0_1__0 ) ) )
+            // InternalGames.g:906:1: ( ( ( rule__Addition__Group_1_0_0__0 ) ) | ( ( rule__Addition__Group_1_0_1__0 ) ) )
             int alt6=2;
             int LA6_0 = input.LA(1);
 
@@ -2891,14 +2867,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt6) {
                 case 1 :
-                    // InternalGames.g:913:2: ( ( rule__Addition__Group_1_0_0__0 ) )
+                    // InternalGames.g:907:2: ( ( rule__Addition__Group_1_0_0__0 ) )
                     {
-                    // InternalGames.g:913:2: ( ( rule__Addition__Group_1_0_0__0 ) )
-                    // InternalGames.g:914:3: ( rule__Addition__Group_1_0_0__0 )
+                    // InternalGames.g:907:2: ( ( rule__Addition__Group_1_0_0__0 ) )
+                    // InternalGames.g:908:3: ( rule__Addition__Group_1_0_0__0 )
                     {
                      before(grammarAccess.getAdditionAccess().getGroup_1_0_0()); 
-                    // InternalGames.g:915:3: ( rule__Addition__Group_1_0_0__0 )
-                    // InternalGames.g:915:4: rule__Addition__Group_1_0_0__0
+                    // InternalGames.g:909:3: ( rule__Addition__Group_1_0_0__0 )
+                    // InternalGames.g:909:4: rule__Addition__Group_1_0_0__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Addition__Group_1_0_0__0();
@@ -2916,14 +2892,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:919:2: ( ( rule__Addition__Group_1_0_1__0 ) )
+                    // InternalGames.g:913:2: ( ( rule__Addition__Group_1_0_1__0 ) )
                     {
-                    // InternalGames.g:919:2: ( ( rule__Addition__Group_1_0_1__0 ) )
-                    // InternalGames.g:920:3: ( rule__Addition__Group_1_0_1__0 )
+                    // InternalGames.g:913:2: ( ( rule__Addition__Group_1_0_1__0 ) )
+                    // InternalGames.g:914:3: ( rule__Addition__Group_1_0_1__0 )
                     {
                      before(grammarAccess.getAdditionAccess().getGroup_1_0_1()); 
-                    // InternalGames.g:921:3: ( rule__Addition__Group_1_0_1__0 )
-                    // InternalGames.g:921:4: rule__Addition__Group_1_0_1__0
+                    // InternalGames.g:915:3: ( rule__Addition__Group_1_0_1__0 )
+                    // InternalGames.g:915:4: rule__Addition__Group_1_0_1__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Addition__Group_1_0_1__0();
@@ -2958,13 +2934,13 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Alternatives_1_0"
-    // InternalGames.g:929:1: rule__Multiplication__Alternatives_1_0 : ( ( ( rule__Multiplication__Group_1_0_0__0 ) ) | ( ( rule__Multiplication__Group_1_0_1__0 ) ) );
+    // InternalGames.g:923:1: rule__Multiplication__Alternatives_1_0 : ( ( ( rule__Multiplication__Group_1_0_0__0 ) ) | ( ( rule__Multiplication__Group_1_0_1__0 ) ) );
     public final void rule__Multiplication__Alternatives_1_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:933:1: ( ( ( rule__Multiplication__Group_1_0_0__0 ) ) | ( ( rule__Multiplication__Group_1_0_1__0 ) ) )
+            // InternalGames.g:927:1: ( ( ( rule__Multiplication__Group_1_0_0__0 ) ) | ( ( rule__Multiplication__Group_1_0_1__0 ) ) )
             int alt7=2;
             int LA7_0 = input.LA(1);
 
@@ -2982,14 +2958,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt7) {
                 case 1 :
-                    // InternalGames.g:934:2: ( ( rule__Multiplication__Group_1_0_0__0 ) )
+                    // InternalGames.g:928:2: ( ( rule__Multiplication__Group_1_0_0__0 ) )
                     {
-                    // InternalGames.g:934:2: ( ( rule__Multiplication__Group_1_0_0__0 ) )
-                    // InternalGames.g:935:3: ( rule__Multiplication__Group_1_0_0__0 )
+                    // InternalGames.g:928:2: ( ( rule__Multiplication__Group_1_0_0__0 ) )
+                    // InternalGames.g:929:3: ( rule__Multiplication__Group_1_0_0__0 )
                     {
                      before(grammarAccess.getMultiplicationAccess().getGroup_1_0_0()); 
-                    // InternalGames.g:936:3: ( rule__Multiplication__Group_1_0_0__0 )
-                    // InternalGames.g:936:4: rule__Multiplication__Group_1_0_0__0
+                    // InternalGames.g:930:3: ( rule__Multiplication__Group_1_0_0__0 )
+                    // InternalGames.g:930:4: rule__Multiplication__Group_1_0_0__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Multiplication__Group_1_0_0__0();
@@ -3007,14 +2983,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:940:2: ( ( rule__Multiplication__Group_1_0_1__0 ) )
+                    // InternalGames.g:934:2: ( ( rule__Multiplication__Group_1_0_1__0 ) )
                     {
-                    // InternalGames.g:940:2: ( ( rule__Multiplication__Group_1_0_1__0 ) )
-                    // InternalGames.g:941:3: ( rule__Multiplication__Group_1_0_1__0 )
+                    // InternalGames.g:934:2: ( ( rule__Multiplication__Group_1_0_1__0 ) )
+                    // InternalGames.g:935:3: ( rule__Multiplication__Group_1_0_1__0 )
                     {
                      before(grammarAccess.getMultiplicationAccess().getGroup_1_0_1()); 
-                    // InternalGames.g:942:3: ( rule__Multiplication__Group_1_0_1__0 )
-                    // InternalGames.g:942:4: rule__Multiplication__Group_1_0_1__0
+                    // InternalGames.g:936:3: ( rule__Multiplication__Group_1_0_1__0 )
+                    // InternalGames.g:936:4: rule__Multiplication__Group_1_0_1__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Multiplication__Group_1_0_1__0();
@@ -3049,13 +3025,13 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Alternatives"
-    // InternalGames.g:950:1: rule__Primary__Alternatives : ( ( ( rule__Primary__Group_0__0 ) ) | ( ( rule__Primary__Group_1__0 ) ) | ( ( rule__Primary__Group_2__0 ) ) | ( ( rule__Primary__Group_3__0 ) ) | ( ( rule__Primary__Group_4__0 ) ) );
+    // InternalGames.g:944:1: rule__Primary__Alternatives : ( ( ( rule__Primary__Group_0__0 ) ) | ( ( rule__Primary__Group_1__0 ) ) | ( ( rule__Primary__Group_2__0 ) ) | ( ( rule__Primary__Group_3__0 ) ) | ( ( rule__Primary__Group_4__0 ) ) );
     public final void rule__Primary__Alternatives() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:954:1: ( ( ( rule__Primary__Group_0__0 ) ) | ( ( rule__Primary__Group_1__0 ) ) | ( ( rule__Primary__Group_2__0 ) ) | ( ( rule__Primary__Group_3__0 ) ) | ( ( rule__Primary__Group_4__0 ) ) )
+            // InternalGames.g:948:1: ( ( ( rule__Primary__Group_0__0 ) ) | ( ( rule__Primary__Group_1__0 ) ) | ( ( rule__Primary__Group_2__0 ) ) | ( ( rule__Primary__Group_3__0 ) ) | ( ( rule__Primary__Group_4__0 ) ) )
             int alt8=5;
             switch ( input.LA(1) ) {
             case 41:
@@ -3093,14 +3069,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
             switch (alt8) {
                 case 1 :
-                    // InternalGames.g:955:2: ( ( rule__Primary__Group_0__0 ) )
+                    // InternalGames.g:949:2: ( ( rule__Primary__Group_0__0 ) )
                     {
-                    // InternalGames.g:955:2: ( ( rule__Primary__Group_0__0 ) )
-                    // InternalGames.g:956:3: ( rule__Primary__Group_0__0 )
+                    // InternalGames.g:949:2: ( ( rule__Primary__Group_0__0 ) )
+                    // InternalGames.g:950:3: ( rule__Primary__Group_0__0 )
                     {
                      before(grammarAccess.getPrimaryAccess().getGroup_0()); 
-                    // InternalGames.g:957:3: ( rule__Primary__Group_0__0 )
-                    // InternalGames.g:957:4: rule__Primary__Group_0__0
+                    // InternalGames.g:951:3: ( rule__Primary__Group_0__0 )
+                    // InternalGames.g:951:4: rule__Primary__Group_0__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Primary__Group_0__0();
@@ -3118,14 +3094,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:961:2: ( ( rule__Primary__Group_1__0 ) )
+                    // InternalGames.g:955:2: ( ( rule__Primary__Group_1__0 ) )
                     {
-                    // InternalGames.g:961:2: ( ( rule__Primary__Group_1__0 ) )
-                    // InternalGames.g:962:3: ( rule__Primary__Group_1__0 )
+                    // InternalGames.g:955:2: ( ( rule__Primary__Group_1__0 ) )
+                    // InternalGames.g:956:3: ( rule__Primary__Group_1__0 )
                     {
                      before(grammarAccess.getPrimaryAccess().getGroup_1()); 
-                    // InternalGames.g:963:3: ( rule__Primary__Group_1__0 )
-                    // InternalGames.g:963:4: rule__Primary__Group_1__0
+                    // InternalGames.g:957:3: ( rule__Primary__Group_1__0 )
+                    // InternalGames.g:957:4: rule__Primary__Group_1__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Primary__Group_1__0();
@@ -3143,14 +3119,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:967:2: ( ( rule__Primary__Group_2__0 ) )
+                    // InternalGames.g:961:2: ( ( rule__Primary__Group_2__0 ) )
                     {
-                    // InternalGames.g:967:2: ( ( rule__Primary__Group_2__0 ) )
-                    // InternalGames.g:968:3: ( rule__Primary__Group_2__0 )
+                    // InternalGames.g:961:2: ( ( rule__Primary__Group_2__0 ) )
+                    // InternalGames.g:962:3: ( rule__Primary__Group_2__0 )
                     {
                      before(grammarAccess.getPrimaryAccess().getGroup_2()); 
-                    // InternalGames.g:969:3: ( rule__Primary__Group_2__0 )
-                    // InternalGames.g:969:4: rule__Primary__Group_2__0
+                    // InternalGames.g:963:3: ( rule__Primary__Group_2__0 )
+                    // InternalGames.g:963:4: rule__Primary__Group_2__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Primary__Group_2__0();
@@ -3168,14 +3144,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 4 :
-                    // InternalGames.g:973:2: ( ( rule__Primary__Group_3__0 ) )
+                    // InternalGames.g:967:2: ( ( rule__Primary__Group_3__0 ) )
                     {
-                    // InternalGames.g:973:2: ( ( rule__Primary__Group_3__0 ) )
-                    // InternalGames.g:974:3: ( rule__Primary__Group_3__0 )
+                    // InternalGames.g:967:2: ( ( rule__Primary__Group_3__0 ) )
+                    // InternalGames.g:968:3: ( rule__Primary__Group_3__0 )
                     {
                      before(grammarAccess.getPrimaryAccess().getGroup_3()); 
-                    // InternalGames.g:975:3: ( rule__Primary__Group_3__0 )
-                    // InternalGames.g:975:4: rule__Primary__Group_3__0
+                    // InternalGames.g:969:3: ( rule__Primary__Group_3__0 )
+                    // InternalGames.g:969:4: rule__Primary__Group_3__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Primary__Group_3__0();
@@ -3193,14 +3169,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 5 :
-                    // InternalGames.g:979:2: ( ( rule__Primary__Group_4__0 ) )
+                    // InternalGames.g:973:2: ( ( rule__Primary__Group_4__0 ) )
                     {
-                    // InternalGames.g:979:2: ( ( rule__Primary__Group_4__0 ) )
-                    // InternalGames.g:980:3: ( rule__Primary__Group_4__0 )
+                    // InternalGames.g:973:2: ( ( rule__Primary__Group_4__0 ) )
+                    // InternalGames.g:974:3: ( rule__Primary__Group_4__0 )
                     {
                      before(grammarAccess.getPrimaryAccess().getGroup_4()); 
-                    // InternalGames.g:981:3: ( rule__Primary__Group_4__0 )
-                    // InternalGames.g:981:4: rule__Primary__Group_4__0
+                    // InternalGames.g:975:3: ( rule__Primary__Group_4__0 )
+                    // InternalGames.g:975:4: rule__Primary__Group_4__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Primary__Group_4__0();
@@ -3235,13 +3211,13 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__ValueAlternatives_2_1_0"
-    // InternalGames.g:989:1: rule__Primary__ValueAlternatives_2_1_0 : ( ( 'true' ) | ( 'false' ) );
+    // InternalGames.g:983:1: rule__Primary__ValueAlternatives_2_1_0 : ( ( 'true' ) | ( 'false' ) );
     public final void rule__Primary__ValueAlternatives_2_1_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:993:1: ( ( 'true' ) | ( 'false' ) )
+            // InternalGames.g:987:1: ( ( 'true' ) | ( 'false' ) )
             int alt9=2;
             int LA9_0 = input.LA(1);
 
@@ -3259,10 +3235,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt9) {
                 case 1 :
-                    // InternalGames.g:994:2: ( 'true' )
+                    // InternalGames.g:988:2: ( 'true' )
                     {
-                    // InternalGames.g:994:2: ( 'true' )
-                    // InternalGames.g:995:3: 'true'
+                    // InternalGames.g:988:2: ( 'true' )
+                    // InternalGames.g:989:3: 'true'
                     {
                      before(grammarAccess.getPrimaryAccess().getValueTrueKeyword_2_1_0_0()); 
                     match(input,17,FOLLOW_2); 
@@ -3274,10 +3250,10 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:1000:2: ( 'false' )
+                    // InternalGames.g:994:2: ( 'false' )
                     {
-                    // InternalGames.g:1000:2: ( 'false' )
-                    // InternalGames.g:1001:3: 'false'
+                    // InternalGames.g:994:2: ( 'false' )
+                    // InternalGames.g:995:3: 'false'
                     {
                      before(grammarAccess.getPrimaryAccess().getValueFalseKeyword_2_1_0_1()); 
                     match(input,18,FOLLOW_2); 
@@ -3306,13 +3282,13 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__VarKind__Alternatives"
-    // InternalGames.g:1010:1: rule__VarKind__Alternatives : ( ( ( 'VAR' ) ) | ( ( 'RESOURCE' ) ) | ( ( 'MILITARY' ) ) );
+    // InternalGames.g:1004:1: rule__VarKind__Alternatives : ( ( ( 'VAR' ) ) | ( ( 'RESOURCE' ) ) | ( ( 'MILITARY' ) ) );
     public final void rule__VarKind__Alternatives() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1014:1: ( ( ( 'VAR' ) ) | ( ( 'RESOURCE' ) ) | ( ( 'MILITARY' ) ) )
+            // InternalGames.g:1008:1: ( ( ( 'VAR' ) ) | ( ( 'RESOURCE' ) ) | ( ( 'MILITARY' ) ) )
             int alt10=3;
             switch ( input.LA(1) ) {
             case 19:
@@ -3339,14 +3315,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
             switch (alt10) {
                 case 1 :
-                    // InternalGames.g:1015:2: ( ( 'VAR' ) )
+                    // InternalGames.g:1009:2: ( ( 'VAR' ) )
                     {
-                    // InternalGames.g:1015:2: ( ( 'VAR' ) )
-                    // InternalGames.g:1016:3: ( 'VAR' )
+                    // InternalGames.g:1009:2: ( ( 'VAR' ) )
+                    // InternalGames.g:1010:3: ( 'VAR' )
                     {
                      before(grammarAccess.getVarKindAccess().getVAREnumLiteralDeclaration_0()); 
-                    // InternalGames.g:1017:3: ( 'VAR' )
-                    // InternalGames.g:1017:4: 'VAR'
+                    // InternalGames.g:1011:3: ( 'VAR' )
+                    // InternalGames.g:1011:4: 'VAR'
                     {
                     match(input,19,FOLLOW_2); 
 
@@ -3360,14 +3336,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:1021:2: ( ( 'RESOURCE' ) )
+                    // InternalGames.g:1015:2: ( ( 'RESOURCE' ) )
                     {
-                    // InternalGames.g:1021:2: ( ( 'RESOURCE' ) )
-                    // InternalGames.g:1022:3: ( 'RESOURCE' )
+                    // InternalGames.g:1015:2: ( ( 'RESOURCE' ) )
+                    // InternalGames.g:1016:3: ( 'RESOURCE' )
                     {
                      before(grammarAccess.getVarKindAccess().getRESOURCEEnumLiteralDeclaration_1()); 
-                    // InternalGames.g:1023:3: ( 'RESOURCE' )
-                    // InternalGames.g:1023:4: 'RESOURCE'
+                    // InternalGames.g:1017:3: ( 'RESOURCE' )
+                    // InternalGames.g:1017:4: 'RESOURCE'
                     {
                     match(input,20,FOLLOW_2); 
 
@@ -3381,14 +3357,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
                     }
                     break;
                 case 3 :
-                    // InternalGames.g:1027:2: ( ( 'MILITARY' ) )
+                    // InternalGames.g:1021:2: ( ( 'MILITARY' ) )
                     {
-                    // InternalGames.g:1027:2: ( ( 'MILITARY' ) )
-                    // InternalGames.g:1028:3: ( 'MILITARY' )
+                    // InternalGames.g:1021:2: ( ( 'MILITARY' ) )
+                    // InternalGames.g:1022:3: ( 'MILITARY' )
                     {
                      before(grammarAccess.getVarKindAccess().getMILITARYEnumLiteralDeclaration_2()); 
-                    // InternalGames.g:1029:3: ( 'MILITARY' )
-                    // InternalGames.g:1029:4: 'MILITARY'
+                    // InternalGames.g:1023:3: ( 'MILITARY' )
+                    // InternalGames.g:1023:4: 'MILITARY'
                     {
                     match(input,21,FOLLOW_2); 
 
@@ -3419,14 +3395,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__Group__0"
-    // InternalGames.g:1037:1: rule__Model__Group__0 : rule__Model__Group__0__Impl rule__Model__Group__1 ;
+    // InternalGames.g:1031:1: rule__Model__Group__0 : rule__Model__Group__0__Impl rule__Model__Group__1 ;
     public final void rule__Model__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1041:1: ( rule__Model__Group__0__Impl rule__Model__Group__1 )
-            // InternalGames.g:1042:2: rule__Model__Group__0__Impl rule__Model__Group__1
+            // InternalGames.g:1035:1: ( rule__Model__Group__0__Impl rule__Model__Group__1 )
+            // InternalGames.g:1036:2: rule__Model__Group__0__Impl rule__Model__Group__1
             {
             pushFollow(FOLLOW_3);
             rule__Model__Group__0__Impl();
@@ -3457,27 +3433,33 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__Group__0__Impl"
-    // InternalGames.g:1049:1: rule__Model__Group__0__Impl : ( ( rule__Model__ElementsAssignment_0 )* ) ;
+    // InternalGames.g:1043:1: rule__Model__Group__0__Impl : ( ( rule__Model__ElementsAssignment_0 )* ) ;
     public final void rule__Model__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1053:1: ( ( ( rule__Model__ElementsAssignment_0 )* ) )
-            // InternalGames.g:1054:1: ( ( rule__Model__ElementsAssignment_0 )* )
+            // InternalGames.g:1047:1: ( ( ( rule__Model__ElementsAssignment_0 )* ) )
+            // InternalGames.g:1048:1: ( ( rule__Model__ElementsAssignment_0 )* )
             {
-            // InternalGames.g:1054:1: ( ( rule__Model__ElementsAssignment_0 )* )
-            // InternalGames.g:1055:2: ( rule__Model__ElementsAssignment_0 )*
+            // InternalGames.g:1048:1: ( ( rule__Model__ElementsAssignment_0 )* )
+            // InternalGames.g:1049:2: ( rule__Model__ElementsAssignment_0 )*
             {
              before(grammarAccess.getModelAccess().getElementsAssignment_0()); 
-            // InternalGames.g:1056:2: ( rule__Model__ElementsAssignment_0 )*
+            // InternalGames.g:1050:2: ( rule__Model__ElementsAssignment_0 )*
             loop11:
             do {
                 int alt11=2;
-                alt11 = dfa11.predict(input);
+                int LA11_0 = input.LA(1);
+
+                if ( ((LA11_0>=19 && LA11_0<=21)||LA11_0==24||LA11_0==31||(LA11_0>=39 && LA11_0<=40)) ) {
+                    alt11=1;
+                }
+
+
                 switch (alt11) {
             	case 1 :
-            	    // InternalGames.g:1056:3: rule__Model__ElementsAssignment_0
+            	    // InternalGames.g:1050:3: rule__Model__ElementsAssignment_0
             	    {
             	    pushFollow(FOLLOW_4);
             	    rule__Model__ElementsAssignment_0();
@@ -3516,14 +3498,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__Group__1"
-    // InternalGames.g:1064:1: rule__Model__Group__1 : rule__Model__Group__1__Impl rule__Model__Group__2 ;
+    // InternalGames.g:1058:1: rule__Model__Group__1 : rule__Model__Group__1__Impl rule__Model__Group__2 ;
     public final void rule__Model__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1068:1: ( rule__Model__Group__1__Impl rule__Model__Group__2 )
-            // InternalGames.g:1069:2: rule__Model__Group__1__Impl rule__Model__Group__2
+            // InternalGames.g:1062:1: ( rule__Model__Group__1__Impl rule__Model__Group__2 )
+            // InternalGames.g:1063:2: rule__Model__Group__1__Impl rule__Model__Group__2
             {
             pushFollow(FOLLOW_3);
             rule__Model__Group__1__Impl();
@@ -3554,20 +3536,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__Group__1__Impl"
-    // InternalGames.g:1076:1: rule__Model__Group__1__Impl : ( ( rule__Model__ActionListAssignment_1 )? ) ;
+    // InternalGames.g:1070:1: rule__Model__Group__1__Impl : ( ( rule__Model__ActionListAssignment_1 )? ) ;
     public final void rule__Model__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1080:1: ( ( ( rule__Model__ActionListAssignment_1 )? ) )
-            // InternalGames.g:1081:1: ( ( rule__Model__ActionListAssignment_1 )? )
+            // InternalGames.g:1074:1: ( ( ( rule__Model__ActionListAssignment_1 )? ) )
+            // InternalGames.g:1075:1: ( ( rule__Model__ActionListAssignment_1 )? )
             {
-            // InternalGames.g:1081:1: ( ( rule__Model__ActionListAssignment_1 )? )
-            // InternalGames.g:1082:2: ( rule__Model__ActionListAssignment_1 )?
+            // InternalGames.g:1075:1: ( ( rule__Model__ActionListAssignment_1 )? )
+            // InternalGames.g:1076:2: ( rule__Model__ActionListAssignment_1 )?
             {
              before(grammarAccess.getModelAccess().getActionListAssignment_1()); 
-            // InternalGames.g:1083:2: ( rule__Model__ActionListAssignment_1 )?
+            // InternalGames.g:1077:2: ( rule__Model__ActionListAssignment_1 )?
             int alt12=2;
             int LA12_0 = input.LA(1);
 
@@ -3576,7 +3558,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt12) {
                 case 1 :
-                    // InternalGames.g:1083:3: rule__Model__ActionListAssignment_1
+                    // InternalGames.g:1077:3: rule__Model__ActionListAssignment_1
                     {
                     pushFollow(FOLLOW_2);
                     rule__Model__ActionListAssignment_1();
@@ -3612,14 +3594,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__Group__2"
-    // InternalGames.g:1091:1: rule__Model__Group__2 : rule__Model__Group__2__Impl rule__Model__Group__3 ;
+    // InternalGames.g:1085:1: rule__Model__Group__2 : rule__Model__Group__2__Impl rule__Model__Group__3 ;
     public final void rule__Model__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1095:1: ( rule__Model__Group__2__Impl rule__Model__Group__3 )
-            // InternalGames.g:1096:2: rule__Model__Group__2__Impl rule__Model__Group__3
+            // InternalGames.g:1089:1: ( rule__Model__Group__2__Impl rule__Model__Group__3 )
+            // InternalGames.g:1090:2: rule__Model__Group__2__Impl rule__Model__Group__3
             {
             pushFollow(FOLLOW_3);
             rule__Model__Group__2__Impl();
@@ -3650,20 +3632,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__Group__2__Impl"
-    // InternalGames.g:1103:1: rule__Model__Group__2__Impl : ( ( rule__Model__GameAssignment_2 )? ) ;
+    // InternalGames.g:1097:1: rule__Model__Group__2__Impl : ( ( rule__Model__GameAssignment_2 )? ) ;
     public final void rule__Model__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1107:1: ( ( ( rule__Model__GameAssignment_2 )? ) )
-            // InternalGames.g:1108:1: ( ( rule__Model__GameAssignment_2 )? )
+            // InternalGames.g:1101:1: ( ( ( rule__Model__GameAssignment_2 )? ) )
+            // InternalGames.g:1102:1: ( ( rule__Model__GameAssignment_2 )? )
             {
-            // InternalGames.g:1108:1: ( ( rule__Model__GameAssignment_2 )? )
-            // InternalGames.g:1109:2: ( rule__Model__GameAssignment_2 )?
+            // InternalGames.g:1102:1: ( ( rule__Model__GameAssignment_2 )? )
+            // InternalGames.g:1103:2: ( rule__Model__GameAssignment_2 )?
             {
              before(grammarAccess.getModelAccess().getGameAssignment_2()); 
-            // InternalGames.g:1110:2: ( rule__Model__GameAssignment_2 )?
+            // InternalGames.g:1104:2: ( rule__Model__GameAssignment_2 )?
             int alt13=2;
             int LA13_0 = input.LA(1);
 
@@ -3672,7 +3654,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt13) {
                 case 1 :
-                    // InternalGames.g:1110:3: rule__Model__GameAssignment_2
+                    // InternalGames.g:1104:3: rule__Model__GameAssignment_2
                     {
                     pushFollow(FOLLOW_2);
                     rule__Model__GameAssignment_2();
@@ -3708,14 +3690,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__Group__3"
-    // InternalGames.g:1118:1: rule__Model__Group__3 : rule__Model__Group__3__Impl ;
+    // InternalGames.g:1112:1: rule__Model__Group__3 : rule__Model__Group__3__Impl ;
     public final void rule__Model__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1122:1: ( rule__Model__Group__3__Impl )
-            // InternalGames.g:1123:2: rule__Model__Group__3__Impl
+            // InternalGames.g:1116:1: ( rule__Model__Group__3__Impl )
+            // InternalGames.g:1117:2: rule__Model__Group__3__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Model__Group__3__Impl();
@@ -3741,20 +3723,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__Group__3__Impl"
-    // InternalGames.g:1129:1: rule__Model__Group__3__Impl : ( ( rule__Model__ScriptAssignment_3 )? ) ;
+    // InternalGames.g:1123:1: rule__Model__Group__3__Impl : ( ( rule__Model__ScriptAssignment_3 )? ) ;
     public final void rule__Model__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1133:1: ( ( ( rule__Model__ScriptAssignment_3 )? ) )
-            // InternalGames.g:1134:1: ( ( rule__Model__ScriptAssignment_3 )? )
+            // InternalGames.g:1127:1: ( ( ( rule__Model__ScriptAssignment_3 )? ) )
+            // InternalGames.g:1128:1: ( ( rule__Model__ScriptAssignment_3 )? )
             {
-            // InternalGames.g:1134:1: ( ( rule__Model__ScriptAssignment_3 )? )
-            // InternalGames.g:1135:2: ( rule__Model__ScriptAssignment_3 )?
+            // InternalGames.g:1128:1: ( ( rule__Model__ScriptAssignment_3 )? )
+            // InternalGames.g:1129:2: ( rule__Model__ScriptAssignment_3 )?
             {
              before(grammarAccess.getModelAccess().getScriptAssignment_3()); 
-            // InternalGames.g:1136:2: ( rule__Model__ScriptAssignment_3 )?
+            // InternalGames.g:1130:2: ( rule__Model__ScriptAssignment_3 )?
             int alt14=2;
             int LA14_0 = input.LA(1);
 
@@ -3763,7 +3745,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt14) {
                 case 1 :
-                    // InternalGames.g:1136:3: rule__Model__ScriptAssignment_3
+                    // InternalGames.g:1130:3: rule__Model__ScriptAssignment_3
                     {
                     pushFollow(FOLLOW_2);
                     rule__Model__ScriptAssignment_3();
@@ -3799,14 +3781,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__0"
-    // InternalGames.g:1145:1: rule__Game__Group__0 : rule__Game__Group__0__Impl rule__Game__Group__1 ;
+    // InternalGames.g:1139:1: rule__Game__Group__0 : rule__Game__Group__0__Impl rule__Game__Group__1 ;
     public final void rule__Game__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1149:1: ( rule__Game__Group__0__Impl rule__Game__Group__1 )
-            // InternalGames.g:1150:2: rule__Game__Group__0__Impl rule__Game__Group__1
+            // InternalGames.g:1143:1: ( rule__Game__Group__0__Impl rule__Game__Group__1 )
+            // InternalGames.g:1144:2: rule__Game__Group__0__Impl rule__Game__Group__1
             {
             pushFollow(FOLLOW_5);
             rule__Game__Group__0__Impl();
@@ -3837,17 +3819,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__0__Impl"
-    // InternalGames.g:1157:1: rule__Game__Group__0__Impl : ( 'game' ) ;
+    // InternalGames.g:1151:1: rule__Game__Group__0__Impl : ( 'game' ) ;
     public final void rule__Game__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1161:1: ( ( 'game' ) )
-            // InternalGames.g:1162:1: ( 'game' )
+            // InternalGames.g:1155:1: ( ( 'game' ) )
+            // InternalGames.g:1156:1: ( 'game' )
             {
-            // InternalGames.g:1162:1: ( 'game' )
-            // InternalGames.g:1163:2: 'game'
+            // InternalGames.g:1156:1: ( 'game' )
+            // InternalGames.g:1157:2: 'game'
             {
              before(grammarAccess.getGameAccess().getGameKeyword_0()); 
             match(input,22,FOLLOW_2); 
@@ -3874,14 +3856,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__1"
-    // InternalGames.g:1172:1: rule__Game__Group__1 : rule__Game__Group__1__Impl rule__Game__Group__2 ;
+    // InternalGames.g:1166:1: rule__Game__Group__1 : rule__Game__Group__1__Impl rule__Game__Group__2 ;
     public final void rule__Game__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1176:1: ( rule__Game__Group__1__Impl rule__Game__Group__2 )
-            // InternalGames.g:1177:2: rule__Game__Group__1__Impl rule__Game__Group__2
+            // InternalGames.g:1170:1: ( rule__Game__Group__1__Impl rule__Game__Group__2 )
+            // InternalGames.g:1171:2: rule__Game__Group__1__Impl rule__Game__Group__2
             {
             pushFollow(FOLLOW_6);
             rule__Game__Group__1__Impl();
@@ -3912,21 +3894,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__1__Impl"
-    // InternalGames.g:1184:1: rule__Game__Group__1__Impl : ( ( rule__Game__NameAssignment_1 ) ) ;
+    // InternalGames.g:1178:1: rule__Game__Group__1__Impl : ( ( rule__Game__NameAssignment_1 ) ) ;
     public final void rule__Game__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1188:1: ( ( ( rule__Game__NameAssignment_1 ) ) )
-            // InternalGames.g:1189:1: ( ( rule__Game__NameAssignment_1 ) )
+            // InternalGames.g:1182:1: ( ( ( rule__Game__NameAssignment_1 ) ) )
+            // InternalGames.g:1183:1: ( ( rule__Game__NameAssignment_1 ) )
             {
-            // InternalGames.g:1189:1: ( ( rule__Game__NameAssignment_1 ) )
-            // InternalGames.g:1190:2: ( rule__Game__NameAssignment_1 )
+            // InternalGames.g:1183:1: ( ( rule__Game__NameAssignment_1 ) )
+            // InternalGames.g:1184:2: ( rule__Game__NameAssignment_1 )
             {
              before(grammarAccess.getGameAccess().getNameAssignment_1()); 
-            // InternalGames.g:1191:2: ( rule__Game__NameAssignment_1 )
-            // InternalGames.g:1191:3: rule__Game__NameAssignment_1
+            // InternalGames.g:1185:2: ( rule__Game__NameAssignment_1 )
+            // InternalGames.g:1185:3: rule__Game__NameAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__Game__NameAssignment_1();
@@ -3959,14 +3941,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__2"
-    // InternalGames.g:1199:1: rule__Game__Group__2 : rule__Game__Group__2__Impl rule__Game__Group__3 ;
+    // InternalGames.g:1193:1: rule__Game__Group__2 : rule__Game__Group__2__Impl rule__Game__Group__3 ;
     public final void rule__Game__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1203:1: ( rule__Game__Group__2__Impl rule__Game__Group__3 )
-            // InternalGames.g:1204:2: rule__Game__Group__2__Impl rule__Game__Group__3
+            // InternalGames.g:1197:1: ( rule__Game__Group__2__Impl rule__Game__Group__3 )
+            // InternalGames.g:1198:2: rule__Game__Group__2__Impl rule__Game__Group__3
             {
             pushFollow(FOLLOW_7);
             rule__Game__Group__2__Impl();
@@ -3997,17 +3979,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__2__Impl"
-    // InternalGames.g:1211:1: rule__Game__Group__2__Impl : ( '{' ) ;
+    // InternalGames.g:1205:1: rule__Game__Group__2__Impl : ( '{' ) ;
     public final void rule__Game__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1215:1: ( ( '{' ) )
-            // InternalGames.g:1216:1: ( '{' )
+            // InternalGames.g:1209:1: ( ( '{' ) )
+            // InternalGames.g:1210:1: ( '{' )
             {
-            // InternalGames.g:1216:1: ( '{' )
-            // InternalGames.g:1217:2: '{'
+            // InternalGames.g:1210:1: ( '{' )
+            // InternalGames.g:1211:2: '{'
             {
              before(grammarAccess.getGameAccess().getLeftCurlyBracketKeyword_2()); 
             match(input,23,FOLLOW_2); 
@@ -4034,14 +4016,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__3"
-    // InternalGames.g:1226:1: rule__Game__Group__3 : rule__Game__Group__3__Impl rule__Game__Group__4 ;
+    // InternalGames.g:1220:1: rule__Game__Group__3 : rule__Game__Group__3__Impl rule__Game__Group__4 ;
     public final void rule__Game__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1230:1: ( rule__Game__Group__3__Impl rule__Game__Group__4 )
-            // InternalGames.g:1231:2: rule__Game__Group__3__Impl rule__Game__Group__4
+            // InternalGames.g:1224:1: ( rule__Game__Group__3__Impl rule__Game__Group__4 )
+            // InternalGames.g:1225:2: rule__Game__Group__3__Impl rule__Game__Group__4
             {
             pushFollow(FOLLOW_6);
             rule__Game__Group__3__Impl();
@@ -4072,17 +4054,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__3__Impl"
-    // InternalGames.g:1238:1: rule__Game__Group__3__Impl : ( 'rule' ) ;
+    // InternalGames.g:1232:1: rule__Game__Group__3__Impl : ( 'rule' ) ;
     public final void rule__Game__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1242:1: ( ( 'rule' ) )
-            // InternalGames.g:1243:1: ( 'rule' )
+            // InternalGames.g:1236:1: ( ( 'rule' ) )
+            // InternalGames.g:1237:1: ( 'rule' )
             {
-            // InternalGames.g:1243:1: ( 'rule' )
-            // InternalGames.g:1244:2: 'rule'
+            // InternalGames.g:1237:1: ( 'rule' )
+            // InternalGames.g:1238:2: 'rule'
             {
              before(grammarAccess.getGameAccess().getRuleKeyword_3()); 
             match(input,24,FOLLOW_2); 
@@ -4109,14 +4091,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__4"
-    // InternalGames.g:1253:1: rule__Game__Group__4 : rule__Game__Group__4__Impl rule__Game__Group__5 ;
+    // InternalGames.g:1247:1: rule__Game__Group__4 : rule__Game__Group__4__Impl rule__Game__Group__5 ;
     public final void rule__Game__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1257:1: ( rule__Game__Group__4__Impl rule__Game__Group__5 )
-            // InternalGames.g:1258:2: rule__Game__Group__4__Impl rule__Game__Group__5
+            // InternalGames.g:1251:1: ( rule__Game__Group__4__Impl rule__Game__Group__5 )
+            // InternalGames.g:1252:2: rule__Game__Group__4__Impl rule__Game__Group__5
             {
             pushFollow(FOLLOW_5);
             rule__Game__Group__4__Impl();
@@ -4147,17 +4129,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__4__Impl"
-    // InternalGames.g:1265:1: rule__Game__Group__4__Impl : ( '{' ) ;
+    // InternalGames.g:1259:1: rule__Game__Group__4__Impl : ( '{' ) ;
     public final void rule__Game__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1269:1: ( ( '{' ) )
-            // InternalGames.g:1270:1: ( '{' )
+            // InternalGames.g:1263:1: ( ( '{' ) )
+            // InternalGames.g:1264:1: ( '{' )
             {
-            // InternalGames.g:1270:1: ( '{' )
-            // InternalGames.g:1271:2: '{'
+            // InternalGames.g:1264:1: ( '{' )
+            // InternalGames.g:1265:2: '{'
             {
              before(grammarAccess.getGameAccess().getLeftCurlyBracketKeyword_4()); 
             match(input,23,FOLLOW_2); 
@@ -4184,14 +4166,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__5"
-    // InternalGames.g:1280:1: rule__Game__Group__5 : rule__Game__Group__5__Impl rule__Game__Group__6 ;
+    // InternalGames.g:1274:1: rule__Game__Group__5 : rule__Game__Group__5__Impl rule__Game__Group__6 ;
     public final void rule__Game__Group__5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1284:1: ( rule__Game__Group__5__Impl rule__Game__Group__6 )
-            // InternalGames.g:1285:2: rule__Game__Group__5__Impl rule__Game__Group__6
+            // InternalGames.g:1278:1: ( rule__Game__Group__5__Impl rule__Game__Group__6 )
+            // InternalGames.g:1279:2: rule__Game__Group__5__Impl rule__Game__Group__6
             {
             pushFollow(FOLLOW_8);
             rule__Game__Group__5__Impl();
@@ -4222,21 +4204,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__5__Impl"
-    // InternalGames.g:1292:1: rule__Game__Group__5__Impl : ( ( rule__Game__RuleAssignment_5 ) ) ;
+    // InternalGames.g:1286:1: rule__Game__Group__5__Impl : ( ( rule__Game__RuleAssignment_5 ) ) ;
     public final void rule__Game__Group__5__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1296:1: ( ( ( rule__Game__RuleAssignment_5 ) ) )
-            // InternalGames.g:1297:1: ( ( rule__Game__RuleAssignment_5 ) )
+            // InternalGames.g:1290:1: ( ( ( rule__Game__RuleAssignment_5 ) ) )
+            // InternalGames.g:1291:1: ( ( rule__Game__RuleAssignment_5 ) )
             {
-            // InternalGames.g:1297:1: ( ( rule__Game__RuleAssignment_5 ) )
-            // InternalGames.g:1298:2: ( rule__Game__RuleAssignment_5 )
+            // InternalGames.g:1291:1: ( ( rule__Game__RuleAssignment_5 ) )
+            // InternalGames.g:1292:2: ( rule__Game__RuleAssignment_5 )
             {
              before(grammarAccess.getGameAccess().getRuleAssignment_5()); 
-            // InternalGames.g:1299:2: ( rule__Game__RuleAssignment_5 )
-            // InternalGames.g:1299:3: rule__Game__RuleAssignment_5
+            // InternalGames.g:1293:2: ( rule__Game__RuleAssignment_5 )
+            // InternalGames.g:1293:3: rule__Game__RuleAssignment_5
             {
             pushFollow(FOLLOW_2);
             rule__Game__RuleAssignment_5();
@@ -4269,14 +4251,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__6"
-    // InternalGames.g:1307:1: rule__Game__Group__6 : rule__Game__Group__6__Impl rule__Game__Group__7 ;
+    // InternalGames.g:1301:1: rule__Game__Group__6 : rule__Game__Group__6__Impl rule__Game__Group__7 ;
     public final void rule__Game__Group__6() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1311:1: ( rule__Game__Group__6__Impl rule__Game__Group__7 )
-            // InternalGames.g:1312:2: rule__Game__Group__6__Impl rule__Game__Group__7
+            // InternalGames.g:1305:1: ( rule__Game__Group__6__Impl rule__Game__Group__7 )
+            // InternalGames.g:1306:2: rule__Game__Group__6__Impl rule__Game__Group__7
             {
             pushFollow(FOLLOW_9);
             rule__Game__Group__6__Impl();
@@ -4307,17 +4289,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__6__Impl"
-    // InternalGames.g:1319:1: rule__Game__Group__6__Impl : ( '}' ) ;
+    // InternalGames.g:1313:1: rule__Game__Group__6__Impl : ( '}' ) ;
     public final void rule__Game__Group__6__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1323:1: ( ( '}' ) )
-            // InternalGames.g:1324:1: ( '}' )
+            // InternalGames.g:1317:1: ( ( '}' ) )
+            // InternalGames.g:1318:1: ( '}' )
             {
-            // InternalGames.g:1324:1: ( '}' )
-            // InternalGames.g:1325:2: '}'
+            // InternalGames.g:1318:1: ( '}' )
+            // InternalGames.g:1319:2: '}'
             {
              before(grammarAccess.getGameAccess().getRightCurlyBracketKeyword_6()); 
             match(input,25,FOLLOW_2); 
@@ -4344,14 +4326,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__7"
-    // InternalGames.g:1334:1: rule__Game__Group__7 : rule__Game__Group__7__Impl rule__Game__Group__8 ;
+    // InternalGames.g:1328:1: rule__Game__Group__7 : rule__Game__Group__7__Impl rule__Game__Group__8 ;
     public final void rule__Game__Group__7() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1338:1: ( rule__Game__Group__7__Impl rule__Game__Group__8 )
-            // InternalGames.g:1339:2: rule__Game__Group__7__Impl rule__Game__Group__8
+            // InternalGames.g:1332:1: ( rule__Game__Group__7__Impl rule__Game__Group__8 )
+            // InternalGames.g:1333:2: rule__Game__Group__7__Impl rule__Game__Group__8
             {
             pushFollow(FOLLOW_6);
             rule__Game__Group__7__Impl();
@@ -4382,17 +4364,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__7__Impl"
-    // InternalGames.g:1346:1: rule__Game__Group__7__Impl : ( 'script' ) ;
+    // InternalGames.g:1340:1: rule__Game__Group__7__Impl : ( 'script' ) ;
     public final void rule__Game__Group__7__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1350:1: ( ( 'script' ) )
-            // InternalGames.g:1351:1: ( 'script' )
+            // InternalGames.g:1344:1: ( ( 'script' ) )
+            // InternalGames.g:1345:1: ( 'script' )
             {
-            // InternalGames.g:1351:1: ( 'script' )
-            // InternalGames.g:1352:2: 'script'
+            // InternalGames.g:1345:1: ( 'script' )
+            // InternalGames.g:1346:2: 'script'
             {
              before(grammarAccess.getGameAccess().getScriptKeyword_7()); 
             match(input,26,FOLLOW_2); 
@@ -4419,14 +4401,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__8"
-    // InternalGames.g:1361:1: rule__Game__Group__8 : rule__Game__Group__8__Impl rule__Game__Group__9 ;
+    // InternalGames.g:1355:1: rule__Game__Group__8 : rule__Game__Group__8__Impl rule__Game__Group__9 ;
     public final void rule__Game__Group__8() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1365:1: ( rule__Game__Group__8__Impl rule__Game__Group__9 )
-            // InternalGames.g:1366:2: rule__Game__Group__8__Impl rule__Game__Group__9
+            // InternalGames.g:1359:1: ( rule__Game__Group__8__Impl rule__Game__Group__9 )
+            // InternalGames.g:1360:2: rule__Game__Group__8__Impl rule__Game__Group__9
             {
             pushFollow(FOLLOW_5);
             rule__Game__Group__8__Impl();
@@ -4457,17 +4439,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__8__Impl"
-    // InternalGames.g:1373:1: rule__Game__Group__8__Impl : ( '{' ) ;
+    // InternalGames.g:1367:1: rule__Game__Group__8__Impl : ( '{' ) ;
     public final void rule__Game__Group__8__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1377:1: ( ( '{' ) )
-            // InternalGames.g:1378:1: ( '{' )
+            // InternalGames.g:1371:1: ( ( '{' ) )
+            // InternalGames.g:1372:1: ( '{' )
             {
-            // InternalGames.g:1378:1: ( '{' )
-            // InternalGames.g:1379:2: '{'
+            // InternalGames.g:1372:1: ( '{' )
+            // InternalGames.g:1373:2: '{'
             {
              before(grammarAccess.getGameAccess().getLeftCurlyBracketKeyword_8()); 
             match(input,23,FOLLOW_2); 
@@ -4494,14 +4476,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__9"
-    // InternalGames.g:1388:1: rule__Game__Group__9 : rule__Game__Group__9__Impl rule__Game__Group__10 ;
+    // InternalGames.g:1382:1: rule__Game__Group__9 : rule__Game__Group__9__Impl rule__Game__Group__10 ;
     public final void rule__Game__Group__9() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1392:1: ( rule__Game__Group__9__Impl rule__Game__Group__10 )
-            // InternalGames.g:1393:2: rule__Game__Group__9__Impl rule__Game__Group__10
+            // InternalGames.g:1386:1: ( rule__Game__Group__9__Impl rule__Game__Group__10 )
+            // InternalGames.g:1387:2: rule__Game__Group__9__Impl rule__Game__Group__10
             {
             pushFollow(FOLLOW_8);
             rule__Game__Group__9__Impl();
@@ -4532,21 +4514,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__9__Impl"
-    // InternalGames.g:1400:1: rule__Game__Group__9__Impl : ( ( rule__Game__ScriptAssignment_9 ) ) ;
+    // InternalGames.g:1394:1: rule__Game__Group__9__Impl : ( ( rule__Game__ScriptAssignment_9 ) ) ;
     public final void rule__Game__Group__9__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1404:1: ( ( ( rule__Game__ScriptAssignment_9 ) ) )
-            // InternalGames.g:1405:1: ( ( rule__Game__ScriptAssignment_9 ) )
+            // InternalGames.g:1398:1: ( ( ( rule__Game__ScriptAssignment_9 ) ) )
+            // InternalGames.g:1399:1: ( ( rule__Game__ScriptAssignment_9 ) )
             {
-            // InternalGames.g:1405:1: ( ( rule__Game__ScriptAssignment_9 ) )
-            // InternalGames.g:1406:2: ( rule__Game__ScriptAssignment_9 )
+            // InternalGames.g:1399:1: ( ( rule__Game__ScriptAssignment_9 ) )
+            // InternalGames.g:1400:2: ( rule__Game__ScriptAssignment_9 )
             {
              before(grammarAccess.getGameAccess().getScriptAssignment_9()); 
-            // InternalGames.g:1407:2: ( rule__Game__ScriptAssignment_9 )
-            // InternalGames.g:1407:3: rule__Game__ScriptAssignment_9
+            // InternalGames.g:1401:2: ( rule__Game__ScriptAssignment_9 )
+            // InternalGames.g:1401:3: rule__Game__ScriptAssignment_9
             {
             pushFollow(FOLLOW_2);
             rule__Game__ScriptAssignment_9();
@@ -4579,14 +4561,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__10"
-    // InternalGames.g:1415:1: rule__Game__Group__10 : rule__Game__Group__10__Impl rule__Game__Group__11 ;
+    // InternalGames.g:1409:1: rule__Game__Group__10 : rule__Game__Group__10__Impl rule__Game__Group__11 ;
     public final void rule__Game__Group__10() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1419:1: ( rule__Game__Group__10__Impl rule__Game__Group__11 )
-            // InternalGames.g:1420:2: rule__Game__Group__10__Impl rule__Game__Group__11
+            // InternalGames.g:1413:1: ( rule__Game__Group__10__Impl rule__Game__Group__11 )
+            // InternalGames.g:1414:2: rule__Game__Group__10__Impl rule__Game__Group__11
             {
             pushFollow(FOLLOW_10);
             rule__Game__Group__10__Impl();
@@ -4617,17 +4599,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__10__Impl"
-    // InternalGames.g:1427:1: rule__Game__Group__10__Impl : ( '}' ) ;
+    // InternalGames.g:1421:1: rule__Game__Group__10__Impl : ( '}' ) ;
     public final void rule__Game__Group__10__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1431:1: ( ( '}' ) )
-            // InternalGames.g:1432:1: ( '}' )
+            // InternalGames.g:1425:1: ( ( '}' ) )
+            // InternalGames.g:1426:1: ( '}' )
             {
-            // InternalGames.g:1432:1: ( '}' )
-            // InternalGames.g:1433:2: '}'
+            // InternalGames.g:1426:1: ( '}' )
+            // InternalGames.g:1427:2: '}'
             {
              before(grammarAccess.getGameAccess().getRightCurlyBracketKeyword_10()); 
             match(input,25,FOLLOW_2); 
@@ -4654,14 +4636,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__11"
-    // InternalGames.g:1442:1: rule__Game__Group__11 : rule__Game__Group__11__Impl rule__Game__Group__12 ;
+    // InternalGames.g:1436:1: rule__Game__Group__11 : rule__Game__Group__11__Impl rule__Game__Group__12 ;
     public final void rule__Game__Group__11() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1446:1: ( rule__Game__Group__11__Impl rule__Game__Group__12 )
-            // InternalGames.g:1447:2: rule__Game__Group__11__Impl rule__Game__Group__12
+            // InternalGames.g:1440:1: ( rule__Game__Group__11__Impl rule__Game__Group__12 )
+            // InternalGames.g:1441:2: rule__Game__Group__11__Impl rule__Game__Group__12
             {
             pushFollow(FOLLOW_5);
             rule__Game__Group__11__Impl();
@@ -4692,17 +4674,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__11__Impl"
-    // InternalGames.g:1454:1: rule__Game__Group__11__Impl : ( 'Player1' ) ;
+    // InternalGames.g:1448:1: rule__Game__Group__11__Impl : ( 'Player1' ) ;
     public final void rule__Game__Group__11__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1458:1: ( ( 'Player1' ) )
-            // InternalGames.g:1459:1: ( 'Player1' )
+            // InternalGames.g:1452:1: ( ( 'Player1' ) )
+            // InternalGames.g:1453:1: ( 'Player1' )
             {
-            // InternalGames.g:1459:1: ( 'Player1' )
-            // InternalGames.g:1460:2: 'Player1'
+            // InternalGames.g:1453:1: ( 'Player1' )
+            // InternalGames.g:1454:2: 'Player1'
             {
              before(grammarAccess.getGameAccess().getPlayer1Keyword_11()); 
             match(input,27,FOLLOW_2); 
@@ -4729,14 +4711,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__12"
-    // InternalGames.g:1469:1: rule__Game__Group__12 : rule__Game__Group__12__Impl rule__Game__Group__13 ;
+    // InternalGames.g:1463:1: rule__Game__Group__12 : rule__Game__Group__12__Impl rule__Game__Group__13 ;
     public final void rule__Game__Group__12() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1473:1: ( rule__Game__Group__12__Impl rule__Game__Group__13 )
-            // InternalGames.g:1474:2: rule__Game__Group__12__Impl rule__Game__Group__13
+            // InternalGames.g:1467:1: ( rule__Game__Group__12__Impl rule__Game__Group__13 )
+            // InternalGames.g:1468:2: rule__Game__Group__12__Impl rule__Game__Group__13
             {
             pushFollow(FOLLOW_11);
             rule__Game__Group__12__Impl();
@@ -4767,21 +4749,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__12__Impl"
-    // InternalGames.g:1481:1: rule__Game__Group__12__Impl : ( ( rule__Game__Player1Assignment_12 ) ) ;
+    // InternalGames.g:1475:1: rule__Game__Group__12__Impl : ( ( rule__Game__Player1Assignment_12 ) ) ;
     public final void rule__Game__Group__12__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1485:1: ( ( ( rule__Game__Player1Assignment_12 ) ) )
-            // InternalGames.g:1486:1: ( ( rule__Game__Player1Assignment_12 ) )
+            // InternalGames.g:1479:1: ( ( ( rule__Game__Player1Assignment_12 ) ) )
+            // InternalGames.g:1480:1: ( ( rule__Game__Player1Assignment_12 ) )
             {
-            // InternalGames.g:1486:1: ( ( rule__Game__Player1Assignment_12 ) )
-            // InternalGames.g:1487:2: ( rule__Game__Player1Assignment_12 )
+            // InternalGames.g:1480:1: ( ( rule__Game__Player1Assignment_12 ) )
+            // InternalGames.g:1481:2: ( rule__Game__Player1Assignment_12 )
             {
              before(grammarAccess.getGameAccess().getPlayer1Assignment_12()); 
-            // InternalGames.g:1488:2: ( rule__Game__Player1Assignment_12 )
-            // InternalGames.g:1488:3: rule__Game__Player1Assignment_12
+            // InternalGames.g:1482:2: ( rule__Game__Player1Assignment_12 )
+            // InternalGames.g:1482:3: rule__Game__Player1Assignment_12
             {
             pushFollow(FOLLOW_2);
             rule__Game__Player1Assignment_12();
@@ -4814,14 +4796,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__13"
-    // InternalGames.g:1496:1: rule__Game__Group__13 : rule__Game__Group__13__Impl rule__Game__Group__14 ;
+    // InternalGames.g:1490:1: rule__Game__Group__13 : rule__Game__Group__13__Impl rule__Game__Group__14 ;
     public final void rule__Game__Group__13() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1500:1: ( rule__Game__Group__13__Impl rule__Game__Group__14 )
-            // InternalGames.g:1501:2: rule__Game__Group__13__Impl rule__Game__Group__14
+            // InternalGames.g:1494:1: ( rule__Game__Group__13__Impl rule__Game__Group__14 )
+            // InternalGames.g:1495:2: rule__Game__Group__13__Impl rule__Game__Group__14
             {
             pushFollow(FOLLOW_12);
             rule__Game__Group__13__Impl();
@@ -4852,17 +4834,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__13__Impl"
-    // InternalGames.g:1508:1: rule__Game__Group__13__Impl : ( ';' ) ;
+    // InternalGames.g:1502:1: rule__Game__Group__13__Impl : ( ';' ) ;
     public final void rule__Game__Group__13__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1512:1: ( ( ';' ) )
-            // InternalGames.g:1513:1: ( ';' )
+            // InternalGames.g:1506:1: ( ( ';' ) )
+            // InternalGames.g:1507:1: ( ';' )
             {
-            // InternalGames.g:1513:1: ( ';' )
-            // InternalGames.g:1514:2: ';'
+            // InternalGames.g:1507:1: ( ';' )
+            // InternalGames.g:1508:2: ';'
             {
              before(grammarAccess.getGameAccess().getSemicolonKeyword_13()); 
             match(input,28,FOLLOW_2); 
@@ -4889,14 +4871,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__14"
-    // InternalGames.g:1523:1: rule__Game__Group__14 : rule__Game__Group__14__Impl rule__Game__Group__15 ;
+    // InternalGames.g:1517:1: rule__Game__Group__14 : rule__Game__Group__14__Impl rule__Game__Group__15 ;
     public final void rule__Game__Group__14() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1527:1: ( rule__Game__Group__14__Impl rule__Game__Group__15 )
-            // InternalGames.g:1528:2: rule__Game__Group__14__Impl rule__Game__Group__15
+            // InternalGames.g:1521:1: ( rule__Game__Group__14__Impl rule__Game__Group__15 )
+            // InternalGames.g:1522:2: rule__Game__Group__14__Impl rule__Game__Group__15
             {
             pushFollow(FOLLOW_5);
             rule__Game__Group__14__Impl();
@@ -4927,17 +4909,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__14__Impl"
-    // InternalGames.g:1535:1: rule__Game__Group__14__Impl : ( 'Player2' ) ;
+    // InternalGames.g:1529:1: rule__Game__Group__14__Impl : ( 'Player2' ) ;
     public final void rule__Game__Group__14__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1539:1: ( ( 'Player2' ) )
-            // InternalGames.g:1540:1: ( 'Player2' )
+            // InternalGames.g:1533:1: ( ( 'Player2' ) )
+            // InternalGames.g:1534:1: ( 'Player2' )
             {
-            // InternalGames.g:1540:1: ( 'Player2' )
-            // InternalGames.g:1541:2: 'Player2'
+            // InternalGames.g:1534:1: ( 'Player2' )
+            // InternalGames.g:1535:2: 'Player2'
             {
              before(grammarAccess.getGameAccess().getPlayer2Keyword_14()); 
             match(input,29,FOLLOW_2); 
@@ -4964,14 +4946,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__15"
-    // InternalGames.g:1550:1: rule__Game__Group__15 : rule__Game__Group__15__Impl rule__Game__Group__16 ;
+    // InternalGames.g:1544:1: rule__Game__Group__15 : rule__Game__Group__15__Impl rule__Game__Group__16 ;
     public final void rule__Game__Group__15() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1554:1: ( rule__Game__Group__15__Impl rule__Game__Group__16 )
-            // InternalGames.g:1555:2: rule__Game__Group__15__Impl rule__Game__Group__16
+            // InternalGames.g:1548:1: ( rule__Game__Group__15__Impl rule__Game__Group__16 )
+            // InternalGames.g:1549:2: rule__Game__Group__15__Impl rule__Game__Group__16
             {
             pushFollow(FOLLOW_11);
             rule__Game__Group__15__Impl();
@@ -5002,21 +4984,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__15__Impl"
-    // InternalGames.g:1562:1: rule__Game__Group__15__Impl : ( ( rule__Game__Player2Assignment_15 ) ) ;
+    // InternalGames.g:1556:1: rule__Game__Group__15__Impl : ( ( rule__Game__Player2Assignment_15 ) ) ;
     public final void rule__Game__Group__15__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1566:1: ( ( ( rule__Game__Player2Assignment_15 ) ) )
-            // InternalGames.g:1567:1: ( ( rule__Game__Player2Assignment_15 ) )
+            // InternalGames.g:1560:1: ( ( ( rule__Game__Player2Assignment_15 ) ) )
+            // InternalGames.g:1561:1: ( ( rule__Game__Player2Assignment_15 ) )
             {
-            // InternalGames.g:1567:1: ( ( rule__Game__Player2Assignment_15 ) )
-            // InternalGames.g:1568:2: ( rule__Game__Player2Assignment_15 )
+            // InternalGames.g:1561:1: ( ( rule__Game__Player2Assignment_15 ) )
+            // InternalGames.g:1562:2: ( rule__Game__Player2Assignment_15 )
             {
              before(grammarAccess.getGameAccess().getPlayer2Assignment_15()); 
-            // InternalGames.g:1569:2: ( rule__Game__Player2Assignment_15 )
-            // InternalGames.g:1569:3: rule__Game__Player2Assignment_15
+            // InternalGames.g:1563:2: ( rule__Game__Player2Assignment_15 )
+            // InternalGames.g:1563:3: rule__Game__Player2Assignment_15
             {
             pushFollow(FOLLOW_2);
             rule__Game__Player2Assignment_15();
@@ -5049,14 +5031,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__16"
-    // InternalGames.g:1577:1: rule__Game__Group__16 : rule__Game__Group__16__Impl rule__Game__Group__17 ;
+    // InternalGames.g:1571:1: rule__Game__Group__16 : rule__Game__Group__16__Impl rule__Game__Group__17 ;
     public final void rule__Game__Group__16() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1581:1: ( rule__Game__Group__16__Impl rule__Game__Group__17 )
-            // InternalGames.g:1582:2: rule__Game__Group__16__Impl rule__Game__Group__17
+            // InternalGames.g:1575:1: ( rule__Game__Group__16__Impl rule__Game__Group__17 )
+            // InternalGames.g:1576:2: rule__Game__Group__16__Impl rule__Game__Group__17
             {
             pushFollow(FOLLOW_8);
             rule__Game__Group__16__Impl();
@@ -5087,17 +5069,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__16__Impl"
-    // InternalGames.g:1589:1: rule__Game__Group__16__Impl : ( ';' ) ;
+    // InternalGames.g:1583:1: rule__Game__Group__16__Impl : ( ';' ) ;
     public final void rule__Game__Group__16__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1593:1: ( ( ';' ) )
-            // InternalGames.g:1594:1: ( ';' )
+            // InternalGames.g:1587:1: ( ( ';' ) )
+            // InternalGames.g:1588:1: ( ';' )
             {
-            // InternalGames.g:1594:1: ( ';' )
-            // InternalGames.g:1595:2: ';'
+            // InternalGames.g:1588:1: ( ';' )
+            // InternalGames.g:1589:2: ';'
             {
              before(grammarAccess.getGameAccess().getSemicolonKeyword_16()); 
             match(input,28,FOLLOW_2); 
@@ -5124,14 +5106,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__17"
-    // InternalGames.g:1604:1: rule__Game__Group__17 : rule__Game__Group__17__Impl ;
+    // InternalGames.g:1598:1: rule__Game__Group__17 : rule__Game__Group__17__Impl ;
     public final void rule__Game__Group__17() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1608:1: ( rule__Game__Group__17__Impl )
-            // InternalGames.g:1609:2: rule__Game__Group__17__Impl
+            // InternalGames.g:1602:1: ( rule__Game__Group__17__Impl )
+            // InternalGames.g:1603:2: rule__Game__Group__17__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Game__Group__17__Impl();
@@ -5157,17 +5139,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Group__17__Impl"
-    // InternalGames.g:1615:1: rule__Game__Group__17__Impl : ( '}' ) ;
+    // InternalGames.g:1609:1: rule__Game__Group__17__Impl : ( '}' ) ;
     public final void rule__Game__Group__17__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1619:1: ( ( '}' ) )
-            // InternalGames.g:1620:1: ( '}' )
+            // InternalGames.g:1613:1: ( ( '}' ) )
+            // InternalGames.g:1614:1: ( '}' )
             {
-            // InternalGames.g:1620:1: ( '}' )
-            // InternalGames.g:1621:2: '}'
+            // InternalGames.g:1614:1: ( '}' )
+            // InternalGames.g:1615:2: '}'
             {
              before(grammarAccess.getGameAccess().getRightCurlyBracketKeyword_17()); 
             match(input,25,FOLLOW_2); 
@@ -5194,14 +5176,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__0"
-    // InternalGames.g:1631:1: rule__IntVar__Group__0 : rule__IntVar__Group__0__Impl rule__IntVar__Group__1 ;
+    // InternalGames.g:1625:1: rule__IntVar__Group__0 : rule__IntVar__Group__0__Impl rule__IntVar__Group__1 ;
     public final void rule__IntVar__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1635:1: ( rule__IntVar__Group__0__Impl rule__IntVar__Group__1 )
-            // InternalGames.g:1636:2: rule__IntVar__Group__0__Impl rule__IntVar__Group__1
+            // InternalGames.g:1629:1: ( rule__IntVar__Group__0__Impl rule__IntVar__Group__1 )
+            // InternalGames.g:1630:2: rule__IntVar__Group__0__Impl rule__IntVar__Group__1
             {
             pushFollow(FOLLOW_13);
             rule__IntVar__Group__0__Impl();
@@ -5232,21 +5214,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__0__Impl"
-    // InternalGames.g:1643:1: rule__IntVar__Group__0__Impl : ( ( rule__IntVar__KindAssignment_0 ) ) ;
+    // InternalGames.g:1637:1: rule__IntVar__Group__0__Impl : ( ( rule__IntVar__KindAssignment_0 ) ) ;
     public final void rule__IntVar__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1647:1: ( ( ( rule__IntVar__KindAssignment_0 ) ) )
-            // InternalGames.g:1648:1: ( ( rule__IntVar__KindAssignment_0 ) )
+            // InternalGames.g:1641:1: ( ( ( rule__IntVar__KindAssignment_0 ) ) )
+            // InternalGames.g:1642:1: ( ( rule__IntVar__KindAssignment_0 ) )
             {
-            // InternalGames.g:1648:1: ( ( rule__IntVar__KindAssignment_0 ) )
-            // InternalGames.g:1649:2: ( rule__IntVar__KindAssignment_0 )
+            // InternalGames.g:1642:1: ( ( rule__IntVar__KindAssignment_0 ) )
+            // InternalGames.g:1643:2: ( rule__IntVar__KindAssignment_0 )
             {
              before(grammarAccess.getIntVarAccess().getKindAssignment_0()); 
-            // InternalGames.g:1650:2: ( rule__IntVar__KindAssignment_0 )
-            // InternalGames.g:1650:3: rule__IntVar__KindAssignment_0
+            // InternalGames.g:1644:2: ( rule__IntVar__KindAssignment_0 )
+            // InternalGames.g:1644:3: rule__IntVar__KindAssignment_0
             {
             pushFollow(FOLLOW_2);
             rule__IntVar__KindAssignment_0();
@@ -5279,14 +5261,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__1"
-    // InternalGames.g:1658:1: rule__IntVar__Group__1 : rule__IntVar__Group__1__Impl rule__IntVar__Group__2 ;
+    // InternalGames.g:1652:1: rule__IntVar__Group__1 : rule__IntVar__Group__1__Impl rule__IntVar__Group__2 ;
     public final void rule__IntVar__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1662:1: ( rule__IntVar__Group__1__Impl rule__IntVar__Group__2 )
-            // InternalGames.g:1663:2: rule__IntVar__Group__1__Impl rule__IntVar__Group__2
+            // InternalGames.g:1656:1: ( rule__IntVar__Group__1__Impl rule__IntVar__Group__2 )
+            // InternalGames.g:1657:2: rule__IntVar__Group__1__Impl rule__IntVar__Group__2
             {
             pushFollow(FOLLOW_5);
             rule__IntVar__Group__1__Impl();
@@ -5317,21 +5299,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__1__Impl"
-    // InternalGames.g:1670:1: rule__IntVar__Group__1__Impl : ( ( rule__IntVar__TypeAssignment_1 ) ) ;
+    // InternalGames.g:1664:1: rule__IntVar__Group__1__Impl : ( ( rule__IntVar__TypeAssignment_1 ) ) ;
     public final void rule__IntVar__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1674:1: ( ( ( rule__IntVar__TypeAssignment_1 ) ) )
-            // InternalGames.g:1675:1: ( ( rule__IntVar__TypeAssignment_1 ) )
+            // InternalGames.g:1668:1: ( ( ( rule__IntVar__TypeAssignment_1 ) ) )
+            // InternalGames.g:1669:1: ( ( rule__IntVar__TypeAssignment_1 ) )
             {
-            // InternalGames.g:1675:1: ( ( rule__IntVar__TypeAssignment_1 ) )
-            // InternalGames.g:1676:2: ( rule__IntVar__TypeAssignment_1 )
+            // InternalGames.g:1669:1: ( ( rule__IntVar__TypeAssignment_1 ) )
+            // InternalGames.g:1670:2: ( rule__IntVar__TypeAssignment_1 )
             {
              before(grammarAccess.getIntVarAccess().getTypeAssignment_1()); 
-            // InternalGames.g:1677:2: ( rule__IntVar__TypeAssignment_1 )
-            // InternalGames.g:1677:3: rule__IntVar__TypeAssignment_1
+            // InternalGames.g:1671:2: ( rule__IntVar__TypeAssignment_1 )
+            // InternalGames.g:1671:3: rule__IntVar__TypeAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__IntVar__TypeAssignment_1();
@@ -5364,14 +5346,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__2"
-    // InternalGames.g:1685:1: rule__IntVar__Group__2 : rule__IntVar__Group__2__Impl rule__IntVar__Group__3 ;
+    // InternalGames.g:1679:1: rule__IntVar__Group__2 : rule__IntVar__Group__2__Impl rule__IntVar__Group__3 ;
     public final void rule__IntVar__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1689:1: ( rule__IntVar__Group__2__Impl rule__IntVar__Group__3 )
-            // InternalGames.g:1690:2: rule__IntVar__Group__2__Impl rule__IntVar__Group__3
+            // InternalGames.g:1683:1: ( rule__IntVar__Group__2__Impl rule__IntVar__Group__3 )
+            // InternalGames.g:1684:2: rule__IntVar__Group__2__Impl rule__IntVar__Group__3
             {
             pushFollow(FOLLOW_14);
             rule__IntVar__Group__2__Impl();
@@ -5402,21 +5384,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__2__Impl"
-    // InternalGames.g:1697:1: rule__IntVar__Group__2__Impl : ( ( rule__IntVar__NameAssignment_2 ) ) ;
+    // InternalGames.g:1691:1: rule__IntVar__Group__2__Impl : ( ( rule__IntVar__NameAssignment_2 ) ) ;
     public final void rule__IntVar__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1701:1: ( ( ( rule__IntVar__NameAssignment_2 ) ) )
-            // InternalGames.g:1702:1: ( ( rule__IntVar__NameAssignment_2 ) )
+            // InternalGames.g:1695:1: ( ( ( rule__IntVar__NameAssignment_2 ) ) )
+            // InternalGames.g:1696:1: ( ( rule__IntVar__NameAssignment_2 ) )
             {
-            // InternalGames.g:1702:1: ( ( rule__IntVar__NameAssignment_2 ) )
-            // InternalGames.g:1703:2: ( rule__IntVar__NameAssignment_2 )
+            // InternalGames.g:1696:1: ( ( rule__IntVar__NameAssignment_2 ) )
+            // InternalGames.g:1697:2: ( rule__IntVar__NameAssignment_2 )
             {
              before(grammarAccess.getIntVarAccess().getNameAssignment_2()); 
-            // InternalGames.g:1704:2: ( rule__IntVar__NameAssignment_2 )
-            // InternalGames.g:1704:3: rule__IntVar__NameAssignment_2
+            // InternalGames.g:1698:2: ( rule__IntVar__NameAssignment_2 )
+            // InternalGames.g:1698:3: rule__IntVar__NameAssignment_2
             {
             pushFollow(FOLLOW_2);
             rule__IntVar__NameAssignment_2();
@@ -5449,14 +5431,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__3"
-    // InternalGames.g:1712:1: rule__IntVar__Group__3 : rule__IntVar__Group__3__Impl rule__IntVar__Group__4 ;
+    // InternalGames.g:1706:1: rule__IntVar__Group__3 : rule__IntVar__Group__3__Impl rule__IntVar__Group__4 ;
     public final void rule__IntVar__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1716:1: ( rule__IntVar__Group__3__Impl rule__IntVar__Group__4 )
-            // InternalGames.g:1717:2: rule__IntVar__Group__3__Impl rule__IntVar__Group__4
+            // InternalGames.g:1710:1: ( rule__IntVar__Group__3__Impl rule__IntVar__Group__4 )
+            // InternalGames.g:1711:2: rule__IntVar__Group__3__Impl rule__IntVar__Group__4
             {
             pushFollow(FOLLOW_15);
             rule__IntVar__Group__3__Impl();
@@ -5487,17 +5469,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__3__Impl"
-    // InternalGames.g:1724:1: rule__IntVar__Group__3__Impl : ( '=' ) ;
+    // InternalGames.g:1718:1: rule__IntVar__Group__3__Impl : ( '=' ) ;
     public final void rule__IntVar__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1728:1: ( ( '=' ) )
-            // InternalGames.g:1729:1: ( '=' )
+            // InternalGames.g:1722:1: ( ( '=' ) )
+            // InternalGames.g:1723:1: ( '=' )
             {
-            // InternalGames.g:1729:1: ( '=' )
-            // InternalGames.g:1730:2: '='
+            // InternalGames.g:1723:1: ( '=' )
+            // InternalGames.g:1724:2: '='
             {
              before(grammarAccess.getIntVarAccess().getEqualsSignKeyword_3()); 
             match(input,30,FOLLOW_2); 
@@ -5524,14 +5506,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__4"
-    // InternalGames.g:1739:1: rule__IntVar__Group__4 : rule__IntVar__Group__4__Impl rule__IntVar__Group__5 ;
+    // InternalGames.g:1733:1: rule__IntVar__Group__4 : rule__IntVar__Group__4__Impl rule__IntVar__Group__5 ;
     public final void rule__IntVar__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1743:1: ( rule__IntVar__Group__4__Impl rule__IntVar__Group__5 )
-            // InternalGames.g:1744:2: rule__IntVar__Group__4__Impl rule__IntVar__Group__5
+            // InternalGames.g:1737:1: ( rule__IntVar__Group__4__Impl rule__IntVar__Group__5 )
+            // InternalGames.g:1738:2: rule__IntVar__Group__4__Impl rule__IntVar__Group__5
             {
             pushFollow(FOLLOW_11);
             rule__IntVar__Group__4__Impl();
@@ -5562,21 +5544,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__4__Impl"
-    // InternalGames.g:1751:1: rule__IntVar__Group__4__Impl : ( ( rule__IntVar__InitAssignment_4 ) ) ;
+    // InternalGames.g:1745:1: rule__IntVar__Group__4__Impl : ( ( rule__IntVar__InitAssignment_4 ) ) ;
     public final void rule__IntVar__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1755:1: ( ( ( rule__IntVar__InitAssignment_4 ) ) )
-            // InternalGames.g:1756:1: ( ( rule__IntVar__InitAssignment_4 ) )
+            // InternalGames.g:1749:1: ( ( ( rule__IntVar__InitAssignment_4 ) ) )
+            // InternalGames.g:1750:1: ( ( rule__IntVar__InitAssignment_4 ) )
             {
-            // InternalGames.g:1756:1: ( ( rule__IntVar__InitAssignment_4 ) )
-            // InternalGames.g:1757:2: ( rule__IntVar__InitAssignment_4 )
+            // InternalGames.g:1750:1: ( ( rule__IntVar__InitAssignment_4 ) )
+            // InternalGames.g:1751:2: ( rule__IntVar__InitAssignment_4 )
             {
              before(grammarAccess.getIntVarAccess().getInitAssignment_4()); 
-            // InternalGames.g:1758:2: ( rule__IntVar__InitAssignment_4 )
-            // InternalGames.g:1758:3: rule__IntVar__InitAssignment_4
+            // InternalGames.g:1752:2: ( rule__IntVar__InitAssignment_4 )
+            // InternalGames.g:1752:3: rule__IntVar__InitAssignment_4
             {
             pushFollow(FOLLOW_2);
             rule__IntVar__InitAssignment_4();
@@ -5609,14 +5591,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__5"
-    // InternalGames.g:1766:1: rule__IntVar__Group__5 : rule__IntVar__Group__5__Impl ;
+    // InternalGames.g:1760:1: rule__IntVar__Group__5 : rule__IntVar__Group__5__Impl ;
     public final void rule__IntVar__Group__5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1770:1: ( rule__IntVar__Group__5__Impl )
-            // InternalGames.g:1771:2: rule__IntVar__Group__5__Impl
+            // InternalGames.g:1764:1: ( rule__IntVar__Group__5__Impl )
+            // InternalGames.g:1765:2: rule__IntVar__Group__5__Impl
             {
             pushFollow(FOLLOW_2);
             rule__IntVar__Group__5__Impl();
@@ -5642,17 +5624,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__Group__5__Impl"
-    // InternalGames.g:1777:1: rule__IntVar__Group__5__Impl : ( ';' ) ;
+    // InternalGames.g:1771:1: rule__IntVar__Group__5__Impl : ( ';' ) ;
     public final void rule__IntVar__Group__5__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1781:1: ( ( ';' ) )
-            // InternalGames.g:1782:1: ( ';' )
+            // InternalGames.g:1775:1: ( ( ';' ) )
+            // InternalGames.g:1776:1: ( ';' )
             {
-            // InternalGames.g:1782:1: ( ';' )
-            // InternalGames.g:1783:2: ';'
+            // InternalGames.g:1776:1: ( ';' )
+            // InternalGames.g:1777:2: ';'
             {
              before(grammarAccess.getIntVarAccess().getSemicolonKeyword_5()); 
             match(input,28,FOLLOW_2); 
@@ -5679,14 +5661,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__Group__0"
-    // InternalGames.g:1793:1: rule__Assignment__Group__0 : rule__Assignment__Group__0__Impl rule__Assignment__Group__1 ;
+    // InternalGames.g:1787:1: rule__Assignment__Group__0 : rule__Assignment__Group__0__Impl rule__Assignment__Group__1 ;
     public final void rule__Assignment__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1797:1: ( rule__Assignment__Group__0__Impl rule__Assignment__Group__1 )
-            // InternalGames.g:1798:2: rule__Assignment__Group__0__Impl rule__Assignment__Group__1
+            // InternalGames.g:1791:1: ( rule__Assignment__Group__0__Impl rule__Assignment__Group__1 )
+            // InternalGames.g:1792:2: rule__Assignment__Group__0__Impl rule__Assignment__Group__1
             {
             pushFollow(FOLLOW_14);
             rule__Assignment__Group__0__Impl();
@@ -5717,21 +5699,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__Group__0__Impl"
-    // InternalGames.g:1805:1: rule__Assignment__Group__0__Impl : ( ( rule__Assignment__TargetAssignment_0 ) ) ;
+    // InternalGames.g:1799:1: rule__Assignment__Group__0__Impl : ( ( rule__Assignment__TargetAssignment_0 ) ) ;
     public final void rule__Assignment__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1809:1: ( ( ( rule__Assignment__TargetAssignment_0 ) ) )
-            // InternalGames.g:1810:1: ( ( rule__Assignment__TargetAssignment_0 ) )
+            // InternalGames.g:1803:1: ( ( ( rule__Assignment__TargetAssignment_0 ) ) )
+            // InternalGames.g:1804:1: ( ( rule__Assignment__TargetAssignment_0 ) )
             {
-            // InternalGames.g:1810:1: ( ( rule__Assignment__TargetAssignment_0 ) )
-            // InternalGames.g:1811:2: ( rule__Assignment__TargetAssignment_0 )
+            // InternalGames.g:1804:1: ( ( rule__Assignment__TargetAssignment_0 ) )
+            // InternalGames.g:1805:2: ( rule__Assignment__TargetAssignment_0 )
             {
              before(grammarAccess.getAssignmentAccess().getTargetAssignment_0()); 
-            // InternalGames.g:1812:2: ( rule__Assignment__TargetAssignment_0 )
-            // InternalGames.g:1812:3: rule__Assignment__TargetAssignment_0
+            // InternalGames.g:1806:2: ( rule__Assignment__TargetAssignment_0 )
+            // InternalGames.g:1806:3: rule__Assignment__TargetAssignment_0
             {
             pushFollow(FOLLOW_2);
             rule__Assignment__TargetAssignment_0();
@@ -5764,14 +5746,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__Group__1"
-    // InternalGames.g:1820:1: rule__Assignment__Group__1 : rule__Assignment__Group__1__Impl rule__Assignment__Group__2 ;
+    // InternalGames.g:1814:1: rule__Assignment__Group__1 : rule__Assignment__Group__1__Impl rule__Assignment__Group__2 ;
     public final void rule__Assignment__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1824:1: ( rule__Assignment__Group__1__Impl rule__Assignment__Group__2 )
-            // InternalGames.g:1825:2: rule__Assignment__Group__1__Impl rule__Assignment__Group__2
+            // InternalGames.g:1818:1: ( rule__Assignment__Group__1__Impl rule__Assignment__Group__2 )
+            // InternalGames.g:1819:2: rule__Assignment__Group__1__Impl rule__Assignment__Group__2
             {
             pushFollow(FOLLOW_15);
             rule__Assignment__Group__1__Impl();
@@ -5802,17 +5784,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__Group__1__Impl"
-    // InternalGames.g:1832:1: rule__Assignment__Group__1__Impl : ( '=' ) ;
+    // InternalGames.g:1826:1: rule__Assignment__Group__1__Impl : ( '=' ) ;
     public final void rule__Assignment__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1836:1: ( ( '=' ) )
-            // InternalGames.g:1837:1: ( '=' )
+            // InternalGames.g:1830:1: ( ( '=' ) )
+            // InternalGames.g:1831:1: ( '=' )
             {
-            // InternalGames.g:1837:1: ( '=' )
-            // InternalGames.g:1838:2: '='
+            // InternalGames.g:1831:1: ( '=' )
+            // InternalGames.g:1832:2: '='
             {
              before(grammarAccess.getAssignmentAccess().getEqualsSignKeyword_1()); 
             match(input,30,FOLLOW_2); 
@@ -5839,14 +5821,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__Group__2"
-    // InternalGames.g:1847:1: rule__Assignment__Group__2 : rule__Assignment__Group__2__Impl rule__Assignment__Group__3 ;
+    // InternalGames.g:1841:1: rule__Assignment__Group__2 : rule__Assignment__Group__2__Impl rule__Assignment__Group__3 ;
     public final void rule__Assignment__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1851:1: ( rule__Assignment__Group__2__Impl rule__Assignment__Group__3 )
-            // InternalGames.g:1852:2: rule__Assignment__Group__2__Impl rule__Assignment__Group__3
+            // InternalGames.g:1845:1: ( rule__Assignment__Group__2__Impl rule__Assignment__Group__3 )
+            // InternalGames.g:1846:2: rule__Assignment__Group__2__Impl rule__Assignment__Group__3
             {
             pushFollow(FOLLOW_11);
             rule__Assignment__Group__2__Impl();
@@ -5877,21 +5859,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__Group__2__Impl"
-    // InternalGames.g:1859:1: rule__Assignment__Group__2__Impl : ( ( rule__Assignment__ExpressionAssignment_2 ) ) ;
+    // InternalGames.g:1853:1: rule__Assignment__Group__2__Impl : ( ( rule__Assignment__ExpressionAssignment_2 ) ) ;
     public final void rule__Assignment__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1863:1: ( ( ( rule__Assignment__ExpressionAssignment_2 ) ) )
-            // InternalGames.g:1864:1: ( ( rule__Assignment__ExpressionAssignment_2 ) )
+            // InternalGames.g:1857:1: ( ( ( rule__Assignment__ExpressionAssignment_2 ) ) )
+            // InternalGames.g:1858:1: ( ( rule__Assignment__ExpressionAssignment_2 ) )
             {
-            // InternalGames.g:1864:1: ( ( rule__Assignment__ExpressionAssignment_2 ) )
-            // InternalGames.g:1865:2: ( rule__Assignment__ExpressionAssignment_2 )
+            // InternalGames.g:1858:1: ( ( rule__Assignment__ExpressionAssignment_2 ) )
+            // InternalGames.g:1859:2: ( rule__Assignment__ExpressionAssignment_2 )
             {
              before(grammarAccess.getAssignmentAccess().getExpressionAssignment_2()); 
-            // InternalGames.g:1866:2: ( rule__Assignment__ExpressionAssignment_2 )
-            // InternalGames.g:1866:3: rule__Assignment__ExpressionAssignment_2
+            // InternalGames.g:1860:2: ( rule__Assignment__ExpressionAssignment_2 )
+            // InternalGames.g:1860:3: rule__Assignment__ExpressionAssignment_2
             {
             pushFollow(FOLLOW_2);
             rule__Assignment__ExpressionAssignment_2();
@@ -5924,14 +5906,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__Group__3"
-    // InternalGames.g:1874:1: rule__Assignment__Group__3 : rule__Assignment__Group__3__Impl ;
+    // InternalGames.g:1868:1: rule__Assignment__Group__3 : rule__Assignment__Group__3__Impl ;
     public final void rule__Assignment__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1878:1: ( rule__Assignment__Group__3__Impl )
-            // InternalGames.g:1879:2: rule__Assignment__Group__3__Impl
+            // InternalGames.g:1872:1: ( rule__Assignment__Group__3__Impl )
+            // InternalGames.g:1873:2: rule__Assignment__Group__3__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Assignment__Group__3__Impl();
@@ -5957,17 +5939,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__Group__3__Impl"
-    // InternalGames.g:1885:1: rule__Assignment__Group__3__Impl : ( ';' ) ;
+    // InternalGames.g:1879:1: rule__Assignment__Group__3__Impl : ( ';' ) ;
     public final void rule__Assignment__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1889:1: ( ( ';' ) )
-            // InternalGames.g:1890:1: ( ';' )
+            // InternalGames.g:1883:1: ( ( ';' ) )
+            // InternalGames.g:1884:1: ( ';' )
             {
-            // InternalGames.g:1890:1: ( ';' )
-            // InternalGames.g:1891:2: ';'
+            // InternalGames.g:1884:1: ( ';' )
+            // InternalGames.g:1885:2: ';'
             {
              before(grammarAccess.getAssignmentAccess().getSemicolonKeyword_3()); 
             match(input,28,FOLLOW_2); 
@@ -5994,14 +5976,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__0"
-    // InternalGames.g:1901:1: rule__Player__Group__0 : rule__Player__Group__0__Impl rule__Player__Group__1 ;
+    // InternalGames.g:1895:1: rule__Player__Group__0 : rule__Player__Group__0__Impl rule__Player__Group__1 ;
     public final void rule__Player__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1905:1: ( rule__Player__Group__0__Impl rule__Player__Group__1 )
-            // InternalGames.g:1906:2: rule__Player__Group__0__Impl rule__Player__Group__1
+            // InternalGames.g:1899:1: ( rule__Player__Group__0__Impl rule__Player__Group__1 )
+            // InternalGames.g:1900:2: rule__Player__Group__0__Impl rule__Player__Group__1
             {
             pushFollow(FOLLOW_5);
             rule__Player__Group__0__Impl();
@@ -6032,17 +6014,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__0__Impl"
-    // InternalGames.g:1913:1: rule__Player__Group__0__Impl : ( 'player' ) ;
+    // InternalGames.g:1907:1: rule__Player__Group__0__Impl : ( 'player' ) ;
     public final void rule__Player__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1917:1: ( ( 'player' ) )
-            // InternalGames.g:1918:1: ( 'player' )
+            // InternalGames.g:1911:1: ( ( 'player' ) )
+            // InternalGames.g:1912:1: ( 'player' )
             {
-            // InternalGames.g:1918:1: ( 'player' )
-            // InternalGames.g:1919:2: 'player'
+            // InternalGames.g:1912:1: ( 'player' )
+            // InternalGames.g:1913:2: 'player'
             {
              before(grammarAccess.getPlayerAccess().getPlayerKeyword_0()); 
             match(input,31,FOLLOW_2); 
@@ -6069,14 +6051,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__1"
-    // InternalGames.g:1928:1: rule__Player__Group__1 : rule__Player__Group__1__Impl rule__Player__Group__2 ;
+    // InternalGames.g:1922:1: rule__Player__Group__1 : rule__Player__Group__1__Impl rule__Player__Group__2 ;
     public final void rule__Player__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1932:1: ( rule__Player__Group__1__Impl rule__Player__Group__2 )
-            // InternalGames.g:1933:2: rule__Player__Group__1__Impl rule__Player__Group__2
+            // InternalGames.g:1926:1: ( rule__Player__Group__1__Impl rule__Player__Group__2 )
+            // InternalGames.g:1927:2: rule__Player__Group__1__Impl rule__Player__Group__2
             {
             pushFollow(FOLLOW_6);
             rule__Player__Group__1__Impl();
@@ -6107,21 +6089,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__1__Impl"
-    // InternalGames.g:1940:1: rule__Player__Group__1__Impl : ( ( rule__Player__NameAssignment_1 ) ) ;
+    // InternalGames.g:1934:1: rule__Player__Group__1__Impl : ( ( rule__Player__NameAssignment_1 ) ) ;
     public final void rule__Player__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1944:1: ( ( ( rule__Player__NameAssignment_1 ) ) )
-            // InternalGames.g:1945:1: ( ( rule__Player__NameAssignment_1 ) )
+            // InternalGames.g:1938:1: ( ( ( rule__Player__NameAssignment_1 ) ) )
+            // InternalGames.g:1939:1: ( ( rule__Player__NameAssignment_1 ) )
             {
-            // InternalGames.g:1945:1: ( ( rule__Player__NameAssignment_1 ) )
-            // InternalGames.g:1946:2: ( rule__Player__NameAssignment_1 )
+            // InternalGames.g:1939:1: ( ( rule__Player__NameAssignment_1 ) )
+            // InternalGames.g:1940:2: ( rule__Player__NameAssignment_1 )
             {
              before(grammarAccess.getPlayerAccess().getNameAssignment_1()); 
-            // InternalGames.g:1947:2: ( rule__Player__NameAssignment_1 )
-            // InternalGames.g:1947:3: rule__Player__NameAssignment_1
+            // InternalGames.g:1941:2: ( rule__Player__NameAssignment_1 )
+            // InternalGames.g:1941:3: rule__Player__NameAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__Player__NameAssignment_1();
@@ -6154,14 +6136,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__2"
-    // InternalGames.g:1955:1: rule__Player__Group__2 : rule__Player__Group__2__Impl rule__Player__Group__3 ;
+    // InternalGames.g:1949:1: rule__Player__Group__2 : rule__Player__Group__2__Impl rule__Player__Group__3 ;
     public final void rule__Player__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1959:1: ( rule__Player__Group__2__Impl rule__Player__Group__3 )
-            // InternalGames.g:1960:2: rule__Player__Group__2__Impl rule__Player__Group__3
+            // InternalGames.g:1953:1: ( rule__Player__Group__2__Impl rule__Player__Group__3 )
+            // InternalGames.g:1954:2: rule__Player__Group__2__Impl rule__Player__Group__3
             {
             pushFollow(FOLLOW_16);
             rule__Player__Group__2__Impl();
@@ -6192,17 +6174,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__2__Impl"
-    // InternalGames.g:1967:1: rule__Player__Group__2__Impl : ( '{' ) ;
+    // InternalGames.g:1961:1: rule__Player__Group__2__Impl : ( '{' ) ;
     public final void rule__Player__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1971:1: ( ( '{' ) )
-            // InternalGames.g:1972:1: ( '{' )
+            // InternalGames.g:1965:1: ( ( '{' ) )
+            // InternalGames.g:1966:1: ( '{' )
             {
-            // InternalGames.g:1972:1: ( '{' )
-            // InternalGames.g:1973:2: '{'
+            // InternalGames.g:1966:1: ( '{' )
+            // InternalGames.g:1967:2: '{'
             {
              before(grammarAccess.getPlayerAccess().getLeftCurlyBracketKeyword_2()); 
             match(input,23,FOLLOW_2); 
@@ -6229,14 +6211,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__3"
-    // InternalGames.g:1982:1: rule__Player__Group__3 : rule__Player__Group__3__Impl rule__Player__Group__4 ;
+    // InternalGames.g:1976:1: rule__Player__Group__3 : rule__Player__Group__3__Impl rule__Player__Group__4 ;
     public final void rule__Player__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1986:1: ( rule__Player__Group__3__Impl rule__Player__Group__4 )
-            // InternalGames.g:1987:2: rule__Player__Group__3__Impl rule__Player__Group__4
+            // InternalGames.g:1980:1: ( rule__Player__Group__3__Impl rule__Player__Group__4 )
+            // InternalGames.g:1981:2: rule__Player__Group__3__Impl rule__Player__Group__4
             {
             pushFollow(FOLLOW_16);
             rule__Player__Group__3__Impl();
@@ -6267,20 +6249,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__3__Impl"
-    // InternalGames.g:1994:1: rule__Player__Group__3__Impl : ( ( rule__Player__VarsAssignment_3 )* ) ;
+    // InternalGames.g:1988:1: rule__Player__Group__3__Impl : ( ( rule__Player__VarsAssignment_3 )* ) ;
     public final void rule__Player__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:1998:1: ( ( ( rule__Player__VarsAssignment_3 )* ) )
-            // InternalGames.g:1999:1: ( ( rule__Player__VarsAssignment_3 )* )
+            // InternalGames.g:1992:1: ( ( ( rule__Player__VarsAssignment_3 )* ) )
+            // InternalGames.g:1993:1: ( ( rule__Player__VarsAssignment_3 )* )
             {
-            // InternalGames.g:1999:1: ( ( rule__Player__VarsAssignment_3 )* )
-            // InternalGames.g:2000:2: ( rule__Player__VarsAssignment_3 )*
+            // InternalGames.g:1993:1: ( ( rule__Player__VarsAssignment_3 )* )
+            // InternalGames.g:1994:2: ( rule__Player__VarsAssignment_3 )*
             {
              before(grammarAccess.getPlayerAccess().getVarsAssignment_3()); 
-            // InternalGames.g:2001:2: ( rule__Player__VarsAssignment_3 )*
+            // InternalGames.g:1995:2: ( rule__Player__VarsAssignment_3 )*
             loop15:
             do {
                 int alt15=2;
@@ -6293,7 +6275,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt15) {
             	case 1 :
-            	    // InternalGames.g:2001:3: rule__Player__VarsAssignment_3
+            	    // InternalGames.g:1995:3: rule__Player__VarsAssignment_3
             	    {
             	    pushFollow(FOLLOW_17);
             	    rule__Player__VarsAssignment_3();
@@ -6332,14 +6314,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__4"
-    // InternalGames.g:2009:1: rule__Player__Group__4 : rule__Player__Group__4__Impl rule__Player__Group__5 ;
+    // InternalGames.g:2003:1: rule__Player__Group__4 : rule__Player__Group__4__Impl rule__Player__Group__5 ;
     public final void rule__Player__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2013:1: ( rule__Player__Group__4__Impl rule__Player__Group__5 )
-            // InternalGames.g:2014:2: rule__Player__Group__4__Impl rule__Player__Group__5
+            // InternalGames.g:2007:1: ( rule__Player__Group__4__Impl rule__Player__Group__5 )
+            // InternalGames.g:2008:2: rule__Player__Group__4__Impl rule__Player__Group__5
             {
             pushFollow(FOLLOW_14);
             rule__Player__Group__4__Impl();
@@ -6370,17 +6352,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__4__Impl"
-    // InternalGames.g:2021:1: rule__Player__Group__4__Impl : ( 'health' ) ;
+    // InternalGames.g:2015:1: rule__Player__Group__4__Impl : ( 'health' ) ;
     public final void rule__Player__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2025:1: ( ( 'health' ) )
-            // InternalGames.g:2026:1: ( 'health' )
+            // InternalGames.g:2019:1: ( ( 'health' ) )
+            // InternalGames.g:2020:1: ( 'health' )
             {
-            // InternalGames.g:2026:1: ( 'health' )
-            // InternalGames.g:2027:2: 'health'
+            // InternalGames.g:2020:1: ( 'health' )
+            // InternalGames.g:2021:2: 'health'
             {
              before(grammarAccess.getPlayerAccess().getHealthKeyword_4()); 
             match(input,32,FOLLOW_2); 
@@ -6407,14 +6389,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__5"
-    // InternalGames.g:2036:1: rule__Player__Group__5 : rule__Player__Group__5__Impl rule__Player__Group__6 ;
+    // InternalGames.g:2030:1: rule__Player__Group__5 : rule__Player__Group__5__Impl rule__Player__Group__6 ;
     public final void rule__Player__Group__5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2040:1: ( rule__Player__Group__5__Impl rule__Player__Group__6 )
-            // InternalGames.g:2041:2: rule__Player__Group__5__Impl rule__Player__Group__6
+            // InternalGames.g:2034:1: ( rule__Player__Group__5__Impl rule__Player__Group__6 )
+            // InternalGames.g:2035:2: rule__Player__Group__5__Impl rule__Player__Group__6
             {
             pushFollow(FOLLOW_18);
             rule__Player__Group__5__Impl();
@@ -6445,17 +6427,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__5__Impl"
-    // InternalGames.g:2048:1: rule__Player__Group__5__Impl : ( '=' ) ;
+    // InternalGames.g:2042:1: rule__Player__Group__5__Impl : ( '=' ) ;
     public final void rule__Player__Group__5__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2052:1: ( ( '=' ) )
-            // InternalGames.g:2053:1: ( '=' )
+            // InternalGames.g:2046:1: ( ( '=' ) )
+            // InternalGames.g:2047:1: ( '=' )
             {
-            // InternalGames.g:2053:1: ( '=' )
-            // InternalGames.g:2054:2: '='
+            // InternalGames.g:2047:1: ( '=' )
+            // InternalGames.g:2048:2: '='
             {
              before(grammarAccess.getPlayerAccess().getEqualsSignKeyword_5()); 
             match(input,30,FOLLOW_2); 
@@ -6482,14 +6464,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__6"
-    // InternalGames.g:2063:1: rule__Player__Group__6 : rule__Player__Group__6__Impl rule__Player__Group__7 ;
+    // InternalGames.g:2057:1: rule__Player__Group__6 : rule__Player__Group__6__Impl rule__Player__Group__7 ;
     public final void rule__Player__Group__6() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2067:1: ( rule__Player__Group__6__Impl rule__Player__Group__7 )
-            // InternalGames.g:2068:2: rule__Player__Group__6__Impl rule__Player__Group__7
+            // InternalGames.g:2061:1: ( rule__Player__Group__6__Impl rule__Player__Group__7 )
+            // InternalGames.g:2062:2: rule__Player__Group__6__Impl rule__Player__Group__7
             {
             pushFollow(FOLLOW_19);
             rule__Player__Group__6__Impl();
@@ -6520,21 +6502,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__6__Impl"
-    // InternalGames.g:2075:1: rule__Player__Group__6__Impl : ( ( rule__Player__HealthAssignment_6 ) ) ;
+    // InternalGames.g:2069:1: rule__Player__Group__6__Impl : ( ( rule__Player__HealthAssignment_6 ) ) ;
     public final void rule__Player__Group__6__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2079:1: ( ( ( rule__Player__HealthAssignment_6 ) ) )
-            // InternalGames.g:2080:1: ( ( rule__Player__HealthAssignment_6 ) )
+            // InternalGames.g:2073:1: ( ( ( rule__Player__HealthAssignment_6 ) ) )
+            // InternalGames.g:2074:1: ( ( rule__Player__HealthAssignment_6 ) )
             {
-            // InternalGames.g:2080:1: ( ( rule__Player__HealthAssignment_6 ) )
-            // InternalGames.g:2081:2: ( rule__Player__HealthAssignment_6 )
+            // InternalGames.g:2074:1: ( ( rule__Player__HealthAssignment_6 ) )
+            // InternalGames.g:2075:2: ( rule__Player__HealthAssignment_6 )
             {
              before(grammarAccess.getPlayerAccess().getHealthAssignment_6()); 
-            // InternalGames.g:2082:2: ( rule__Player__HealthAssignment_6 )
-            // InternalGames.g:2082:3: rule__Player__HealthAssignment_6
+            // InternalGames.g:2076:2: ( rule__Player__HealthAssignment_6 )
+            // InternalGames.g:2076:3: rule__Player__HealthAssignment_6
             {
             pushFollow(FOLLOW_2);
             rule__Player__HealthAssignment_6();
@@ -6567,14 +6549,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__7"
-    // InternalGames.g:2090:1: rule__Player__Group__7 : rule__Player__Group__7__Impl rule__Player__Group__8 ;
+    // InternalGames.g:2084:1: rule__Player__Group__7 : rule__Player__Group__7__Impl rule__Player__Group__8 ;
     public final void rule__Player__Group__7() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2094:1: ( rule__Player__Group__7__Impl rule__Player__Group__8 )
-            // InternalGames.g:2095:2: rule__Player__Group__7__Impl rule__Player__Group__8
+            // InternalGames.g:2088:1: ( rule__Player__Group__7__Impl rule__Player__Group__8 )
+            // InternalGames.g:2089:2: rule__Player__Group__7__Impl rule__Player__Group__8
             {
             pushFollow(FOLLOW_19);
             rule__Player__Group__7__Impl();
@@ -6605,20 +6587,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__7__Impl"
-    // InternalGames.g:2102:1: rule__Player__Group__7__Impl : ( ( rule__Player__Group_7__0 )? ) ;
+    // InternalGames.g:2096:1: rule__Player__Group__7__Impl : ( ( rule__Player__Group_7__0 )? ) ;
     public final void rule__Player__Group__7__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2106:1: ( ( ( rule__Player__Group_7__0 )? ) )
-            // InternalGames.g:2107:1: ( ( rule__Player__Group_7__0 )? )
+            // InternalGames.g:2100:1: ( ( ( rule__Player__Group_7__0 )? ) )
+            // InternalGames.g:2101:1: ( ( rule__Player__Group_7__0 )? )
             {
-            // InternalGames.g:2107:1: ( ( rule__Player__Group_7__0 )? )
-            // InternalGames.g:2108:2: ( rule__Player__Group_7__0 )?
+            // InternalGames.g:2101:1: ( ( rule__Player__Group_7__0 )? )
+            // InternalGames.g:2102:2: ( rule__Player__Group_7__0 )?
             {
              before(grammarAccess.getPlayerAccess().getGroup_7()); 
-            // InternalGames.g:2109:2: ( rule__Player__Group_7__0 )?
+            // InternalGames.g:2103:2: ( rule__Player__Group_7__0 )?
             int alt16=2;
             int LA16_0 = input.LA(1);
 
@@ -6627,7 +6609,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt16) {
                 case 1 :
-                    // InternalGames.g:2109:3: rule__Player__Group_7__0
+                    // InternalGames.g:2103:3: rule__Player__Group_7__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Player__Group_7__0();
@@ -6663,14 +6645,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__8"
-    // InternalGames.g:2117:1: rule__Player__Group__8 : rule__Player__Group__8__Impl rule__Player__Group__9 ;
+    // InternalGames.g:2111:1: rule__Player__Group__8 : rule__Player__Group__8__Impl rule__Player__Group__9 ;
     public final void rule__Player__Group__8() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2121:1: ( rule__Player__Group__8__Impl rule__Player__Group__9 )
-            // InternalGames.g:2122:2: rule__Player__Group__8__Impl rule__Player__Group__9
+            // InternalGames.g:2115:1: ( rule__Player__Group__8__Impl rule__Player__Group__9 )
+            // InternalGames.g:2116:2: rule__Player__Group__8__Impl rule__Player__Group__9
             {
             pushFollow(FOLLOW_19);
             rule__Player__Group__8__Impl();
@@ -6701,20 +6683,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__8__Impl"
-    // InternalGames.g:2129:1: rule__Player__Group__8__Impl : ( ( rule__Player__Group_8__0 )? ) ;
+    // InternalGames.g:2123:1: rule__Player__Group__8__Impl : ( ( rule__Player__Group_8__0 )? ) ;
     public final void rule__Player__Group__8__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2133:1: ( ( ( rule__Player__Group_8__0 )? ) )
-            // InternalGames.g:2134:1: ( ( rule__Player__Group_8__0 )? )
+            // InternalGames.g:2127:1: ( ( ( rule__Player__Group_8__0 )? ) )
+            // InternalGames.g:2128:1: ( ( rule__Player__Group_8__0 )? )
             {
-            // InternalGames.g:2134:1: ( ( rule__Player__Group_8__0 )? )
-            // InternalGames.g:2135:2: ( rule__Player__Group_8__0 )?
+            // InternalGames.g:2128:1: ( ( rule__Player__Group_8__0 )? )
+            // InternalGames.g:2129:2: ( rule__Player__Group_8__0 )?
             {
              before(grammarAccess.getPlayerAccess().getGroup_8()); 
-            // InternalGames.g:2136:2: ( rule__Player__Group_8__0 )?
+            // InternalGames.g:2130:2: ( rule__Player__Group_8__0 )?
             int alt17=2;
             int LA17_0 = input.LA(1);
 
@@ -6723,7 +6705,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt17) {
                 case 1 :
-                    // InternalGames.g:2136:3: rule__Player__Group_8__0
+                    // InternalGames.g:2130:3: rule__Player__Group_8__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Player__Group_8__0();
@@ -6759,14 +6741,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__9"
-    // InternalGames.g:2144:1: rule__Player__Group__9 : rule__Player__Group__9__Impl rule__Player__Group__10 ;
+    // InternalGames.g:2138:1: rule__Player__Group__9 : rule__Player__Group__9__Impl rule__Player__Group__10 ;
     public final void rule__Player__Group__9() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2148:1: ( rule__Player__Group__9__Impl rule__Player__Group__10 )
-            // InternalGames.g:2149:2: rule__Player__Group__9__Impl rule__Player__Group__10
+            // InternalGames.g:2142:1: ( rule__Player__Group__9__Impl rule__Player__Group__10 )
+            // InternalGames.g:2143:2: rule__Player__Group__9__Impl rule__Player__Group__10
             {
             pushFollow(FOLLOW_19);
             rule__Player__Group__9__Impl();
@@ -6797,20 +6779,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__9__Impl"
-    // InternalGames.g:2156:1: rule__Player__Group__9__Impl : ( ( rule__Player__Group_9__0 )? ) ;
+    // InternalGames.g:2150:1: rule__Player__Group__9__Impl : ( ( rule__Player__Group_9__0 )? ) ;
     public final void rule__Player__Group__9__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2160:1: ( ( ( rule__Player__Group_9__0 )? ) )
-            // InternalGames.g:2161:1: ( ( rule__Player__Group_9__0 )? )
+            // InternalGames.g:2154:1: ( ( ( rule__Player__Group_9__0 )? ) )
+            // InternalGames.g:2155:1: ( ( rule__Player__Group_9__0 )? )
             {
-            // InternalGames.g:2161:1: ( ( rule__Player__Group_9__0 )? )
-            // InternalGames.g:2162:2: ( rule__Player__Group_9__0 )?
+            // InternalGames.g:2155:1: ( ( rule__Player__Group_9__0 )? )
+            // InternalGames.g:2156:2: ( rule__Player__Group_9__0 )?
             {
              before(grammarAccess.getPlayerAccess().getGroup_9()); 
-            // InternalGames.g:2163:2: ( rule__Player__Group_9__0 )?
+            // InternalGames.g:2157:2: ( rule__Player__Group_9__0 )?
             int alt18=2;
             int LA18_0 = input.LA(1);
 
@@ -6819,7 +6801,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt18) {
                 case 1 :
-                    // InternalGames.g:2163:3: rule__Player__Group_9__0
+                    // InternalGames.g:2157:3: rule__Player__Group_9__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Player__Group_9__0();
@@ -6855,14 +6837,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__10"
-    // InternalGames.g:2171:1: rule__Player__Group__10 : rule__Player__Group__10__Impl ;
+    // InternalGames.g:2165:1: rule__Player__Group__10 : rule__Player__Group__10__Impl ;
     public final void rule__Player__Group__10() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2175:1: ( rule__Player__Group__10__Impl )
-            // InternalGames.g:2176:2: rule__Player__Group__10__Impl
+            // InternalGames.g:2169:1: ( rule__Player__Group__10__Impl )
+            // InternalGames.g:2170:2: rule__Player__Group__10__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Player__Group__10__Impl();
@@ -6888,17 +6870,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group__10__Impl"
-    // InternalGames.g:2182:1: rule__Player__Group__10__Impl : ( '}' ) ;
+    // InternalGames.g:2176:1: rule__Player__Group__10__Impl : ( '}' ) ;
     public final void rule__Player__Group__10__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2186:1: ( ( '}' ) )
-            // InternalGames.g:2187:1: ( '}' )
+            // InternalGames.g:2180:1: ( ( '}' ) )
+            // InternalGames.g:2181:1: ( '}' )
             {
-            // InternalGames.g:2187:1: ( '}' )
-            // InternalGames.g:2188:2: '}'
+            // InternalGames.g:2181:1: ( '}' )
+            // InternalGames.g:2182:2: '}'
             {
              before(grammarAccess.getPlayerAccess().getRightCurlyBracketKeyword_10()); 
             match(input,25,FOLLOW_2); 
@@ -6925,14 +6907,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_7__0"
-    // InternalGames.g:2198:1: rule__Player__Group_7__0 : rule__Player__Group_7__0__Impl rule__Player__Group_7__1 ;
+    // InternalGames.g:2192:1: rule__Player__Group_7__0 : rule__Player__Group_7__0__Impl rule__Player__Group_7__1 ;
     public final void rule__Player__Group_7__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2202:1: ( rule__Player__Group_7__0__Impl rule__Player__Group_7__1 )
-            // InternalGames.g:2203:2: rule__Player__Group_7__0__Impl rule__Player__Group_7__1
+            // InternalGames.g:2196:1: ( rule__Player__Group_7__0__Impl rule__Player__Group_7__1 )
+            // InternalGames.g:2197:2: rule__Player__Group_7__0__Impl rule__Player__Group_7__1
             {
             pushFollow(FOLLOW_14);
             rule__Player__Group_7__0__Impl();
@@ -6963,17 +6945,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_7__0__Impl"
-    // InternalGames.g:2210:1: rule__Player__Group_7__0__Impl : ( 'energy' ) ;
+    // InternalGames.g:2204:1: rule__Player__Group_7__0__Impl : ( 'energy' ) ;
     public final void rule__Player__Group_7__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2214:1: ( ( 'energy' ) )
-            // InternalGames.g:2215:1: ( 'energy' )
+            // InternalGames.g:2208:1: ( ( 'energy' ) )
+            // InternalGames.g:2209:1: ( 'energy' )
             {
-            // InternalGames.g:2215:1: ( 'energy' )
-            // InternalGames.g:2216:2: 'energy'
+            // InternalGames.g:2209:1: ( 'energy' )
+            // InternalGames.g:2210:2: 'energy'
             {
              before(grammarAccess.getPlayerAccess().getEnergyKeyword_7_0()); 
             match(input,33,FOLLOW_2); 
@@ -7000,14 +6982,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_7__1"
-    // InternalGames.g:2225:1: rule__Player__Group_7__1 : rule__Player__Group_7__1__Impl rule__Player__Group_7__2 ;
+    // InternalGames.g:2219:1: rule__Player__Group_7__1 : rule__Player__Group_7__1__Impl rule__Player__Group_7__2 ;
     public final void rule__Player__Group_7__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2229:1: ( rule__Player__Group_7__1__Impl rule__Player__Group_7__2 )
-            // InternalGames.g:2230:2: rule__Player__Group_7__1__Impl rule__Player__Group_7__2
+            // InternalGames.g:2223:1: ( rule__Player__Group_7__1__Impl rule__Player__Group_7__2 )
+            // InternalGames.g:2224:2: rule__Player__Group_7__1__Impl rule__Player__Group_7__2
             {
             pushFollow(FOLLOW_18);
             rule__Player__Group_7__1__Impl();
@@ -7038,17 +7020,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_7__1__Impl"
-    // InternalGames.g:2237:1: rule__Player__Group_7__1__Impl : ( '=' ) ;
+    // InternalGames.g:2231:1: rule__Player__Group_7__1__Impl : ( '=' ) ;
     public final void rule__Player__Group_7__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2241:1: ( ( '=' ) )
-            // InternalGames.g:2242:1: ( '=' )
+            // InternalGames.g:2235:1: ( ( '=' ) )
+            // InternalGames.g:2236:1: ( '=' )
             {
-            // InternalGames.g:2242:1: ( '=' )
-            // InternalGames.g:2243:2: '='
+            // InternalGames.g:2236:1: ( '=' )
+            // InternalGames.g:2237:2: '='
             {
              before(grammarAccess.getPlayerAccess().getEqualsSignKeyword_7_1()); 
             match(input,30,FOLLOW_2); 
@@ -7075,14 +7057,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_7__2"
-    // InternalGames.g:2252:1: rule__Player__Group_7__2 : rule__Player__Group_7__2__Impl ;
+    // InternalGames.g:2246:1: rule__Player__Group_7__2 : rule__Player__Group_7__2__Impl ;
     public final void rule__Player__Group_7__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2256:1: ( rule__Player__Group_7__2__Impl )
-            // InternalGames.g:2257:2: rule__Player__Group_7__2__Impl
+            // InternalGames.g:2250:1: ( rule__Player__Group_7__2__Impl )
+            // InternalGames.g:2251:2: rule__Player__Group_7__2__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Player__Group_7__2__Impl();
@@ -7108,21 +7090,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_7__2__Impl"
-    // InternalGames.g:2263:1: rule__Player__Group_7__2__Impl : ( ( rule__Player__TotalGameEnergyAssignment_7_2 ) ) ;
+    // InternalGames.g:2257:1: rule__Player__Group_7__2__Impl : ( ( rule__Player__TotalGameEnergyAssignment_7_2 ) ) ;
     public final void rule__Player__Group_7__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2267:1: ( ( ( rule__Player__TotalGameEnergyAssignment_7_2 ) ) )
-            // InternalGames.g:2268:1: ( ( rule__Player__TotalGameEnergyAssignment_7_2 ) )
+            // InternalGames.g:2261:1: ( ( ( rule__Player__TotalGameEnergyAssignment_7_2 ) ) )
+            // InternalGames.g:2262:1: ( ( rule__Player__TotalGameEnergyAssignment_7_2 ) )
             {
-            // InternalGames.g:2268:1: ( ( rule__Player__TotalGameEnergyAssignment_7_2 ) )
-            // InternalGames.g:2269:2: ( rule__Player__TotalGameEnergyAssignment_7_2 )
+            // InternalGames.g:2262:1: ( ( rule__Player__TotalGameEnergyAssignment_7_2 ) )
+            // InternalGames.g:2263:2: ( rule__Player__TotalGameEnergyAssignment_7_2 )
             {
              before(grammarAccess.getPlayerAccess().getTotalGameEnergyAssignment_7_2()); 
-            // InternalGames.g:2270:2: ( rule__Player__TotalGameEnergyAssignment_7_2 )
-            // InternalGames.g:2270:3: rule__Player__TotalGameEnergyAssignment_7_2
+            // InternalGames.g:2264:2: ( rule__Player__TotalGameEnergyAssignment_7_2 )
+            // InternalGames.g:2264:3: rule__Player__TotalGameEnergyAssignment_7_2
             {
             pushFollow(FOLLOW_2);
             rule__Player__TotalGameEnergyAssignment_7_2();
@@ -7155,14 +7137,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_8__0"
-    // InternalGames.g:2279:1: rule__Player__Group_8__0 : rule__Player__Group_8__0__Impl rule__Player__Group_8__1 ;
+    // InternalGames.g:2273:1: rule__Player__Group_8__0 : rule__Player__Group_8__0__Impl rule__Player__Group_8__1 ;
     public final void rule__Player__Group_8__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2283:1: ( rule__Player__Group_8__0__Impl rule__Player__Group_8__1 )
-            // InternalGames.g:2284:2: rule__Player__Group_8__0__Impl rule__Player__Group_8__1
+            // InternalGames.g:2277:1: ( rule__Player__Group_8__0__Impl rule__Player__Group_8__1 )
+            // InternalGames.g:2278:2: rule__Player__Group_8__0__Impl rule__Player__Group_8__1
             {
             pushFollow(FOLLOW_6);
             rule__Player__Group_8__0__Impl();
@@ -7193,17 +7175,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_8__0__Impl"
-    // InternalGames.g:2291:1: rule__Player__Group_8__0__Impl : ( 'resources' ) ;
+    // InternalGames.g:2285:1: rule__Player__Group_8__0__Impl : ( 'resources' ) ;
     public final void rule__Player__Group_8__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2295:1: ( ( 'resources' ) )
-            // InternalGames.g:2296:1: ( 'resources' )
+            // InternalGames.g:2289:1: ( ( 'resources' ) )
+            // InternalGames.g:2290:1: ( 'resources' )
             {
-            // InternalGames.g:2296:1: ( 'resources' )
-            // InternalGames.g:2297:2: 'resources'
+            // InternalGames.g:2290:1: ( 'resources' )
+            // InternalGames.g:2291:2: 'resources'
             {
              before(grammarAccess.getPlayerAccess().getResourcesKeyword_8_0()); 
             match(input,34,FOLLOW_2); 
@@ -7230,14 +7212,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_8__1"
-    // InternalGames.g:2306:1: rule__Player__Group_8__1 : rule__Player__Group_8__1__Impl rule__Player__Group_8__2 ;
+    // InternalGames.g:2300:1: rule__Player__Group_8__1 : rule__Player__Group_8__1__Impl rule__Player__Group_8__2 ;
     public final void rule__Player__Group_8__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2310:1: ( rule__Player__Group_8__1__Impl rule__Player__Group_8__2 )
-            // InternalGames.g:2311:2: rule__Player__Group_8__1__Impl rule__Player__Group_8__2
+            // InternalGames.g:2304:1: ( rule__Player__Group_8__1__Impl rule__Player__Group_8__2 )
+            // InternalGames.g:2305:2: rule__Player__Group_8__1__Impl rule__Player__Group_8__2
             {
             pushFollow(FOLLOW_20);
             rule__Player__Group_8__1__Impl();
@@ -7268,17 +7250,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_8__1__Impl"
-    // InternalGames.g:2318:1: rule__Player__Group_8__1__Impl : ( '{' ) ;
+    // InternalGames.g:2312:1: rule__Player__Group_8__1__Impl : ( '{' ) ;
     public final void rule__Player__Group_8__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2322:1: ( ( '{' ) )
-            // InternalGames.g:2323:1: ( '{' )
+            // InternalGames.g:2316:1: ( ( '{' ) )
+            // InternalGames.g:2317:1: ( '{' )
             {
-            // InternalGames.g:2323:1: ( '{' )
-            // InternalGames.g:2324:2: '{'
+            // InternalGames.g:2317:1: ( '{' )
+            // InternalGames.g:2318:2: '{'
             {
              before(grammarAccess.getPlayerAccess().getLeftCurlyBracketKeyword_8_1()); 
             match(input,23,FOLLOW_2); 
@@ -7305,14 +7287,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_8__2"
-    // InternalGames.g:2333:1: rule__Player__Group_8__2 : rule__Player__Group_8__2__Impl rule__Player__Group_8__3 ;
+    // InternalGames.g:2327:1: rule__Player__Group_8__2 : rule__Player__Group_8__2__Impl rule__Player__Group_8__3 ;
     public final void rule__Player__Group_8__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2337:1: ( rule__Player__Group_8__2__Impl rule__Player__Group_8__3 )
-            // InternalGames.g:2338:2: rule__Player__Group_8__2__Impl rule__Player__Group_8__3
+            // InternalGames.g:2331:1: ( rule__Player__Group_8__2__Impl rule__Player__Group_8__3 )
+            // InternalGames.g:2332:2: rule__Player__Group_8__2__Impl rule__Player__Group_8__3
             {
             pushFollow(FOLLOW_20);
             rule__Player__Group_8__2__Impl();
@@ -7343,20 +7325,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_8__2__Impl"
-    // InternalGames.g:2345:1: rule__Player__Group_8__2__Impl : ( ( rule__Player__ResourcesAssignment_8_2 )* ) ;
+    // InternalGames.g:2339:1: rule__Player__Group_8__2__Impl : ( ( rule__Player__ResourcesAssignment_8_2 )* ) ;
     public final void rule__Player__Group_8__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2349:1: ( ( ( rule__Player__ResourcesAssignment_8_2 )* ) )
-            // InternalGames.g:2350:1: ( ( rule__Player__ResourcesAssignment_8_2 )* )
+            // InternalGames.g:2343:1: ( ( ( rule__Player__ResourcesAssignment_8_2 )* ) )
+            // InternalGames.g:2344:1: ( ( rule__Player__ResourcesAssignment_8_2 )* )
             {
-            // InternalGames.g:2350:1: ( ( rule__Player__ResourcesAssignment_8_2 )* )
-            // InternalGames.g:2351:2: ( rule__Player__ResourcesAssignment_8_2 )*
+            // InternalGames.g:2344:1: ( ( rule__Player__ResourcesAssignment_8_2 )* )
+            // InternalGames.g:2345:2: ( rule__Player__ResourcesAssignment_8_2 )*
             {
              before(grammarAccess.getPlayerAccess().getResourcesAssignment_8_2()); 
-            // InternalGames.g:2352:2: ( rule__Player__ResourcesAssignment_8_2 )*
+            // InternalGames.g:2346:2: ( rule__Player__ResourcesAssignment_8_2 )*
             loop19:
             do {
                 int alt19=2;
@@ -7369,7 +7351,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt19) {
             	case 1 :
-            	    // InternalGames.g:2352:3: rule__Player__ResourcesAssignment_8_2
+            	    // InternalGames.g:2346:3: rule__Player__ResourcesAssignment_8_2
             	    {
             	    pushFollow(FOLLOW_17);
             	    rule__Player__ResourcesAssignment_8_2();
@@ -7408,14 +7390,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_8__3"
-    // InternalGames.g:2360:1: rule__Player__Group_8__3 : rule__Player__Group_8__3__Impl ;
+    // InternalGames.g:2354:1: rule__Player__Group_8__3 : rule__Player__Group_8__3__Impl ;
     public final void rule__Player__Group_8__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2364:1: ( rule__Player__Group_8__3__Impl )
-            // InternalGames.g:2365:2: rule__Player__Group_8__3__Impl
+            // InternalGames.g:2358:1: ( rule__Player__Group_8__3__Impl )
+            // InternalGames.g:2359:2: rule__Player__Group_8__3__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Player__Group_8__3__Impl();
@@ -7441,17 +7423,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_8__3__Impl"
-    // InternalGames.g:2371:1: rule__Player__Group_8__3__Impl : ( '}' ) ;
+    // InternalGames.g:2365:1: rule__Player__Group_8__3__Impl : ( '}' ) ;
     public final void rule__Player__Group_8__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2375:1: ( ( '}' ) )
-            // InternalGames.g:2376:1: ( '}' )
+            // InternalGames.g:2369:1: ( ( '}' ) )
+            // InternalGames.g:2370:1: ( '}' )
             {
-            // InternalGames.g:2376:1: ( '}' )
-            // InternalGames.g:2377:2: '}'
+            // InternalGames.g:2370:1: ( '}' )
+            // InternalGames.g:2371:2: '}'
             {
              before(grammarAccess.getPlayerAccess().getRightCurlyBracketKeyword_8_3()); 
             match(input,25,FOLLOW_2); 
@@ -7478,14 +7460,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_9__0"
-    // InternalGames.g:2387:1: rule__Player__Group_9__0 : rule__Player__Group_9__0__Impl rule__Player__Group_9__1 ;
+    // InternalGames.g:2381:1: rule__Player__Group_9__0 : rule__Player__Group_9__0__Impl rule__Player__Group_9__1 ;
     public final void rule__Player__Group_9__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2391:1: ( rule__Player__Group_9__0__Impl rule__Player__Group_9__1 )
-            // InternalGames.g:2392:2: rule__Player__Group_9__0__Impl rule__Player__Group_9__1
+            // InternalGames.g:2385:1: ( rule__Player__Group_9__0__Impl rule__Player__Group_9__1 )
+            // InternalGames.g:2386:2: rule__Player__Group_9__0__Impl rule__Player__Group_9__1
             {
             pushFollow(FOLLOW_6);
             rule__Player__Group_9__0__Impl();
@@ -7516,17 +7498,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_9__0__Impl"
-    // InternalGames.g:2399:1: rule__Player__Group_9__0__Impl : ( 'military' ) ;
+    // InternalGames.g:2393:1: rule__Player__Group_9__0__Impl : ( 'military' ) ;
     public final void rule__Player__Group_9__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2403:1: ( ( 'military' ) )
-            // InternalGames.g:2404:1: ( 'military' )
+            // InternalGames.g:2397:1: ( ( 'military' ) )
+            // InternalGames.g:2398:1: ( 'military' )
             {
-            // InternalGames.g:2404:1: ( 'military' )
-            // InternalGames.g:2405:2: 'military'
+            // InternalGames.g:2398:1: ( 'military' )
+            // InternalGames.g:2399:2: 'military'
             {
              before(grammarAccess.getPlayerAccess().getMilitaryKeyword_9_0()); 
             match(input,35,FOLLOW_2); 
@@ -7553,14 +7535,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_9__1"
-    // InternalGames.g:2414:1: rule__Player__Group_9__1 : rule__Player__Group_9__1__Impl rule__Player__Group_9__2 ;
+    // InternalGames.g:2408:1: rule__Player__Group_9__1 : rule__Player__Group_9__1__Impl rule__Player__Group_9__2 ;
     public final void rule__Player__Group_9__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2418:1: ( rule__Player__Group_9__1__Impl rule__Player__Group_9__2 )
-            // InternalGames.g:2419:2: rule__Player__Group_9__1__Impl rule__Player__Group_9__2
+            // InternalGames.g:2412:1: ( rule__Player__Group_9__1__Impl rule__Player__Group_9__2 )
+            // InternalGames.g:2413:2: rule__Player__Group_9__1__Impl rule__Player__Group_9__2
             {
             pushFollow(FOLLOW_20);
             rule__Player__Group_9__1__Impl();
@@ -7591,17 +7573,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_9__1__Impl"
-    // InternalGames.g:2426:1: rule__Player__Group_9__1__Impl : ( '{' ) ;
+    // InternalGames.g:2420:1: rule__Player__Group_9__1__Impl : ( '{' ) ;
     public final void rule__Player__Group_9__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2430:1: ( ( '{' ) )
-            // InternalGames.g:2431:1: ( '{' )
+            // InternalGames.g:2424:1: ( ( '{' ) )
+            // InternalGames.g:2425:1: ( '{' )
             {
-            // InternalGames.g:2431:1: ( '{' )
-            // InternalGames.g:2432:2: '{'
+            // InternalGames.g:2425:1: ( '{' )
+            // InternalGames.g:2426:2: '{'
             {
              before(grammarAccess.getPlayerAccess().getLeftCurlyBracketKeyword_9_1()); 
             match(input,23,FOLLOW_2); 
@@ -7628,14 +7610,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_9__2"
-    // InternalGames.g:2441:1: rule__Player__Group_9__2 : rule__Player__Group_9__2__Impl rule__Player__Group_9__3 ;
+    // InternalGames.g:2435:1: rule__Player__Group_9__2 : rule__Player__Group_9__2__Impl rule__Player__Group_9__3 ;
     public final void rule__Player__Group_9__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2445:1: ( rule__Player__Group_9__2__Impl rule__Player__Group_9__3 )
-            // InternalGames.g:2446:2: rule__Player__Group_9__2__Impl rule__Player__Group_9__3
+            // InternalGames.g:2439:1: ( rule__Player__Group_9__2__Impl rule__Player__Group_9__3 )
+            // InternalGames.g:2440:2: rule__Player__Group_9__2__Impl rule__Player__Group_9__3
             {
             pushFollow(FOLLOW_20);
             rule__Player__Group_9__2__Impl();
@@ -7666,20 +7648,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_9__2__Impl"
-    // InternalGames.g:2453:1: rule__Player__Group_9__2__Impl : ( ( rule__Player__MilitaryResourcesAssignment_9_2 )* ) ;
+    // InternalGames.g:2447:1: rule__Player__Group_9__2__Impl : ( ( rule__Player__MilitaryResourcesAssignment_9_2 )* ) ;
     public final void rule__Player__Group_9__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2457:1: ( ( ( rule__Player__MilitaryResourcesAssignment_9_2 )* ) )
-            // InternalGames.g:2458:1: ( ( rule__Player__MilitaryResourcesAssignment_9_2 )* )
+            // InternalGames.g:2451:1: ( ( ( rule__Player__MilitaryResourcesAssignment_9_2 )* ) )
+            // InternalGames.g:2452:1: ( ( rule__Player__MilitaryResourcesAssignment_9_2 )* )
             {
-            // InternalGames.g:2458:1: ( ( rule__Player__MilitaryResourcesAssignment_9_2 )* )
-            // InternalGames.g:2459:2: ( rule__Player__MilitaryResourcesAssignment_9_2 )*
+            // InternalGames.g:2452:1: ( ( rule__Player__MilitaryResourcesAssignment_9_2 )* )
+            // InternalGames.g:2453:2: ( rule__Player__MilitaryResourcesAssignment_9_2 )*
             {
              before(grammarAccess.getPlayerAccess().getMilitaryResourcesAssignment_9_2()); 
-            // InternalGames.g:2460:2: ( rule__Player__MilitaryResourcesAssignment_9_2 )*
+            // InternalGames.g:2454:2: ( rule__Player__MilitaryResourcesAssignment_9_2 )*
             loop20:
             do {
                 int alt20=2;
@@ -7692,7 +7674,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt20) {
             	case 1 :
-            	    // InternalGames.g:2460:3: rule__Player__MilitaryResourcesAssignment_9_2
+            	    // InternalGames.g:2454:3: rule__Player__MilitaryResourcesAssignment_9_2
             	    {
             	    pushFollow(FOLLOW_17);
             	    rule__Player__MilitaryResourcesAssignment_9_2();
@@ -7731,14 +7713,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_9__3"
-    // InternalGames.g:2468:1: rule__Player__Group_9__3 : rule__Player__Group_9__3__Impl ;
+    // InternalGames.g:2462:1: rule__Player__Group_9__3 : rule__Player__Group_9__3__Impl ;
     public final void rule__Player__Group_9__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2472:1: ( rule__Player__Group_9__3__Impl )
-            // InternalGames.g:2473:2: rule__Player__Group_9__3__Impl
+            // InternalGames.g:2466:1: ( rule__Player__Group_9__3__Impl )
+            // InternalGames.g:2467:2: rule__Player__Group_9__3__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Player__Group_9__3__Impl();
@@ -7764,17 +7746,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__Group_9__3__Impl"
-    // InternalGames.g:2479:1: rule__Player__Group_9__3__Impl : ( '}' ) ;
+    // InternalGames.g:2473:1: rule__Player__Group_9__3__Impl : ( '}' ) ;
     public final void rule__Player__Group_9__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2483:1: ( ( '}' ) )
-            // InternalGames.g:2484:1: ( '}' )
+            // InternalGames.g:2477:1: ( ( '}' ) )
+            // InternalGames.g:2478:1: ( '}' )
             {
-            // InternalGames.g:2484:1: ( '}' )
-            // InternalGames.g:2485:2: '}'
+            // InternalGames.g:2478:1: ( '}' )
+            // InternalGames.g:2479:2: '}'
             {
              before(grammarAccess.getPlayerAccess().getRightCurlyBracketKeyword_9_3()); 
             match(input,25,FOLLOW_2); 
@@ -7801,14 +7783,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__0"
-    // InternalGames.g:2495:1: rule__Rule__Group__0 : rule__Rule__Group__0__Impl rule__Rule__Group__1 ;
+    // InternalGames.g:2489:1: rule__Rule__Group__0 : rule__Rule__Group__0__Impl rule__Rule__Group__1 ;
     public final void rule__Rule__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2499:1: ( rule__Rule__Group__0__Impl rule__Rule__Group__1 )
-            // InternalGames.g:2500:2: rule__Rule__Group__0__Impl rule__Rule__Group__1
+            // InternalGames.g:2493:1: ( rule__Rule__Group__0__Impl rule__Rule__Group__1 )
+            // InternalGames.g:2494:2: rule__Rule__Group__0__Impl rule__Rule__Group__1
             {
             pushFollow(FOLLOW_5);
             rule__Rule__Group__0__Impl();
@@ -7839,17 +7821,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__0__Impl"
-    // InternalGames.g:2507:1: rule__Rule__Group__0__Impl : ( 'rule' ) ;
+    // InternalGames.g:2501:1: rule__Rule__Group__0__Impl : ( 'rule' ) ;
     public final void rule__Rule__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2511:1: ( ( 'rule' ) )
-            // InternalGames.g:2512:1: ( 'rule' )
+            // InternalGames.g:2505:1: ( ( 'rule' ) )
+            // InternalGames.g:2506:1: ( 'rule' )
             {
-            // InternalGames.g:2512:1: ( 'rule' )
-            // InternalGames.g:2513:2: 'rule'
+            // InternalGames.g:2506:1: ( 'rule' )
+            // InternalGames.g:2507:2: 'rule'
             {
              before(grammarAccess.getRuleAccess().getRuleKeyword_0()); 
             match(input,24,FOLLOW_2); 
@@ -7876,14 +7858,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__1"
-    // InternalGames.g:2522:1: rule__Rule__Group__1 : rule__Rule__Group__1__Impl rule__Rule__Group__2 ;
+    // InternalGames.g:2516:1: rule__Rule__Group__1 : rule__Rule__Group__1__Impl rule__Rule__Group__2 ;
     public final void rule__Rule__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2526:1: ( rule__Rule__Group__1__Impl rule__Rule__Group__2 )
-            // InternalGames.g:2527:2: rule__Rule__Group__1__Impl rule__Rule__Group__2
+            // InternalGames.g:2520:1: ( rule__Rule__Group__1__Impl rule__Rule__Group__2 )
+            // InternalGames.g:2521:2: rule__Rule__Group__1__Impl rule__Rule__Group__2
             {
             pushFollow(FOLLOW_6);
             rule__Rule__Group__1__Impl();
@@ -7914,21 +7896,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__1__Impl"
-    // InternalGames.g:2534:1: rule__Rule__Group__1__Impl : ( ( rule__Rule__NameAssignment_1 ) ) ;
+    // InternalGames.g:2528:1: rule__Rule__Group__1__Impl : ( ( rule__Rule__NameAssignment_1 ) ) ;
     public final void rule__Rule__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2538:1: ( ( ( rule__Rule__NameAssignment_1 ) ) )
-            // InternalGames.g:2539:1: ( ( rule__Rule__NameAssignment_1 ) )
+            // InternalGames.g:2532:1: ( ( ( rule__Rule__NameAssignment_1 ) ) )
+            // InternalGames.g:2533:1: ( ( rule__Rule__NameAssignment_1 ) )
             {
-            // InternalGames.g:2539:1: ( ( rule__Rule__NameAssignment_1 ) )
-            // InternalGames.g:2540:2: ( rule__Rule__NameAssignment_1 )
+            // InternalGames.g:2533:1: ( ( rule__Rule__NameAssignment_1 ) )
+            // InternalGames.g:2534:2: ( rule__Rule__NameAssignment_1 )
             {
              before(grammarAccess.getRuleAccess().getNameAssignment_1()); 
-            // InternalGames.g:2541:2: ( rule__Rule__NameAssignment_1 )
-            // InternalGames.g:2541:3: rule__Rule__NameAssignment_1
+            // InternalGames.g:2535:2: ( rule__Rule__NameAssignment_1 )
+            // InternalGames.g:2535:3: rule__Rule__NameAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__Rule__NameAssignment_1();
@@ -7961,14 +7943,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__2"
-    // InternalGames.g:2549:1: rule__Rule__Group__2 : rule__Rule__Group__2__Impl rule__Rule__Group__3 ;
+    // InternalGames.g:2543:1: rule__Rule__Group__2 : rule__Rule__Group__2__Impl rule__Rule__Group__3 ;
     public final void rule__Rule__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2553:1: ( rule__Rule__Group__2__Impl rule__Rule__Group__3 )
-            // InternalGames.g:2554:2: rule__Rule__Group__2__Impl rule__Rule__Group__3
+            // InternalGames.g:2547:1: ( rule__Rule__Group__2__Impl rule__Rule__Group__3 )
+            // InternalGames.g:2548:2: rule__Rule__Group__2__Impl rule__Rule__Group__3
             {
             pushFollow(FOLLOW_21);
             rule__Rule__Group__2__Impl();
@@ -7999,17 +7981,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__2__Impl"
-    // InternalGames.g:2561:1: rule__Rule__Group__2__Impl : ( '{' ) ;
+    // InternalGames.g:2555:1: rule__Rule__Group__2__Impl : ( '{' ) ;
     public final void rule__Rule__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2565:1: ( ( '{' ) )
-            // InternalGames.g:2566:1: ( '{' )
+            // InternalGames.g:2559:1: ( ( '{' ) )
+            // InternalGames.g:2560:1: ( '{' )
             {
-            // InternalGames.g:2566:1: ( '{' )
-            // InternalGames.g:2567:2: '{'
+            // InternalGames.g:2560:1: ( '{' )
+            // InternalGames.g:2561:2: '{'
             {
              before(grammarAccess.getRuleAccess().getLeftCurlyBracketKeyword_2()); 
             match(input,23,FOLLOW_2); 
@@ -8036,14 +8018,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__3"
-    // InternalGames.g:2576:1: rule__Rule__Group__3 : rule__Rule__Group__3__Impl rule__Rule__Group__4 ;
+    // InternalGames.g:2570:1: rule__Rule__Group__3 : rule__Rule__Group__3__Impl rule__Rule__Group__4 ;
     public final void rule__Rule__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2580:1: ( rule__Rule__Group__3__Impl rule__Rule__Group__4 )
-            // InternalGames.g:2581:2: rule__Rule__Group__3__Impl rule__Rule__Group__4
+            // InternalGames.g:2574:1: ( rule__Rule__Group__3__Impl rule__Rule__Group__4 )
+            // InternalGames.g:2575:2: rule__Rule__Group__3__Impl rule__Rule__Group__4
             {
             pushFollow(FOLLOW_22);
             rule__Rule__Group__3__Impl();
@@ -8074,17 +8056,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__3__Impl"
-    // InternalGames.g:2588:1: rule__Rule__Group__3__Impl : ( 'win' ) ;
+    // InternalGames.g:2582:1: rule__Rule__Group__3__Impl : ( 'win' ) ;
     public final void rule__Rule__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2592:1: ( ( 'win' ) )
-            // InternalGames.g:2593:1: ( 'win' )
+            // InternalGames.g:2586:1: ( ( 'win' ) )
+            // InternalGames.g:2587:1: ( 'win' )
             {
-            // InternalGames.g:2593:1: ( 'win' )
-            // InternalGames.g:2594:2: 'win'
+            // InternalGames.g:2587:1: ( 'win' )
+            // InternalGames.g:2588:2: 'win'
             {
              before(grammarAccess.getRuleAccess().getWinKeyword_3()); 
             match(input,36,FOLLOW_2); 
@@ -8111,14 +8093,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__4"
-    // InternalGames.g:2603:1: rule__Rule__Group__4 : rule__Rule__Group__4__Impl rule__Rule__Group__5 ;
+    // InternalGames.g:2597:1: rule__Rule__Group__4 : rule__Rule__Group__4__Impl rule__Rule__Group__5 ;
     public final void rule__Rule__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2607:1: ( rule__Rule__Group__4__Impl rule__Rule__Group__5 )
-            // InternalGames.g:2608:2: rule__Rule__Group__4__Impl rule__Rule__Group__5
+            // InternalGames.g:2601:1: ( rule__Rule__Group__4__Impl rule__Rule__Group__5 )
+            // InternalGames.g:2602:2: rule__Rule__Group__4__Impl rule__Rule__Group__5
             {
             pushFollow(FOLLOW_5);
             rule__Rule__Group__4__Impl();
@@ -8149,17 +8131,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__4__Impl"
-    // InternalGames.g:2615:1: rule__Rule__Group__4__Impl : ( ':' ) ;
+    // InternalGames.g:2609:1: rule__Rule__Group__4__Impl : ( ':' ) ;
     public final void rule__Rule__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2619:1: ( ( ':' ) )
-            // InternalGames.g:2620:1: ( ':' )
+            // InternalGames.g:2613:1: ( ( ':' ) )
+            // InternalGames.g:2614:1: ( ':' )
             {
-            // InternalGames.g:2620:1: ( ':' )
-            // InternalGames.g:2621:2: ':'
+            // InternalGames.g:2614:1: ( ':' )
+            // InternalGames.g:2615:2: ':'
             {
              before(grammarAccess.getRuleAccess().getColonKeyword_4()); 
             match(input,37,FOLLOW_2); 
@@ -8186,14 +8168,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__5"
-    // InternalGames.g:2630:1: rule__Rule__Group__5 : rule__Rule__Group__5__Impl rule__Rule__Group__6 ;
+    // InternalGames.g:2624:1: rule__Rule__Group__5 : rule__Rule__Group__5__Impl rule__Rule__Group__6 ;
     public final void rule__Rule__Group__5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2634:1: ( rule__Rule__Group__5__Impl rule__Rule__Group__6 )
-            // InternalGames.g:2635:2: rule__Rule__Group__5__Impl rule__Rule__Group__6
+            // InternalGames.g:2628:1: ( rule__Rule__Group__5__Impl rule__Rule__Group__6 )
+            // InternalGames.g:2629:2: rule__Rule__Group__5__Impl rule__Rule__Group__6
             {
             pushFollow(FOLLOW_23);
             rule__Rule__Group__5__Impl();
@@ -8224,21 +8206,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__5__Impl"
-    // InternalGames.g:2642:1: rule__Rule__Group__5__Impl : ( ( rule__Rule__WinConditionAssignment_5 ) ) ;
+    // InternalGames.g:2636:1: rule__Rule__Group__5__Impl : ( ( rule__Rule__WinConditionAssignment_5 ) ) ;
     public final void rule__Rule__Group__5__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2646:1: ( ( ( rule__Rule__WinConditionAssignment_5 ) ) )
-            // InternalGames.g:2647:1: ( ( rule__Rule__WinConditionAssignment_5 ) )
+            // InternalGames.g:2640:1: ( ( ( rule__Rule__WinConditionAssignment_5 ) ) )
+            // InternalGames.g:2641:1: ( ( rule__Rule__WinConditionAssignment_5 ) )
             {
-            // InternalGames.g:2647:1: ( ( rule__Rule__WinConditionAssignment_5 ) )
-            // InternalGames.g:2648:2: ( rule__Rule__WinConditionAssignment_5 )
+            // InternalGames.g:2641:1: ( ( rule__Rule__WinConditionAssignment_5 ) )
+            // InternalGames.g:2642:2: ( rule__Rule__WinConditionAssignment_5 )
             {
              before(grammarAccess.getRuleAccess().getWinConditionAssignment_5()); 
-            // InternalGames.g:2649:2: ( rule__Rule__WinConditionAssignment_5 )
-            // InternalGames.g:2649:3: rule__Rule__WinConditionAssignment_5
+            // InternalGames.g:2643:2: ( rule__Rule__WinConditionAssignment_5 )
+            // InternalGames.g:2643:3: rule__Rule__WinConditionAssignment_5
             {
             pushFollow(FOLLOW_2);
             rule__Rule__WinConditionAssignment_5();
@@ -8271,14 +8253,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__6"
-    // InternalGames.g:2657:1: rule__Rule__Group__6 : rule__Rule__Group__6__Impl rule__Rule__Group__7 ;
+    // InternalGames.g:2651:1: rule__Rule__Group__6 : rule__Rule__Group__6__Impl rule__Rule__Group__7 ;
     public final void rule__Rule__Group__6() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2661:1: ( rule__Rule__Group__6__Impl rule__Rule__Group__7 )
-            // InternalGames.g:2662:2: rule__Rule__Group__6__Impl rule__Rule__Group__7
+            // InternalGames.g:2655:1: ( rule__Rule__Group__6__Impl rule__Rule__Group__7 )
+            // InternalGames.g:2656:2: rule__Rule__Group__6__Impl rule__Rule__Group__7
             {
             pushFollow(FOLLOW_22);
             rule__Rule__Group__6__Impl();
@@ -8309,17 +8291,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__6__Impl"
-    // InternalGames.g:2669:1: rule__Rule__Group__6__Impl : ( 'lose' ) ;
+    // InternalGames.g:2663:1: rule__Rule__Group__6__Impl : ( 'lose' ) ;
     public final void rule__Rule__Group__6__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2673:1: ( ( 'lose' ) )
-            // InternalGames.g:2674:1: ( 'lose' )
+            // InternalGames.g:2667:1: ( ( 'lose' ) )
+            // InternalGames.g:2668:1: ( 'lose' )
             {
-            // InternalGames.g:2674:1: ( 'lose' )
-            // InternalGames.g:2675:2: 'lose'
+            // InternalGames.g:2668:1: ( 'lose' )
+            // InternalGames.g:2669:2: 'lose'
             {
              before(grammarAccess.getRuleAccess().getLoseKeyword_6()); 
             match(input,38,FOLLOW_2); 
@@ -8346,14 +8328,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__7"
-    // InternalGames.g:2684:1: rule__Rule__Group__7 : rule__Rule__Group__7__Impl rule__Rule__Group__8 ;
+    // InternalGames.g:2678:1: rule__Rule__Group__7 : rule__Rule__Group__7__Impl rule__Rule__Group__8 ;
     public final void rule__Rule__Group__7() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2688:1: ( rule__Rule__Group__7__Impl rule__Rule__Group__8 )
-            // InternalGames.g:2689:2: rule__Rule__Group__7__Impl rule__Rule__Group__8
+            // InternalGames.g:2682:1: ( rule__Rule__Group__7__Impl rule__Rule__Group__8 )
+            // InternalGames.g:2683:2: rule__Rule__Group__7__Impl rule__Rule__Group__8
             {
             pushFollow(FOLLOW_5);
             rule__Rule__Group__7__Impl();
@@ -8384,17 +8366,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__7__Impl"
-    // InternalGames.g:2696:1: rule__Rule__Group__7__Impl : ( ':' ) ;
+    // InternalGames.g:2690:1: rule__Rule__Group__7__Impl : ( ':' ) ;
     public final void rule__Rule__Group__7__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2700:1: ( ( ':' ) )
-            // InternalGames.g:2701:1: ( ':' )
+            // InternalGames.g:2694:1: ( ( ':' ) )
+            // InternalGames.g:2695:1: ( ':' )
             {
-            // InternalGames.g:2701:1: ( ':' )
-            // InternalGames.g:2702:2: ':'
+            // InternalGames.g:2695:1: ( ':' )
+            // InternalGames.g:2696:2: ':'
             {
              before(grammarAccess.getRuleAccess().getColonKeyword_7()); 
             match(input,37,FOLLOW_2); 
@@ -8421,14 +8403,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__8"
-    // InternalGames.g:2711:1: rule__Rule__Group__8 : rule__Rule__Group__8__Impl rule__Rule__Group__9 ;
+    // InternalGames.g:2705:1: rule__Rule__Group__8 : rule__Rule__Group__8__Impl rule__Rule__Group__9 ;
     public final void rule__Rule__Group__8() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2715:1: ( rule__Rule__Group__8__Impl rule__Rule__Group__9 )
-            // InternalGames.g:2716:2: rule__Rule__Group__8__Impl rule__Rule__Group__9
+            // InternalGames.g:2709:1: ( rule__Rule__Group__8__Impl rule__Rule__Group__9 )
+            // InternalGames.g:2710:2: rule__Rule__Group__8__Impl rule__Rule__Group__9
             {
             pushFollow(FOLLOW_8);
             rule__Rule__Group__8__Impl();
@@ -8459,21 +8441,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__8__Impl"
-    // InternalGames.g:2723:1: rule__Rule__Group__8__Impl : ( ( rule__Rule__LoseConditionAssignment_8 ) ) ;
+    // InternalGames.g:2717:1: rule__Rule__Group__8__Impl : ( ( rule__Rule__LoseConditionAssignment_8 ) ) ;
     public final void rule__Rule__Group__8__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2727:1: ( ( ( rule__Rule__LoseConditionAssignment_8 ) ) )
-            // InternalGames.g:2728:1: ( ( rule__Rule__LoseConditionAssignment_8 ) )
+            // InternalGames.g:2721:1: ( ( ( rule__Rule__LoseConditionAssignment_8 ) ) )
+            // InternalGames.g:2722:1: ( ( rule__Rule__LoseConditionAssignment_8 ) )
             {
-            // InternalGames.g:2728:1: ( ( rule__Rule__LoseConditionAssignment_8 ) )
-            // InternalGames.g:2729:2: ( rule__Rule__LoseConditionAssignment_8 )
+            // InternalGames.g:2722:1: ( ( rule__Rule__LoseConditionAssignment_8 ) )
+            // InternalGames.g:2723:2: ( rule__Rule__LoseConditionAssignment_8 )
             {
              before(grammarAccess.getRuleAccess().getLoseConditionAssignment_8()); 
-            // InternalGames.g:2730:2: ( rule__Rule__LoseConditionAssignment_8 )
-            // InternalGames.g:2730:3: rule__Rule__LoseConditionAssignment_8
+            // InternalGames.g:2724:2: ( rule__Rule__LoseConditionAssignment_8 )
+            // InternalGames.g:2724:3: rule__Rule__LoseConditionAssignment_8
             {
             pushFollow(FOLLOW_2);
             rule__Rule__LoseConditionAssignment_8();
@@ -8506,14 +8488,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__9"
-    // InternalGames.g:2738:1: rule__Rule__Group__9 : rule__Rule__Group__9__Impl ;
+    // InternalGames.g:2732:1: rule__Rule__Group__9 : rule__Rule__Group__9__Impl ;
     public final void rule__Rule__Group__9() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2742:1: ( rule__Rule__Group__9__Impl )
-            // InternalGames.g:2743:2: rule__Rule__Group__9__Impl
+            // InternalGames.g:2736:1: ( rule__Rule__Group__9__Impl )
+            // InternalGames.g:2737:2: rule__Rule__Group__9__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Rule__Group__9__Impl();
@@ -8539,17 +8521,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__Group__9__Impl"
-    // InternalGames.g:2749:1: rule__Rule__Group__9__Impl : ( '}' ) ;
+    // InternalGames.g:2743:1: rule__Rule__Group__9__Impl : ( '}' ) ;
     public final void rule__Rule__Group__9__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2753:1: ( ( '}' ) )
-            // InternalGames.g:2754:1: ( '}' )
+            // InternalGames.g:2747:1: ( ( '}' ) )
+            // InternalGames.g:2748:1: ( '}' )
             {
-            // InternalGames.g:2754:1: ( '}' )
-            // InternalGames.g:2755:2: '}'
+            // InternalGames.g:2748:1: ( '}' )
+            // InternalGames.g:2749:2: '}'
             {
              before(grammarAccess.getRuleAccess().getRightCurlyBracketKeyword_9()); 
             match(input,25,FOLLOW_2); 
@@ -8576,14 +8558,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__Group__0"
-    // InternalGames.g:2765:1: rule__Condition__Group__0 : rule__Condition__Group__0__Impl rule__Condition__Group__1 ;
+    // InternalGames.g:2759:1: rule__Condition__Group__0 : rule__Condition__Group__0__Impl rule__Condition__Group__1 ;
     public final void rule__Condition__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2769:1: ( rule__Condition__Group__0__Impl rule__Condition__Group__1 )
-            // InternalGames.g:2770:2: rule__Condition__Group__0__Impl rule__Condition__Group__1
+            // InternalGames.g:2763:1: ( rule__Condition__Group__0__Impl rule__Condition__Group__1 )
+            // InternalGames.g:2764:2: rule__Condition__Group__0__Impl rule__Condition__Group__1
             {
             pushFollow(FOLLOW_5);
             rule__Condition__Group__0__Impl();
@@ -8614,17 +8596,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__Group__0__Impl"
-    // InternalGames.g:2777:1: rule__Condition__Group__0__Impl : ( 'condition' ) ;
+    // InternalGames.g:2771:1: rule__Condition__Group__0__Impl : ( 'condition' ) ;
     public final void rule__Condition__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2781:1: ( ( 'condition' ) )
-            // InternalGames.g:2782:1: ( 'condition' )
+            // InternalGames.g:2775:1: ( ( 'condition' ) )
+            // InternalGames.g:2776:1: ( 'condition' )
             {
-            // InternalGames.g:2782:1: ( 'condition' )
-            // InternalGames.g:2783:2: 'condition'
+            // InternalGames.g:2776:1: ( 'condition' )
+            // InternalGames.g:2777:2: 'condition'
             {
              before(grammarAccess.getConditionAccess().getConditionKeyword_0()); 
             match(input,39,FOLLOW_2); 
@@ -8651,14 +8633,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__Group__1"
-    // InternalGames.g:2792:1: rule__Condition__Group__1 : rule__Condition__Group__1__Impl rule__Condition__Group__2 ;
+    // InternalGames.g:2786:1: rule__Condition__Group__1 : rule__Condition__Group__1__Impl rule__Condition__Group__2 ;
     public final void rule__Condition__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2796:1: ( rule__Condition__Group__1__Impl rule__Condition__Group__2 )
-            // InternalGames.g:2797:2: rule__Condition__Group__1__Impl rule__Condition__Group__2
+            // InternalGames.g:2790:1: ( rule__Condition__Group__1__Impl rule__Condition__Group__2 )
+            // InternalGames.g:2791:2: rule__Condition__Group__1__Impl rule__Condition__Group__2
             {
             pushFollow(FOLLOW_15);
             rule__Condition__Group__1__Impl();
@@ -8689,21 +8671,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__Group__1__Impl"
-    // InternalGames.g:2804:1: rule__Condition__Group__1__Impl : ( ( rule__Condition__NameAssignment_1 ) ) ;
+    // InternalGames.g:2798:1: rule__Condition__Group__1__Impl : ( ( rule__Condition__NameAssignment_1 ) ) ;
     public final void rule__Condition__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2808:1: ( ( ( rule__Condition__NameAssignment_1 ) ) )
-            // InternalGames.g:2809:1: ( ( rule__Condition__NameAssignment_1 ) )
+            // InternalGames.g:2802:1: ( ( ( rule__Condition__NameAssignment_1 ) ) )
+            // InternalGames.g:2803:1: ( ( rule__Condition__NameAssignment_1 ) )
             {
-            // InternalGames.g:2809:1: ( ( rule__Condition__NameAssignment_1 ) )
-            // InternalGames.g:2810:2: ( rule__Condition__NameAssignment_1 )
+            // InternalGames.g:2803:1: ( ( rule__Condition__NameAssignment_1 ) )
+            // InternalGames.g:2804:2: ( rule__Condition__NameAssignment_1 )
             {
              before(grammarAccess.getConditionAccess().getNameAssignment_1()); 
-            // InternalGames.g:2811:2: ( rule__Condition__NameAssignment_1 )
-            // InternalGames.g:2811:3: rule__Condition__NameAssignment_1
+            // InternalGames.g:2805:2: ( rule__Condition__NameAssignment_1 )
+            // InternalGames.g:2805:3: rule__Condition__NameAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__Condition__NameAssignment_1();
@@ -8736,14 +8718,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__Group__2"
-    // InternalGames.g:2819:1: rule__Condition__Group__2 : rule__Condition__Group__2__Impl rule__Condition__Group__3 ;
+    // InternalGames.g:2813:1: rule__Condition__Group__2 : rule__Condition__Group__2__Impl rule__Condition__Group__3 ;
     public final void rule__Condition__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2823:1: ( rule__Condition__Group__2__Impl rule__Condition__Group__3 )
-            // InternalGames.g:2824:2: rule__Condition__Group__2__Impl rule__Condition__Group__3
+            // InternalGames.g:2817:1: ( rule__Condition__Group__2__Impl rule__Condition__Group__3 )
+            // InternalGames.g:2818:2: rule__Condition__Group__2__Impl rule__Condition__Group__3
             {
             pushFollow(FOLLOW_11);
             rule__Condition__Group__2__Impl();
@@ -8774,21 +8756,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__Group__2__Impl"
-    // InternalGames.g:2831:1: rule__Condition__Group__2__Impl : ( ( rule__Condition__BoolexpAssignment_2 ) ) ;
+    // InternalGames.g:2825:1: rule__Condition__Group__2__Impl : ( ( rule__Condition__BoolexpAssignment_2 ) ) ;
     public final void rule__Condition__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2835:1: ( ( ( rule__Condition__BoolexpAssignment_2 ) ) )
-            // InternalGames.g:2836:1: ( ( rule__Condition__BoolexpAssignment_2 ) )
+            // InternalGames.g:2829:1: ( ( ( rule__Condition__BoolexpAssignment_2 ) ) )
+            // InternalGames.g:2830:1: ( ( rule__Condition__BoolexpAssignment_2 ) )
             {
-            // InternalGames.g:2836:1: ( ( rule__Condition__BoolexpAssignment_2 ) )
-            // InternalGames.g:2837:2: ( rule__Condition__BoolexpAssignment_2 )
+            // InternalGames.g:2830:1: ( ( rule__Condition__BoolexpAssignment_2 ) )
+            // InternalGames.g:2831:2: ( rule__Condition__BoolexpAssignment_2 )
             {
              before(grammarAccess.getConditionAccess().getBoolexpAssignment_2()); 
-            // InternalGames.g:2838:2: ( rule__Condition__BoolexpAssignment_2 )
-            // InternalGames.g:2838:3: rule__Condition__BoolexpAssignment_2
+            // InternalGames.g:2832:2: ( rule__Condition__BoolexpAssignment_2 )
+            // InternalGames.g:2832:3: rule__Condition__BoolexpAssignment_2
             {
             pushFollow(FOLLOW_2);
             rule__Condition__BoolexpAssignment_2();
@@ -8821,14 +8803,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__Group__3"
-    // InternalGames.g:2846:1: rule__Condition__Group__3 : rule__Condition__Group__3__Impl ;
+    // InternalGames.g:2840:1: rule__Condition__Group__3 : rule__Condition__Group__3__Impl ;
     public final void rule__Condition__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2850:1: ( rule__Condition__Group__3__Impl )
-            // InternalGames.g:2851:2: rule__Condition__Group__3__Impl
+            // InternalGames.g:2844:1: ( rule__Condition__Group__3__Impl )
+            // InternalGames.g:2845:2: rule__Condition__Group__3__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Condition__Group__3__Impl();
@@ -8854,17 +8836,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__Group__3__Impl"
-    // InternalGames.g:2857:1: rule__Condition__Group__3__Impl : ( ';' ) ;
+    // InternalGames.g:2851:1: rule__Condition__Group__3__Impl : ( ';' ) ;
     public final void rule__Condition__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2861:1: ( ( ';' ) )
-            // InternalGames.g:2862:1: ( ';' )
+            // InternalGames.g:2855:1: ( ( ';' ) )
+            // InternalGames.g:2856:1: ( ';' )
             {
-            // InternalGames.g:2862:1: ( ';' )
-            // InternalGames.g:2863:2: ';'
+            // InternalGames.g:2856:1: ( ';' )
+            // InternalGames.g:2857:2: ';'
             {
              before(grammarAccess.getConditionAccess().getSemicolonKeyword_3()); 
             match(input,28,FOLLOW_2); 
@@ -8891,14 +8873,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__0"
-    // InternalGames.g:2873:1: rule__Decision__Group__0 : rule__Decision__Group__0__Impl rule__Decision__Group__1 ;
+    // InternalGames.g:2867:1: rule__Decision__Group__0 : rule__Decision__Group__0__Impl rule__Decision__Group__1 ;
     public final void rule__Decision__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2877:1: ( rule__Decision__Group__0__Impl rule__Decision__Group__1 )
-            // InternalGames.g:2878:2: rule__Decision__Group__0__Impl rule__Decision__Group__1
+            // InternalGames.g:2871:1: ( rule__Decision__Group__0__Impl rule__Decision__Group__1 )
+            // InternalGames.g:2872:2: rule__Decision__Group__0__Impl rule__Decision__Group__1
             {
             pushFollow(FOLLOW_5);
             rule__Decision__Group__0__Impl();
@@ -8929,17 +8911,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__0__Impl"
-    // InternalGames.g:2885:1: rule__Decision__Group__0__Impl : ( 'decision' ) ;
+    // InternalGames.g:2879:1: rule__Decision__Group__0__Impl : ( 'decision' ) ;
     public final void rule__Decision__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2889:1: ( ( 'decision' ) )
-            // InternalGames.g:2890:1: ( 'decision' )
+            // InternalGames.g:2883:1: ( ( 'decision' ) )
+            // InternalGames.g:2884:1: ( 'decision' )
             {
-            // InternalGames.g:2890:1: ( 'decision' )
-            // InternalGames.g:2891:2: 'decision'
+            // InternalGames.g:2884:1: ( 'decision' )
+            // InternalGames.g:2885:2: 'decision'
             {
              before(grammarAccess.getDecisionAccess().getDecisionKeyword_0()); 
             match(input,40,FOLLOW_2); 
@@ -8966,14 +8948,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__1"
-    // InternalGames.g:2900:1: rule__Decision__Group__1 : rule__Decision__Group__1__Impl rule__Decision__Group__2 ;
+    // InternalGames.g:2894:1: rule__Decision__Group__1 : rule__Decision__Group__1__Impl rule__Decision__Group__2 ;
     public final void rule__Decision__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2904:1: ( rule__Decision__Group__1__Impl rule__Decision__Group__2 )
-            // InternalGames.g:2905:2: rule__Decision__Group__1__Impl rule__Decision__Group__2
+            // InternalGames.g:2898:1: ( rule__Decision__Group__1__Impl rule__Decision__Group__2 )
+            // InternalGames.g:2899:2: rule__Decision__Group__1__Impl rule__Decision__Group__2
             {
             pushFollow(FOLLOW_24);
             rule__Decision__Group__1__Impl();
@@ -9004,21 +8986,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__1__Impl"
-    // InternalGames.g:2912:1: rule__Decision__Group__1__Impl : ( ( rule__Decision__NameAssignment_1 ) ) ;
+    // InternalGames.g:2906:1: rule__Decision__Group__1__Impl : ( ( rule__Decision__NameAssignment_1 ) ) ;
     public final void rule__Decision__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2916:1: ( ( ( rule__Decision__NameAssignment_1 ) ) )
-            // InternalGames.g:2917:1: ( ( rule__Decision__NameAssignment_1 ) )
+            // InternalGames.g:2910:1: ( ( ( rule__Decision__NameAssignment_1 ) ) )
+            // InternalGames.g:2911:1: ( ( rule__Decision__NameAssignment_1 ) )
             {
-            // InternalGames.g:2917:1: ( ( rule__Decision__NameAssignment_1 ) )
-            // InternalGames.g:2918:2: ( rule__Decision__NameAssignment_1 )
+            // InternalGames.g:2911:1: ( ( rule__Decision__NameAssignment_1 ) )
+            // InternalGames.g:2912:2: ( rule__Decision__NameAssignment_1 )
             {
              before(grammarAccess.getDecisionAccess().getNameAssignment_1()); 
-            // InternalGames.g:2919:2: ( rule__Decision__NameAssignment_1 )
-            // InternalGames.g:2919:3: rule__Decision__NameAssignment_1
+            // InternalGames.g:2913:2: ( rule__Decision__NameAssignment_1 )
+            // InternalGames.g:2913:3: rule__Decision__NameAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__Decision__NameAssignment_1();
@@ -9051,14 +9033,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__2"
-    // InternalGames.g:2927:1: rule__Decision__Group__2 : rule__Decision__Group__2__Impl rule__Decision__Group__3 ;
+    // InternalGames.g:2921:1: rule__Decision__Group__2 : rule__Decision__Group__2__Impl rule__Decision__Group__3 ;
     public final void rule__Decision__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2931:1: ( rule__Decision__Group__2__Impl rule__Decision__Group__3 )
-            // InternalGames.g:2932:2: rule__Decision__Group__2__Impl rule__Decision__Group__3
+            // InternalGames.g:2925:1: ( rule__Decision__Group__2__Impl rule__Decision__Group__3 )
+            // InternalGames.g:2926:2: rule__Decision__Group__2__Impl rule__Decision__Group__3
             {
             pushFollow(FOLLOW_5);
             rule__Decision__Group__2__Impl();
@@ -9089,17 +9071,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__2__Impl"
-    // InternalGames.g:2939:1: rule__Decision__Group__2__Impl : ( '(' ) ;
+    // InternalGames.g:2933:1: rule__Decision__Group__2__Impl : ( '(' ) ;
     public final void rule__Decision__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2943:1: ( ( '(' ) )
-            // InternalGames.g:2944:1: ( '(' )
+            // InternalGames.g:2937:1: ( ( '(' ) )
+            // InternalGames.g:2938:1: ( '(' )
             {
-            // InternalGames.g:2944:1: ( '(' )
-            // InternalGames.g:2945:2: '('
+            // InternalGames.g:2938:1: ( '(' )
+            // InternalGames.g:2939:2: '('
             {
              before(grammarAccess.getDecisionAccess().getLeftParenthesisKeyword_2()); 
             match(input,41,FOLLOW_2); 
@@ -9126,14 +9108,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__3"
-    // InternalGames.g:2954:1: rule__Decision__Group__3 : rule__Decision__Group__3__Impl rule__Decision__Group__4 ;
+    // InternalGames.g:2948:1: rule__Decision__Group__3 : rule__Decision__Group__3__Impl rule__Decision__Group__4 ;
     public final void rule__Decision__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2958:1: ( rule__Decision__Group__3__Impl rule__Decision__Group__4 )
-            // InternalGames.g:2959:2: rule__Decision__Group__3__Impl rule__Decision__Group__4
+            // InternalGames.g:2952:1: ( rule__Decision__Group__3__Impl rule__Decision__Group__4 )
+            // InternalGames.g:2953:2: rule__Decision__Group__3__Impl rule__Decision__Group__4
             {
             pushFollow(FOLLOW_25);
             rule__Decision__Group__3__Impl();
@@ -9164,21 +9146,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__3__Impl"
-    // InternalGames.g:2966:1: rule__Decision__Group__3__Impl : ( ( rule__Decision__MeAssignment_3 ) ) ;
+    // InternalGames.g:2960:1: rule__Decision__Group__3__Impl : ( ( rule__Decision__MeAssignment_3 ) ) ;
     public final void rule__Decision__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2970:1: ( ( ( rule__Decision__MeAssignment_3 ) ) )
-            // InternalGames.g:2971:1: ( ( rule__Decision__MeAssignment_3 ) )
+            // InternalGames.g:2964:1: ( ( ( rule__Decision__MeAssignment_3 ) ) )
+            // InternalGames.g:2965:1: ( ( rule__Decision__MeAssignment_3 ) )
             {
-            // InternalGames.g:2971:1: ( ( rule__Decision__MeAssignment_3 ) )
-            // InternalGames.g:2972:2: ( rule__Decision__MeAssignment_3 )
+            // InternalGames.g:2965:1: ( ( rule__Decision__MeAssignment_3 ) )
+            // InternalGames.g:2966:2: ( rule__Decision__MeAssignment_3 )
             {
              before(grammarAccess.getDecisionAccess().getMeAssignment_3()); 
-            // InternalGames.g:2973:2: ( rule__Decision__MeAssignment_3 )
-            // InternalGames.g:2973:3: rule__Decision__MeAssignment_3
+            // InternalGames.g:2967:2: ( rule__Decision__MeAssignment_3 )
+            // InternalGames.g:2967:3: rule__Decision__MeAssignment_3
             {
             pushFollow(FOLLOW_2);
             rule__Decision__MeAssignment_3();
@@ -9211,14 +9193,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__4"
-    // InternalGames.g:2981:1: rule__Decision__Group__4 : rule__Decision__Group__4__Impl rule__Decision__Group__5 ;
+    // InternalGames.g:2975:1: rule__Decision__Group__4 : rule__Decision__Group__4__Impl rule__Decision__Group__5 ;
     public final void rule__Decision__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2985:1: ( rule__Decision__Group__4__Impl rule__Decision__Group__5 )
-            // InternalGames.g:2986:2: rule__Decision__Group__4__Impl rule__Decision__Group__5
+            // InternalGames.g:2979:1: ( rule__Decision__Group__4__Impl rule__Decision__Group__5 )
+            // InternalGames.g:2980:2: rule__Decision__Group__4__Impl rule__Decision__Group__5
             {
             pushFollow(FOLLOW_5);
             rule__Decision__Group__4__Impl();
@@ -9249,17 +9231,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__4__Impl"
-    // InternalGames.g:2993:1: rule__Decision__Group__4__Impl : ( ',' ) ;
+    // InternalGames.g:2987:1: rule__Decision__Group__4__Impl : ( ',' ) ;
     public final void rule__Decision__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:2997:1: ( ( ',' ) )
-            // InternalGames.g:2998:1: ( ',' )
+            // InternalGames.g:2991:1: ( ( ',' ) )
+            // InternalGames.g:2992:1: ( ',' )
             {
-            // InternalGames.g:2998:1: ( ',' )
-            // InternalGames.g:2999:2: ','
+            // InternalGames.g:2992:1: ( ',' )
+            // InternalGames.g:2993:2: ','
             {
              before(grammarAccess.getDecisionAccess().getCommaKeyword_4()); 
             match(input,42,FOLLOW_2); 
@@ -9286,14 +9268,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__5"
-    // InternalGames.g:3008:1: rule__Decision__Group__5 : rule__Decision__Group__5__Impl rule__Decision__Group__6 ;
+    // InternalGames.g:3002:1: rule__Decision__Group__5 : rule__Decision__Group__5__Impl rule__Decision__Group__6 ;
     public final void rule__Decision__Group__5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3012:1: ( rule__Decision__Group__5__Impl rule__Decision__Group__6 )
-            // InternalGames.g:3013:2: rule__Decision__Group__5__Impl rule__Decision__Group__6
+            // InternalGames.g:3006:1: ( rule__Decision__Group__5__Impl rule__Decision__Group__6 )
+            // InternalGames.g:3007:2: rule__Decision__Group__5__Impl rule__Decision__Group__6
             {
             pushFollow(FOLLOW_26);
             rule__Decision__Group__5__Impl();
@@ -9324,21 +9306,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__5__Impl"
-    // InternalGames.g:3020:1: rule__Decision__Group__5__Impl : ( ( rule__Decision__OtherAssignment_5 ) ) ;
+    // InternalGames.g:3014:1: rule__Decision__Group__5__Impl : ( ( rule__Decision__OtherAssignment_5 ) ) ;
     public final void rule__Decision__Group__5__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3024:1: ( ( ( rule__Decision__OtherAssignment_5 ) ) )
-            // InternalGames.g:3025:1: ( ( rule__Decision__OtherAssignment_5 ) )
+            // InternalGames.g:3018:1: ( ( ( rule__Decision__OtherAssignment_5 ) ) )
+            // InternalGames.g:3019:1: ( ( rule__Decision__OtherAssignment_5 ) )
             {
-            // InternalGames.g:3025:1: ( ( rule__Decision__OtherAssignment_5 ) )
-            // InternalGames.g:3026:2: ( rule__Decision__OtherAssignment_5 )
+            // InternalGames.g:3019:1: ( ( rule__Decision__OtherAssignment_5 ) )
+            // InternalGames.g:3020:2: ( rule__Decision__OtherAssignment_5 )
             {
              before(grammarAccess.getDecisionAccess().getOtherAssignment_5()); 
-            // InternalGames.g:3027:2: ( rule__Decision__OtherAssignment_5 )
-            // InternalGames.g:3027:3: rule__Decision__OtherAssignment_5
+            // InternalGames.g:3021:2: ( rule__Decision__OtherAssignment_5 )
+            // InternalGames.g:3021:3: rule__Decision__OtherAssignment_5
             {
             pushFollow(FOLLOW_2);
             rule__Decision__OtherAssignment_5();
@@ -9371,14 +9353,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__6"
-    // InternalGames.g:3035:1: rule__Decision__Group__6 : rule__Decision__Group__6__Impl rule__Decision__Group__7 ;
+    // InternalGames.g:3029:1: rule__Decision__Group__6 : rule__Decision__Group__6__Impl rule__Decision__Group__7 ;
     public final void rule__Decision__Group__6() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3039:1: ( rule__Decision__Group__6__Impl rule__Decision__Group__7 )
-            // InternalGames.g:3040:2: rule__Decision__Group__6__Impl rule__Decision__Group__7
+            // InternalGames.g:3033:1: ( rule__Decision__Group__6__Impl rule__Decision__Group__7 )
+            // InternalGames.g:3034:2: rule__Decision__Group__6__Impl rule__Decision__Group__7
             {
             pushFollow(FOLLOW_6);
             rule__Decision__Group__6__Impl();
@@ -9409,17 +9391,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__6__Impl"
-    // InternalGames.g:3047:1: rule__Decision__Group__6__Impl : ( ')' ) ;
+    // InternalGames.g:3041:1: rule__Decision__Group__6__Impl : ( ')' ) ;
     public final void rule__Decision__Group__6__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3051:1: ( ( ')' ) )
-            // InternalGames.g:3052:1: ( ')' )
+            // InternalGames.g:3045:1: ( ( ')' ) )
+            // InternalGames.g:3046:1: ( ')' )
             {
-            // InternalGames.g:3052:1: ( ')' )
-            // InternalGames.g:3053:2: ')'
+            // InternalGames.g:3046:1: ( ')' )
+            // InternalGames.g:3047:2: ')'
             {
              before(grammarAccess.getDecisionAccess().getRightParenthesisKeyword_6()); 
             match(input,43,FOLLOW_2); 
@@ -9446,14 +9428,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__7"
-    // InternalGames.g:3062:1: rule__Decision__Group__7 : rule__Decision__Group__7__Impl rule__Decision__Group__8 ;
+    // InternalGames.g:3056:1: rule__Decision__Group__7 : rule__Decision__Group__7__Impl rule__Decision__Group__8 ;
     public final void rule__Decision__Group__7() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3066:1: ( rule__Decision__Group__7__Impl rule__Decision__Group__8 )
-            // InternalGames.g:3067:2: rule__Decision__Group__7__Impl rule__Decision__Group__8
+            // InternalGames.g:3060:1: ( rule__Decision__Group__7__Impl rule__Decision__Group__8 )
+            // InternalGames.g:3061:2: rule__Decision__Group__7__Impl rule__Decision__Group__8
             {
             pushFollow(FOLLOW_6);
             rule__Decision__Group__7__Impl();
@@ -9484,21 +9466,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__7__Impl"
-    // InternalGames.g:3074:1: rule__Decision__Group__7__Impl : ( ( rule__Decision__BodyAssignment_7 ) ) ;
+    // InternalGames.g:3068:1: rule__Decision__Group__7__Impl : ( ( rule__Decision__BodyAssignment_7 ) ) ;
     public final void rule__Decision__Group__7__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3078:1: ( ( ( rule__Decision__BodyAssignment_7 ) ) )
-            // InternalGames.g:3079:1: ( ( rule__Decision__BodyAssignment_7 ) )
+            // InternalGames.g:3072:1: ( ( ( rule__Decision__BodyAssignment_7 ) ) )
+            // InternalGames.g:3073:1: ( ( rule__Decision__BodyAssignment_7 ) )
             {
-            // InternalGames.g:3079:1: ( ( rule__Decision__BodyAssignment_7 ) )
-            // InternalGames.g:3080:2: ( rule__Decision__BodyAssignment_7 )
+            // InternalGames.g:3073:1: ( ( rule__Decision__BodyAssignment_7 ) )
+            // InternalGames.g:3074:2: ( rule__Decision__BodyAssignment_7 )
             {
              before(grammarAccess.getDecisionAccess().getBodyAssignment_7()); 
-            // InternalGames.g:3081:2: ( rule__Decision__BodyAssignment_7 )
-            // InternalGames.g:3081:3: rule__Decision__BodyAssignment_7
+            // InternalGames.g:3075:2: ( rule__Decision__BodyAssignment_7 )
+            // InternalGames.g:3075:3: rule__Decision__BodyAssignment_7
             {
             pushFollow(FOLLOW_2);
             rule__Decision__BodyAssignment_7();
@@ -9531,14 +9513,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__8"
-    // InternalGames.g:3089:1: rule__Decision__Group__8 : rule__Decision__Group__8__Impl ;
+    // InternalGames.g:3083:1: rule__Decision__Group__8 : rule__Decision__Group__8__Impl ;
     public final void rule__Decision__Group__8() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3093:1: ( rule__Decision__Group__8__Impl )
-            // InternalGames.g:3094:2: rule__Decision__Group__8__Impl
+            // InternalGames.g:3087:1: ( rule__Decision__Group__8__Impl )
+            // InternalGames.g:3088:2: rule__Decision__Group__8__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Decision__Group__8__Impl();
@@ -9564,20 +9546,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group__8__Impl"
-    // InternalGames.g:3100:1: rule__Decision__Group__8__Impl : ( ( rule__Decision__Group_8__0 )? ) ;
+    // InternalGames.g:3094:1: rule__Decision__Group__8__Impl : ( ( rule__Decision__Group_8__0 )? ) ;
     public final void rule__Decision__Group__8__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3104:1: ( ( ( rule__Decision__Group_8__0 )? ) )
-            // InternalGames.g:3105:1: ( ( rule__Decision__Group_8__0 )? )
+            // InternalGames.g:3098:1: ( ( ( rule__Decision__Group_8__0 )? ) )
+            // InternalGames.g:3099:1: ( ( rule__Decision__Group_8__0 )? )
             {
-            // InternalGames.g:3105:1: ( ( rule__Decision__Group_8__0 )? )
-            // InternalGames.g:3106:2: ( rule__Decision__Group_8__0 )?
+            // InternalGames.g:3099:1: ( ( rule__Decision__Group_8__0 )? )
+            // InternalGames.g:3100:2: ( rule__Decision__Group_8__0 )?
             {
              before(grammarAccess.getDecisionAccess().getGroup_8()); 
-            // InternalGames.g:3107:2: ( rule__Decision__Group_8__0 )?
+            // InternalGames.g:3101:2: ( rule__Decision__Group_8__0 )?
             int alt21=2;
             int LA21_0 = input.LA(1);
 
@@ -9586,7 +9568,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt21) {
                 case 1 :
-                    // InternalGames.g:3107:3: rule__Decision__Group_8__0
+                    // InternalGames.g:3101:3: rule__Decision__Group_8__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Decision__Group_8__0();
@@ -9622,14 +9604,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__0"
-    // InternalGames.g:3116:1: rule__Decision__Group_8__0 : rule__Decision__Group_8__0__Impl rule__Decision__Group_8__1 ;
+    // InternalGames.g:3110:1: rule__Decision__Group_8__0 : rule__Decision__Group_8__0__Impl rule__Decision__Group_8__1 ;
     public final void rule__Decision__Group_8__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3120:1: ( rule__Decision__Group_8__0__Impl rule__Decision__Group_8__1 )
-            // InternalGames.g:3121:2: rule__Decision__Group_8__0__Impl rule__Decision__Group_8__1
+            // InternalGames.g:3114:1: ( rule__Decision__Group_8__0__Impl rule__Decision__Group_8__1 )
+            // InternalGames.g:3115:2: rule__Decision__Group_8__0__Impl rule__Decision__Group_8__1
             {
             pushFollow(FOLLOW_27);
             rule__Decision__Group_8__0__Impl();
@@ -9660,17 +9642,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__0__Impl"
-    // InternalGames.g:3128:1: rule__Decision__Group_8__0__Impl : ( '{' ) ;
+    // InternalGames.g:3122:1: rule__Decision__Group_8__0__Impl : ( '{' ) ;
     public final void rule__Decision__Group_8__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3132:1: ( ( '{' ) )
-            // InternalGames.g:3133:1: ( '{' )
+            // InternalGames.g:3126:1: ( ( '{' ) )
+            // InternalGames.g:3127:1: ( '{' )
             {
-            // InternalGames.g:3133:1: ( '{' )
-            // InternalGames.g:3134:2: '{'
+            // InternalGames.g:3127:1: ( '{' )
+            // InternalGames.g:3128:2: '{'
             {
              before(grammarAccess.getDecisionAccess().getLeftCurlyBracketKeyword_8_0()); 
             match(input,23,FOLLOW_2); 
@@ -9697,14 +9679,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__1"
-    // InternalGames.g:3143:1: rule__Decision__Group_8__1 : rule__Decision__Group_8__1__Impl rule__Decision__Group_8__2 ;
+    // InternalGames.g:3137:1: rule__Decision__Group_8__1 : rule__Decision__Group_8__1__Impl rule__Decision__Group_8__2 ;
     public final void rule__Decision__Group_8__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3147:1: ( rule__Decision__Group_8__1__Impl rule__Decision__Group_8__2 )
-            // InternalGames.g:3148:2: rule__Decision__Group_8__1__Impl rule__Decision__Group_8__2
+            // InternalGames.g:3141:1: ( rule__Decision__Group_8__1__Impl rule__Decision__Group_8__2 )
+            // InternalGames.g:3142:2: rule__Decision__Group_8__1__Impl rule__Decision__Group_8__2
             {
             pushFollow(FOLLOW_14);
             rule__Decision__Group_8__1__Impl();
@@ -9735,17 +9717,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__1__Impl"
-    // InternalGames.g:3155:1: rule__Decision__Group_8__1__Impl : ( 'Energy_Cost' ) ;
+    // InternalGames.g:3149:1: rule__Decision__Group_8__1__Impl : ( 'Energy_Cost' ) ;
     public final void rule__Decision__Group_8__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3159:1: ( ( 'Energy_Cost' ) )
-            // InternalGames.g:3160:1: ( 'Energy_Cost' )
+            // InternalGames.g:3153:1: ( ( 'Energy_Cost' ) )
+            // InternalGames.g:3154:1: ( 'Energy_Cost' )
             {
-            // InternalGames.g:3160:1: ( 'Energy_Cost' )
-            // InternalGames.g:3161:2: 'Energy_Cost'
+            // InternalGames.g:3154:1: ( 'Energy_Cost' )
+            // InternalGames.g:3155:2: 'Energy_Cost'
             {
              before(grammarAccess.getDecisionAccess().getEnergy_CostKeyword_8_1()); 
             match(input,44,FOLLOW_2); 
@@ -9772,14 +9754,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__2"
-    // InternalGames.g:3170:1: rule__Decision__Group_8__2 : rule__Decision__Group_8__2__Impl rule__Decision__Group_8__3 ;
+    // InternalGames.g:3164:1: rule__Decision__Group_8__2 : rule__Decision__Group_8__2__Impl rule__Decision__Group_8__3 ;
     public final void rule__Decision__Group_8__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3174:1: ( rule__Decision__Group_8__2__Impl rule__Decision__Group_8__3 )
-            // InternalGames.g:3175:2: rule__Decision__Group_8__2__Impl rule__Decision__Group_8__3
+            // InternalGames.g:3168:1: ( rule__Decision__Group_8__2__Impl rule__Decision__Group_8__3 )
+            // InternalGames.g:3169:2: rule__Decision__Group_8__2__Impl rule__Decision__Group_8__3
             {
             pushFollow(FOLLOW_18);
             rule__Decision__Group_8__2__Impl();
@@ -9810,17 +9792,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__2__Impl"
-    // InternalGames.g:3182:1: rule__Decision__Group_8__2__Impl : ( '=' ) ;
+    // InternalGames.g:3176:1: rule__Decision__Group_8__2__Impl : ( '=' ) ;
     public final void rule__Decision__Group_8__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3186:1: ( ( '=' ) )
-            // InternalGames.g:3187:1: ( '=' )
+            // InternalGames.g:3180:1: ( ( '=' ) )
+            // InternalGames.g:3181:1: ( '=' )
             {
-            // InternalGames.g:3187:1: ( '=' )
-            // InternalGames.g:3188:2: '='
+            // InternalGames.g:3181:1: ( '=' )
+            // InternalGames.g:3182:2: '='
             {
              before(grammarAccess.getDecisionAccess().getEqualsSignKeyword_8_2()); 
             match(input,30,FOLLOW_2); 
@@ -9847,14 +9829,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__3"
-    // InternalGames.g:3197:1: rule__Decision__Group_8__3 : rule__Decision__Group_8__3__Impl rule__Decision__Group_8__4 ;
+    // InternalGames.g:3191:1: rule__Decision__Group_8__3 : rule__Decision__Group_8__3__Impl rule__Decision__Group_8__4 ;
     public final void rule__Decision__Group_8__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3201:1: ( rule__Decision__Group_8__3__Impl rule__Decision__Group_8__4 )
-            // InternalGames.g:3202:2: rule__Decision__Group_8__3__Impl rule__Decision__Group_8__4
+            // InternalGames.g:3195:1: ( rule__Decision__Group_8__3__Impl rule__Decision__Group_8__4 )
+            // InternalGames.g:3196:2: rule__Decision__Group_8__3__Impl rule__Decision__Group_8__4
             {
             pushFollow(FOLLOW_8);
             rule__Decision__Group_8__3__Impl();
@@ -9885,21 +9867,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__3__Impl"
-    // InternalGames.g:3209:1: rule__Decision__Group_8__3__Impl : ( ( rule__Decision__DesECostAssignment_8_3 ) ) ;
+    // InternalGames.g:3203:1: rule__Decision__Group_8__3__Impl : ( ( rule__Decision__DesECostAssignment_8_3 ) ) ;
     public final void rule__Decision__Group_8__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3213:1: ( ( ( rule__Decision__DesECostAssignment_8_3 ) ) )
-            // InternalGames.g:3214:1: ( ( rule__Decision__DesECostAssignment_8_3 ) )
+            // InternalGames.g:3207:1: ( ( ( rule__Decision__DesECostAssignment_8_3 ) ) )
+            // InternalGames.g:3208:1: ( ( rule__Decision__DesECostAssignment_8_3 ) )
             {
-            // InternalGames.g:3214:1: ( ( rule__Decision__DesECostAssignment_8_3 ) )
-            // InternalGames.g:3215:2: ( rule__Decision__DesECostAssignment_8_3 )
+            // InternalGames.g:3208:1: ( ( rule__Decision__DesECostAssignment_8_3 ) )
+            // InternalGames.g:3209:2: ( rule__Decision__DesECostAssignment_8_3 )
             {
              before(grammarAccess.getDecisionAccess().getDesECostAssignment_8_3()); 
-            // InternalGames.g:3216:2: ( rule__Decision__DesECostAssignment_8_3 )
-            // InternalGames.g:3216:3: rule__Decision__DesECostAssignment_8_3
+            // InternalGames.g:3210:2: ( rule__Decision__DesECostAssignment_8_3 )
+            // InternalGames.g:3210:3: rule__Decision__DesECostAssignment_8_3
             {
             pushFollow(FOLLOW_2);
             rule__Decision__DesECostAssignment_8_3();
@@ -9932,14 +9914,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__4"
-    // InternalGames.g:3224:1: rule__Decision__Group_8__4 : rule__Decision__Group_8__4__Impl ;
+    // InternalGames.g:3218:1: rule__Decision__Group_8__4 : rule__Decision__Group_8__4__Impl ;
     public final void rule__Decision__Group_8__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3228:1: ( rule__Decision__Group_8__4__Impl )
-            // InternalGames.g:3229:2: rule__Decision__Group_8__4__Impl
+            // InternalGames.g:3222:1: ( rule__Decision__Group_8__4__Impl )
+            // InternalGames.g:3223:2: rule__Decision__Group_8__4__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Decision__Group_8__4__Impl();
@@ -9965,17 +9947,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__Group_8__4__Impl"
-    // InternalGames.g:3235:1: rule__Decision__Group_8__4__Impl : ( '}' ) ;
+    // InternalGames.g:3229:1: rule__Decision__Group_8__4__Impl : ( '}' ) ;
     public final void rule__Decision__Group_8__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3239:1: ( ( '}' ) )
-            // InternalGames.g:3240:1: ( '}' )
+            // InternalGames.g:3233:1: ( ( '}' ) )
+            // InternalGames.g:3234:1: ( '}' )
             {
-            // InternalGames.g:3240:1: ( '}' )
-            // InternalGames.g:3241:2: '}'
+            // InternalGames.g:3234:1: ( '}' )
+            // InternalGames.g:3235:2: '}'
             {
              before(grammarAccess.getDecisionAccess().getRightCurlyBracketKeyword_8_4()); 
             match(input,25,FOLLOW_2); 
@@ -10002,14 +9984,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__0"
-    // InternalGames.g:3251:1: rule__ActionOwner__Group__0 : rule__ActionOwner__Group__0__Impl rule__ActionOwner__Group__1 ;
+    // InternalGames.g:3245:1: rule__ActionOwner__Group__0 : rule__ActionOwner__Group__0__Impl rule__ActionOwner__Group__1 ;
     public final void rule__ActionOwner__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3255:1: ( rule__ActionOwner__Group__0__Impl rule__ActionOwner__Group__1 )
-            // InternalGames.g:3256:2: rule__ActionOwner__Group__0__Impl rule__ActionOwner__Group__1
+            // InternalGames.g:3249:1: ( rule__ActionOwner__Group__0__Impl rule__ActionOwner__Group__1 )
+            // InternalGames.g:3250:2: rule__ActionOwner__Group__0__Impl rule__ActionOwner__Group__1
             {
             pushFollow(FOLLOW_5);
             rule__ActionOwner__Group__0__Impl();
@@ -10040,17 +10022,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__0__Impl"
-    // InternalGames.g:3263:1: rule__ActionOwner__Group__0__Impl : ( 'player' ) ;
+    // InternalGames.g:3257:1: rule__ActionOwner__Group__0__Impl : ( 'player' ) ;
     public final void rule__ActionOwner__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3267:1: ( ( 'player' ) )
-            // InternalGames.g:3268:1: ( 'player' )
+            // InternalGames.g:3261:1: ( ( 'player' ) )
+            // InternalGames.g:3262:1: ( 'player' )
             {
-            // InternalGames.g:3268:1: ( 'player' )
-            // InternalGames.g:3269:2: 'player'
+            // InternalGames.g:3262:1: ( 'player' )
+            // InternalGames.g:3263:2: 'player'
             {
              before(grammarAccess.getActionOwnerAccess().getPlayerKeyword_0()); 
             match(input,31,FOLLOW_2); 
@@ -10077,14 +10059,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__1"
-    // InternalGames.g:3278:1: rule__ActionOwner__Group__1 : rule__ActionOwner__Group__1__Impl rule__ActionOwner__Group__2 ;
+    // InternalGames.g:3272:1: rule__ActionOwner__Group__1 : rule__ActionOwner__Group__1__Impl rule__ActionOwner__Group__2 ;
     public final void rule__ActionOwner__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3282:1: ( rule__ActionOwner__Group__1__Impl rule__ActionOwner__Group__2 )
-            // InternalGames.g:3283:2: rule__ActionOwner__Group__1__Impl rule__ActionOwner__Group__2
+            // InternalGames.g:3276:1: ( rule__ActionOwner__Group__1__Impl rule__ActionOwner__Group__2 )
+            // InternalGames.g:3277:2: rule__ActionOwner__Group__1__Impl rule__ActionOwner__Group__2
             {
             pushFollow(FOLLOW_28);
             rule__ActionOwner__Group__1__Impl();
@@ -10115,21 +10097,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__1__Impl"
-    // InternalGames.g:3290:1: rule__ActionOwner__Group__1__Impl : ( ( rule__ActionOwner__PlayerAssignment_1 ) ) ;
+    // InternalGames.g:3284:1: rule__ActionOwner__Group__1__Impl : ( ( rule__ActionOwner__PlayerAssignment_1 ) ) ;
     public final void rule__ActionOwner__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3294:1: ( ( ( rule__ActionOwner__PlayerAssignment_1 ) ) )
-            // InternalGames.g:3295:1: ( ( rule__ActionOwner__PlayerAssignment_1 ) )
+            // InternalGames.g:3288:1: ( ( ( rule__ActionOwner__PlayerAssignment_1 ) ) )
+            // InternalGames.g:3289:1: ( ( rule__ActionOwner__PlayerAssignment_1 ) )
             {
-            // InternalGames.g:3295:1: ( ( rule__ActionOwner__PlayerAssignment_1 ) )
-            // InternalGames.g:3296:2: ( rule__ActionOwner__PlayerAssignment_1 )
+            // InternalGames.g:3289:1: ( ( rule__ActionOwner__PlayerAssignment_1 ) )
+            // InternalGames.g:3290:2: ( rule__ActionOwner__PlayerAssignment_1 )
             {
              before(grammarAccess.getActionOwnerAccess().getPlayerAssignment_1()); 
-            // InternalGames.g:3297:2: ( rule__ActionOwner__PlayerAssignment_1 )
-            // InternalGames.g:3297:3: rule__ActionOwner__PlayerAssignment_1
+            // InternalGames.g:3291:2: ( rule__ActionOwner__PlayerAssignment_1 )
+            // InternalGames.g:3291:3: rule__ActionOwner__PlayerAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__ActionOwner__PlayerAssignment_1();
@@ -10162,14 +10144,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__2"
-    // InternalGames.g:3305:1: rule__ActionOwner__Group__2 : rule__ActionOwner__Group__2__Impl rule__ActionOwner__Group__3 ;
+    // InternalGames.g:3299:1: rule__ActionOwner__Group__2 : rule__ActionOwner__Group__2__Impl rule__ActionOwner__Group__3 ;
     public final void rule__ActionOwner__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3309:1: ( rule__ActionOwner__Group__2__Impl rule__ActionOwner__Group__3 )
-            // InternalGames.g:3310:2: rule__ActionOwner__Group__2__Impl rule__ActionOwner__Group__3
+            // InternalGames.g:3303:1: ( rule__ActionOwner__Group__2__Impl rule__ActionOwner__Group__3 )
+            // InternalGames.g:3304:2: rule__ActionOwner__Group__2__Impl rule__ActionOwner__Group__3
             {
             pushFollow(FOLLOW_29);
             rule__ActionOwner__Group__2__Impl();
@@ -10200,17 +10182,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__2__Impl"
-    // InternalGames.g:3317:1: rule__ActionOwner__Group__2__Impl : ( 'owns' ) ;
+    // InternalGames.g:3311:1: rule__ActionOwner__Group__2__Impl : ( 'owns' ) ;
     public final void rule__ActionOwner__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3321:1: ( ( 'owns' ) )
-            // InternalGames.g:3322:1: ( 'owns' )
+            // InternalGames.g:3315:1: ( ( 'owns' ) )
+            // InternalGames.g:3316:1: ( 'owns' )
             {
-            // InternalGames.g:3322:1: ( 'owns' )
-            // InternalGames.g:3323:2: 'owns'
+            // InternalGames.g:3316:1: ( 'owns' )
+            // InternalGames.g:3317:2: 'owns'
             {
              before(grammarAccess.getActionOwnerAccess().getOwnsKeyword_2()); 
             match(input,45,FOLLOW_2); 
@@ -10237,14 +10219,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__3"
-    // InternalGames.g:3332:1: rule__ActionOwner__Group__3 : rule__ActionOwner__Group__3__Impl rule__ActionOwner__Group__4 ;
+    // InternalGames.g:3326:1: rule__ActionOwner__Group__3 : rule__ActionOwner__Group__3__Impl rule__ActionOwner__Group__4 ;
     public final void rule__ActionOwner__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3336:1: ( rule__ActionOwner__Group__3__Impl rule__ActionOwner__Group__4 )
-            // InternalGames.g:3337:2: rule__ActionOwner__Group__3__Impl rule__ActionOwner__Group__4
+            // InternalGames.g:3330:1: ( rule__ActionOwner__Group__3__Impl rule__ActionOwner__Group__4 )
+            // InternalGames.g:3331:2: rule__ActionOwner__Group__3__Impl rule__ActionOwner__Group__4
             {
             pushFollow(FOLLOW_5);
             rule__ActionOwner__Group__3__Impl();
@@ -10275,17 +10257,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__3__Impl"
-    // InternalGames.g:3344:1: rule__ActionOwner__Group__3__Impl : ( 'decision' ) ;
+    // InternalGames.g:3338:1: rule__ActionOwner__Group__3__Impl : ( 'decision' ) ;
     public final void rule__ActionOwner__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3348:1: ( ( 'decision' ) )
-            // InternalGames.g:3349:1: ( 'decision' )
+            // InternalGames.g:3342:1: ( ( 'decision' ) )
+            // InternalGames.g:3343:1: ( 'decision' )
             {
-            // InternalGames.g:3349:1: ( 'decision' )
-            // InternalGames.g:3350:2: 'decision'
+            // InternalGames.g:3343:1: ( 'decision' )
+            // InternalGames.g:3344:2: 'decision'
             {
              before(grammarAccess.getActionOwnerAccess().getDecisionKeyword_3()); 
             match(input,40,FOLLOW_2); 
@@ -10312,14 +10294,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__4"
-    // InternalGames.g:3359:1: rule__ActionOwner__Group__4 : rule__ActionOwner__Group__4__Impl ;
+    // InternalGames.g:3353:1: rule__ActionOwner__Group__4 : rule__ActionOwner__Group__4__Impl ;
     public final void rule__ActionOwner__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3363:1: ( rule__ActionOwner__Group__4__Impl )
-            // InternalGames.g:3364:2: rule__ActionOwner__Group__4__Impl
+            // InternalGames.g:3357:1: ( rule__ActionOwner__Group__4__Impl )
+            // InternalGames.g:3358:2: rule__ActionOwner__Group__4__Impl
             {
             pushFollow(FOLLOW_2);
             rule__ActionOwner__Group__4__Impl();
@@ -10345,21 +10327,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__Group__4__Impl"
-    // InternalGames.g:3370:1: rule__ActionOwner__Group__4__Impl : ( ( rule__ActionOwner__DecisionAssignment_4 ) ) ;
+    // InternalGames.g:3364:1: rule__ActionOwner__Group__4__Impl : ( ( rule__ActionOwner__DecisionAssignment_4 ) ) ;
     public final void rule__ActionOwner__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3374:1: ( ( ( rule__ActionOwner__DecisionAssignment_4 ) ) )
-            // InternalGames.g:3375:1: ( ( rule__ActionOwner__DecisionAssignment_4 ) )
+            // InternalGames.g:3368:1: ( ( ( rule__ActionOwner__DecisionAssignment_4 ) ) )
+            // InternalGames.g:3369:1: ( ( rule__ActionOwner__DecisionAssignment_4 ) )
             {
-            // InternalGames.g:3375:1: ( ( rule__ActionOwner__DecisionAssignment_4 ) )
-            // InternalGames.g:3376:2: ( rule__ActionOwner__DecisionAssignment_4 )
+            // InternalGames.g:3369:1: ( ( rule__ActionOwner__DecisionAssignment_4 ) )
+            // InternalGames.g:3370:2: ( rule__ActionOwner__DecisionAssignment_4 )
             {
              before(grammarAccess.getActionOwnerAccess().getDecisionAssignment_4()); 
-            // InternalGames.g:3377:2: ( rule__ActionOwner__DecisionAssignment_4 )
-            // InternalGames.g:3377:3: rule__ActionOwner__DecisionAssignment_4
+            // InternalGames.g:3371:2: ( rule__ActionOwner__DecisionAssignment_4 )
+            // InternalGames.g:3371:3: rule__ActionOwner__DecisionAssignment_4
             {
             pushFollow(FOLLOW_2);
             rule__ActionOwner__DecisionAssignment_4();
@@ -10392,14 +10374,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__Group__0"
-    // InternalGames.g:3386:1: rule__ActionList__Group__0 : rule__ActionList__Group__0__Impl rule__ActionList__Group__1 ;
+    // InternalGames.g:3380:1: rule__ActionList__Group__0 : rule__ActionList__Group__0__Impl rule__ActionList__Group__1 ;
     public final void rule__ActionList__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3390:1: ( rule__ActionList__Group__0__Impl rule__ActionList__Group__1 )
-            // InternalGames.g:3391:2: rule__ActionList__Group__0__Impl rule__ActionList__Group__1
+            // InternalGames.g:3384:1: ( rule__ActionList__Group__0__Impl rule__ActionList__Group__1 )
+            // InternalGames.g:3385:2: rule__ActionList__Group__0__Impl rule__ActionList__Group__1
             {
             pushFollow(FOLLOW_6);
             rule__ActionList__Group__0__Impl();
@@ -10430,17 +10412,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__Group__0__Impl"
-    // InternalGames.g:3398:1: rule__ActionList__Group__0__Impl : ( 'actions' ) ;
+    // InternalGames.g:3392:1: rule__ActionList__Group__0__Impl : ( 'actions' ) ;
     public final void rule__ActionList__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3402:1: ( ( 'actions' ) )
-            // InternalGames.g:3403:1: ( 'actions' )
+            // InternalGames.g:3396:1: ( ( 'actions' ) )
+            // InternalGames.g:3397:1: ( 'actions' )
             {
-            // InternalGames.g:3403:1: ( 'actions' )
-            // InternalGames.g:3404:2: 'actions'
+            // InternalGames.g:3397:1: ( 'actions' )
+            // InternalGames.g:3398:2: 'actions'
             {
              before(grammarAccess.getActionListAccess().getActionsKeyword_0()); 
             match(input,46,FOLLOW_2); 
@@ -10467,14 +10449,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__Group__1"
-    // InternalGames.g:3413:1: rule__ActionList__Group__1 : rule__ActionList__Group__1__Impl rule__ActionList__Group__2 ;
+    // InternalGames.g:3407:1: rule__ActionList__Group__1 : rule__ActionList__Group__1__Impl rule__ActionList__Group__2 ;
     public final void rule__ActionList__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3417:1: ( rule__ActionList__Group__1__Impl rule__ActionList__Group__2 )
-            // InternalGames.g:3418:2: rule__ActionList__Group__1__Impl rule__ActionList__Group__2
+            // InternalGames.g:3411:1: ( rule__ActionList__Group__1__Impl rule__ActionList__Group__2 )
+            // InternalGames.g:3412:2: rule__ActionList__Group__1__Impl rule__ActionList__Group__2
             {
             pushFollow(FOLLOW_30);
             rule__ActionList__Group__1__Impl();
@@ -10505,17 +10487,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__Group__1__Impl"
-    // InternalGames.g:3425:1: rule__ActionList__Group__1__Impl : ( '{' ) ;
+    // InternalGames.g:3419:1: rule__ActionList__Group__1__Impl : ( '{' ) ;
     public final void rule__ActionList__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3429:1: ( ( '{' ) )
-            // InternalGames.g:3430:1: ( '{' )
+            // InternalGames.g:3423:1: ( ( '{' ) )
+            // InternalGames.g:3424:1: ( '{' )
             {
-            // InternalGames.g:3430:1: ( '{' )
-            // InternalGames.g:3431:2: '{'
+            // InternalGames.g:3424:1: ( '{' )
+            // InternalGames.g:3425:2: '{'
             {
              before(grammarAccess.getActionListAccess().getLeftCurlyBracketKeyword_1()); 
             match(input,23,FOLLOW_2); 
@@ -10542,14 +10524,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__Group__2"
-    // InternalGames.g:3440:1: rule__ActionList__Group__2 : rule__ActionList__Group__2__Impl rule__ActionList__Group__3 ;
+    // InternalGames.g:3434:1: rule__ActionList__Group__2 : rule__ActionList__Group__2__Impl rule__ActionList__Group__3 ;
     public final void rule__ActionList__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3444:1: ( rule__ActionList__Group__2__Impl rule__ActionList__Group__3 )
-            // InternalGames.g:3445:2: rule__ActionList__Group__2__Impl rule__ActionList__Group__3
+            // InternalGames.g:3438:1: ( rule__ActionList__Group__2__Impl rule__ActionList__Group__3 )
+            // InternalGames.g:3439:2: rule__ActionList__Group__2__Impl rule__ActionList__Group__3
             {
             pushFollow(FOLLOW_30);
             rule__ActionList__Group__2__Impl();
@@ -10580,20 +10562,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__Group__2__Impl"
-    // InternalGames.g:3452:1: rule__ActionList__Group__2__Impl : ( ( rule__ActionList__ActionsAssignment_2 )* ) ;
+    // InternalGames.g:3446:1: rule__ActionList__Group__2__Impl : ( ( rule__ActionList__ActionsAssignment_2 )* ) ;
     public final void rule__ActionList__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3456:1: ( ( ( rule__ActionList__ActionsAssignment_2 )* ) )
-            // InternalGames.g:3457:1: ( ( rule__ActionList__ActionsAssignment_2 )* )
+            // InternalGames.g:3450:1: ( ( ( rule__ActionList__ActionsAssignment_2 )* ) )
+            // InternalGames.g:3451:1: ( ( rule__ActionList__ActionsAssignment_2 )* )
             {
-            // InternalGames.g:3457:1: ( ( rule__ActionList__ActionsAssignment_2 )* )
-            // InternalGames.g:3458:2: ( rule__ActionList__ActionsAssignment_2 )*
+            // InternalGames.g:3451:1: ( ( rule__ActionList__ActionsAssignment_2 )* )
+            // InternalGames.g:3452:2: ( rule__ActionList__ActionsAssignment_2 )*
             {
              before(grammarAccess.getActionListAccess().getActionsAssignment_2()); 
-            // InternalGames.g:3459:2: ( rule__ActionList__ActionsAssignment_2 )*
+            // InternalGames.g:3453:2: ( rule__ActionList__ActionsAssignment_2 )*
             loop22:
             do {
                 int alt22=2;
@@ -10606,7 +10588,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt22) {
             	case 1 :
-            	    // InternalGames.g:3459:3: rule__ActionList__ActionsAssignment_2
+            	    // InternalGames.g:3453:3: rule__ActionList__ActionsAssignment_2
             	    {
             	    pushFollow(FOLLOW_31);
             	    rule__ActionList__ActionsAssignment_2();
@@ -10645,14 +10627,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__Group__3"
-    // InternalGames.g:3467:1: rule__ActionList__Group__3 : rule__ActionList__Group__3__Impl ;
+    // InternalGames.g:3461:1: rule__ActionList__Group__3 : rule__ActionList__Group__3__Impl ;
     public final void rule__ActionList__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3471:1: ( rule__ActionList__Group__3__Impl )
-            // InternalGames.g:3472:2: rule__ActionList__Group__3__Impl
+            // InternalGames.g:3465:1: ( rule__ActionList__Group__3__Impl )
+            // InternalGames.g:3466:2: rule__ActionList__Group__3__Impl
             {
             pushFollow(FOLLOW_2);
             rule__ActionList__Group__3__Impl();
@@ -10678,17 +10660,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__Group__3__Impl"
-    // InternalGames.g:3478:1: rule__ActionList__Group__3__Impl : ( '}' ) ;
+    // InternalGames.g:3472:1: rule__ActionList__Group__3__Impl : ( '}' ) ;
     public final void rule__ActionList__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3482:1: ( ( '}' ) )
-            // InternalGames.g:3483:1: ( '}' )
+            // InternalGames.g:3476:1: ( ( '}' ) )
+            // InternalGames.g:3477:1: ( '}' )
             {
-            // InternalGames.g:3483:1: ( '}' )
-            // InternalGames.g:3484:2: '}'
+            // InternalGames.g:3477:1: ( '}' )
+            // InternalGames.g:3478:2: '}'
             {
              before(grammarAccess.getActionListAccess().getRightCurlyBracketKeyword_3()); 
             match(input,25,FOLLOW_2); 
@@ -10715,14 +10697,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Block__Group__0"
-    // InternalGames.g:3494:1: rule__Block__Group__0 : rule__Block__Group__0__Impl rule__Block__Group__1 ;
+    // InternalGames.g:3488:1: rule__Block__Group__0 : rule__Block__Group__0__Impl rule__Block__Group__1 ;
     public final void rule__Block__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3498:1: ( rule__Block__Group__0__Impl rule__Block__Group__1 )
-            // InternalGames.g:3499:2: rule__Block__Group__0__Impl rule__Block__Group__1
+            // InternalGames.g:3492:1: ( rule__Block__Group__0__Impl rule__Block__Group__1 )
+            // InternalGames.g:3493:2: rule__Block__Group__0__Impl rule__Block__Group__1
             {
             pushFollow(FOLLOW_32);
             rule__Block__Group__0__Impl();
@@ -10753,17 +10735,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Block__Group__0__Impl"
-    // InternalGames.g:3506:1: rule__Block__Group__0__Impl : ( '{' ) ;
+    // InternalGames.g:3500:1: rule__Block__Group__0__Impl : ( '{' ) ;
     public final void rule__Block__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3510:1: ( ( '{' ) )
-            // InternalGames.g:3511:1: ( '{' )
+            // InternalGames.g:3504:1: ( ( '{' ) )
+            // InternalGames.g:3505:1: ( '{' )
             {
-            // InternalGames.g:3511:1: ( '{' )
-            // InternalGames.g:3512:2: '{'
+            // InternalGames.g:3505:1: ( '{' )
+            // InternalGames.g:3506:2: '{'
             {
              before(grammarAccess.getBlockAccess().getLeftCurlyBracketKeyword_0()); 
             match(input,23,FOLLOW_2); 
@@ -10790,14 +10772,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Block__Group__1"
-    // InternalGames.g:3521:1: rule__Block__Group__1 : rule__Block__Group__1__Impl rule__Block__Group__2 ;
+    // InternalGames.g:3515:1: rule__Block__Group__1 : rule__Block__Group__1__Impl rule__Block__Group__2 ;
     public final void rule__Block__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3525:1: ( rule__Block__Group__1__Impl rule__Block__Group__2 )
-            // InternalGames.g:3526:2: rule__Block__Group__1__Impl rule__Block__Group__2
+            // InternalGames.g:3519:1: ( rule__Block__Group__1__Impl rule__Block__Group__2 )
+            // InternalGames.g:3520:2: rule__Block__Group__1__Impl rule__Block__Group__2
             {
             pushFollow(FOLLOW_32);
             rule__Block__Group__1__Impl();
@@ -10828,20 +10810,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Block__Group__1__Impl"
-    // InternalGames.g:3533:1: rule__Block__Group__1__Impl : ( ( rule__Block__StatementsAssignment_1 )* ) ;
+    // InternalGames.g:3527:1: rule__Block__Group__1__Impl : ( ( rule__Block__StatementsAssignment_1 )* ) ;
     public final void rule__Block__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3537:1: ( ( ( rule__Block__StatementsAssignment_1 )* ) )
-            // InternalGames.g:3538:1: ( ( rule__Block__StatementsAssignment_1 )* )
+            // InternalGames.g:3531:1: ( ( ( rule__Block__StatementsAssignment_1 )* ) )
+            // InternalGames.g:3532:1: ( ( rule__Block__StatementsAssignment_1 )* )
             {
-            // InternalGames.g:3538:1: ( ( rule__Block__StatementsAssignment_1 )* )
-            // InternalGames.g:3539:2: ( rule__Block__StatementsAssignment_1 )*
+            // InternalGames.g:3532:1: ( ( rule__Block__StatementsAssignment_1 )* )
+            // InternalGames.g:3533:2: ( rule__Block__StatementsAssignment_1 )*
             {
              before(grammarAccess.getBlockAccess().getStatementsAssignment_1()); 
-            // InternalGames.g:3540:2: ( rule__Block__StatementsAssignment_1 )*
+            // InternalGames.g:3534:2: ( rule__Block__StatementsAssignment_1 )*
             loop23:
             do {
                 int alt23=2;
@@ -10854,7 +10836,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt23) {
             	case 1 :
-            	    // InternalGames.g:3540:3: rule__Block__StatementsAssignment_1
+            	    // InternalGames.g:3534:3: rule__Block__StatementsAssignment_1
             	    {
             	    pushFollow(FOLLOW_33);
             	    rule__Block__StatementsAssignment_1();
@@ -10893,14 +10875,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Block__Group__2"
-    // InternalGames.g:3548:1: rule__Block__Group__2 : rule__Block__Group__2__Impl ;
+    // InternalGames.g:3542:1: rule__Block__Group__2 : rule__Block__Group__2__Impl ;
     public final void rule__Block__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3552:1: ( rule__Block__Group__2__Impl )
-            // InternalGames.g:3553:2: rule__Block__Group__2__Impl
+            // InternalGames.g:3546:1: ( rule__Block__Group__2__Impl )
+            // InternalGames.g:3547:2: rule__Block__Group__2__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Block__Group__2__Impl();
@@ -10926,17 +10908,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Block__Group__2__Impl"
-    // InternalGames.g:3559:1: rule__Block__Group__2__Impl : ( '}' ) ;
+    // InternalGames.g:3553:1: rule__Block__Group__2__Impl : ( '}' ) ;
     public final void rule__Block__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3563:1: ( ( '}' ) )
-            // InternalGames.g:3564:1: ( '}' )
+            // InternalGames.g:3557:1: ( ( '}' ) )
+            // InternalGames.g:3558:1: ( '}' )
             {
-            // InternalGames.g:3564:1: ( '}' )
-            // InternalGames.g:3565:2: '}'
+            // InternalGames.g:3558:1: ( '}' )
+            // InternalGames.g:3559:2: '}'
             {
              before(grammarAccess.getBlockAccess().getRightCurlyBracketKeyword_2()); 
             match(input,25,FOLLOW_2); 
@@ -10963,14 +10945,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ExpressionStmt__Group__0"
-    // InternalGames.g:3575:1: rule__ExpressionStmt__Group__0 : rule__ExpressionStmt__Group__0__Impl rule__ExpressionStmt__Group__1 ;
+    // InternalGames.g:3569:1: rule__ExpressionStmt__Group__0 : rule__ExpressionStmt__Group__0__Impl rule__ExpressionStmt__Group__1 ;
     public final void rule__ExpressionStmt__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3579:1: ( rule__ExpressionStmt__Group__0__Impl rule__ExpressionStmt__Group__1 )
-            // InternalGames.g:3580:2: rule__ExpressionStmt__Group__0__Impl rule__ExpressionStmt__Group__1
+            // InternalGames.g:3573:1: ( rule__ExpressionStmt__Group__0__Impl rule__ExpressionStmt__Group__1 )
+            // InternalGames.g:3574:2: rule__ExpressionStmt__Group__0__Impl rule__ExpressionStmt__Group__1
             {
             pushFollow(FOLLOW_11);
             rule__ExpressionStmt__Group__0__Impl();
@@ -11001,21 +10983,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ExpressionStmt__Group__0__Impl"
-    // InternalGames.g:3587:1: rule__ExpressionStmt__Group__0__Impl : ( ( rule__ExpressionStmt__ExprAssignment_0 ) ) ;
+    // InternalGames.g:3581:1: rule__ExpressionStmt__Group__0__Impl : ( ( rule__ExpressionStmt__ExprAssignment_0 ) ) ;
     public final void rule__ExpressionStmt__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3591:1: ( ( ( rule__ExpressionStmt__ExprAssignment_0 ) ) )
-            // InternalGames.g:3592:1: ( ( rule__ExpressionStmt__ExprAssignment_0 ) )
+            // InternalGames.g:3585:1: ( ( ( rule__ExpressionStmt__ExprAssignment_0 ) ) )
+            // InternalGames.g:3586:1: ( ( rule__ExpressionStmt__ExprAssignment_0 ) )
             {
-            // InternalGames.g:3592:1: ( ( rule__ExpressionStmt__ExprAssignment_0 ) )
-            // InternalGames.g:3593:2: ( rule__ExpressionStmt__ExprAssignment_0 )
+            // InternalGames.g:3586:1: ( ( rule__ExpressionStmt__ExprAssignment_0 ) )
+            // InternalGames.g:3587:2: ( rule__ExpressionStmt__ExprAssignment_0 )
             {
              before(grammarAccess.getExpressionStmtAccess().getExprAssignment_0()); 
-            // InternalGames.g:3594:2: ( rule__ExpressionStmt__ExprAssignment_0 )
-            // InternalGames.g:3594:3: rule__ExpressionStmt__ExprAssignment_0
+            // InternalGames.g:3588:2: ( rule__ExpressionStmt__ExprAssignment_0 )
+            // InternalGames.g:3588:3: rule__ExpressionStmt__ExprAssignment_0
             {
             pushFollow(FOLLOW_2);
             rule__ExpressionStmt__ExprAssignment_0();
@@ -11048,14 +11030,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ExpressionStmt__Group__1"
-    // InternalGames.g:3602:1: rule__ExpressionStmt__Group__1 : rule__ExpressionStmt__Group__1__Impl ;
+    // InternalGames.g:3596:1: rule__ExpressionStmt__Group__1 : rule__ExpressionStmt__Group__1__Impl ;
     public final void rule__ExpressionStmt__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3606:1: ( rule__ExpressionStmt__Group__1__Impl )
-            // InternalGames.g:3607:2: rule__ExpressionStmt__Group__1__Impl
+            // InternalGames.g:3600:1: ( rule__ExpressionStmt__Group__1__Impl )
+            // InternalGames.g:3601:2: rule__ExpressionStmt__Group__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__ExpressionStmt__Group__1__Impl();
@@ -11081,17 +11063,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ExpressionStmt__Group__1__Impl"
-    // InternalGames.g:3613:1: rule__ExpressionStmt__Group__1__Impl : ( ';' ) ;
+    // InternalGames.g:3607:1: rule__ExpressionStmt__Group__1__Impl : ( ';' ) ;
     public final void rule__ExpressionStmt__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3617:1: ( ( ';' ) )
-            // InternalGames.g:3618:1: ( ';' )
+            // InternalGames.g:3611:1: ( ( ';' ) )
+            // InternalGames.g:3612:1: ( ';' )
             {
-            // InternalGames.g:3618:1: ( ';' )
-            // InternalGames.g:3619:2: ';'
+            // InternalGames.g:3612:1: ( ';' )
+            // InternalGames.g:3613:2: ';'
             {
              before(grammarAccess.getExpressionStmtAccess().getSemicolonKeyword_1()); 
             match(input,28,FOLLOW_2); 
@@ -11118,14 +11100,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__PrintStmt__Group__0"
-    // InternalGames.g:3629:1: rule__PrintStmt__Group__0 : rule__PrintStmt__Group__0__Impl rule__PrintStmt__Group__1 ;
+    // InternalGames.g:3623:1: rule__PrintStmt__Group__0 : rule__PrintStmt__Group__0__Impl rule__PrintStmt__Group__1 ;
     public final void rule__PrintStmt__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3633:1: ( rule__PrintStmt__Group__0__Impl rule__PrintStmt__Group__1 )
-            // InternalGames.g:3634:2: rule__PrintStmt__Group__0__Impl rule__PrintStmt__Group__1
+            // InternalGames.g:3627:1: ( rule__PrintStmt__Group__0__Impl rule__PrintStmt__Group__1 )
+            // InternalGames.g:3628:2: rule__PrintStmt__Group__0__Impl rule__PrintStmt__Group__1
             {
             pushFollow(FOLLOW_34);
             rule__PrintStmt__Group__0__Impl();
@@ -11156,17 +11138,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__PrintStmt__Group__0__Impl"
-    // InternalGames.g:3641:1: rule__PrintStmt__Group__0__Impl : ( 'print' ) ;
+    // InternalGames.g:3635:1: rule__PrintStmt__Group__0__Impl : ( 'print' ) ;
     public final void rule__PrintStmt__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3645:1: ( ( 'print' ) )
-            // InternalGames.g:3646:1: ( 'print' )
+            // InternalGames.g:3639:1: ( ( 'print' ) )
+            // InternalGames.g:3640:1: ( 'print' )
             {
-            // InternalGames.g:3646:1: ( 'print' )
-            // InternalGames.g:3647:2: 'print'
+            // InternalGames.g:3640:1: ( 'print' )
+            // InternalGames.g:3641:2: 'print'
             {
              before(grammarAccess.getPrintStmtAccess().getPrintKeyword_0()); 
             match(input,47,FOLLOW_2); 
@@ -11193,14 +11175,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__PrintStmt__Group__1"
-    // InternalGames.g:3656:1: rule__PrintStmt__Group__1 : rule__PrintStmt__Group__1__Impl rule__PrintStmt__Group__2 ;
+    // InternalGames.g:3650:1: rule__PrintStmt__Group__1 : rule__PrintStmt__Group__1__Impl rule__PrintStmt__Group__2 ;
     public final void rule__PrintStmt__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3660:1: ( rule__PrintStmt__Group__1__Impl rule__PrintStmt__Group__2 )
-            // InternalGames.g:3661:2: rule__PrintStmt__Group__1__Impl rule__PrintStmt__Group__2
+            // InternalGames.g:3654:1: ( rule__PrintStmt__Group__1__Impl rule__PrintStmt__Group__2 )
+            // InternalGames.g:3655:2: rule__PrintStmt__Group__1__Impl rule__PrintStmt__Group__2
             {
             pushFollow(FOLLOW_11);
             rule__PrintStmt__Group__1__Impl();
@@ -11231,21 +11213,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__PrintStmt__Group__1__Impl"
-    // InternalGames.g:3668:1: rule__PrintStmt__Group__1__Impl : ( ( rule__PrintStmt__ValueAssignment_1 ) ) ;
+    // InternalGames.g:3662:1: rule__PrintStmt__Group__1__Impl : ( ( rule__PrintStmt__ValueAssignment_1 ) ) ;
     public final void rule__PrintStmt__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3672:1: ( ( ( rule__PrintStmt__ValueAssignment_1 ) ) )
-            // InternalGames.g:3673:1: ( ( rule__PrintStmt__ValueAssignment_1 ) )
+            // InternalGames.g:3666:1: ( ( ( rule__PrintStmt__ValueAssignment_1 ) ) )
+            // InternalGames.g:3667:1: ( ( rule__PrintStmt__ValueAssignment_1 ) )
             {
-            // InternalGames.g:3673:1: ( ( rule__PrintStmt__ValueAssignment_1 ) )
-            // InternalGames.g:3674:2: ( rule__PrintStmt__ValueAssignment_1 )
+            // InternalGames.g:3667:1: ( ( rule__PrintStmt__ValueAssignment_1 ) )
+            // InternalGames.g:3668:2: ( rule__PrintStmt__ValueAssignment_1 )
             {
              before(grammarAccess.getPrintStmtAccess().getValueAssignment_1()); 
-            // InternalGames.g:3675:2: ( rule__PrintStmt__ValueAssignment_1 )
-            // InternalGames.g:3675:3: rule__PrintStmt__ValueAssignment_1
+            // InternalGames.g:3669:2: ( rule__PrintStmt__ValueAssignment_1 )
+            // InternalGames.g:3669:3: rule__PrintStmt__ValueAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__PrintStmt__ValueAssignment_1();
@@ -11278,14 +11260,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__PrintStmt__Group__2"
-    // InternalGames.g:3683:1: rule__PrintStmt__Group__2 : rule__PrintStmt__Group__2__Impl ;
+    // InternalGames.g:3677:1: rule__PrintStmt__Group__2 : rule__PrintStmt__Group__2__Impl ;
     public final void rule__PrintStmt__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3687:1: ( rule__PrintStmt__Group__2__Impl )
-            // InternalGames.g:3688:2: rule__PrintStmt__Group__2__Impl
+            // InternalGames.g:3681:1: ( rule__PrintStmt__Group__2__Impl )
+            // InternalGames.g:3682:2: rule__PrintStmt__Group__2__Impl
             {
             pushFollow(FOLLOW_2);
             rule__PrintStmt__Group__2__Impl();
@@ -11311,17 +11293,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__PrintStmt__Group__2__Impl"
-    // InternalGames.g:3694:1: rule__PrintStmt__Group__2__Impl : ( ';' ) ;
+    // InternalGames.g:3688:1: rule__PrintStmt__Group__2__Impl : ( ';' ) ;
     public final void rule__PrintStmt__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3698:1: ( ( ';' ) )
-            // InternalGames.g:3699:1: ( ';' )
+            // InternalGames.g:3692:1: ( ( ';' ) )
+            // InternalGames.g:3693:1: ( ';' )
             {
-            // InternalGames.g:3699:1: ( ';' )
-            // InternalGames.g:3700:2: ';'
+            // InternalGames.g:3693:1: ( ';' )
+            // InternalGames.g:3694:2: ';'
             {
              before(grammarAccess.getPrintStmtAccess().getSemicolonKeyword_2()); 
             match(input,28,FOLLOW_2); 
@@ -11348,14 +11330,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__0"
-    // InternalGames.g:3710:1: rule__Script__Group__0 : rule__Script__Group__0__Impl rule__Script__Group__1 ;
+    // InternalGames.g:3704:1: rule__Script__Group__0 : rule__Script__Group__0__Impl rule__Script__Group__1 ;
     public final void rule__Script__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3714:1: ( rule__Script__Group__0__Impl rule__Script__Group__1 )
-            // InternalGames.g:3715:2: rule__Script__Group__0__Impl rule__Script__Group__1
+            // InternalGames.g:3708:1: ( rule__Script__Group__0__Impl rule__Script__Group__1 )
+            // InternalGames.g:3709:2: rule__Script__Group__0__Impl rule__Script__Group__1
             {
             pushFollow(FOLLOW_5);
             rule__Script__Group__0__Impl();
@@ -11386,17 +11368,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__0__Impl"
-    // InternalGames.g:3722:1: rule__Script__Group__0__Impl : ( 'script' ) ;
+    // InternalGames.g:3716:1: rule__Script__Group__0__Impl : ( 'script' ) ;
     public final void rule__Script__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3726:1: ( ( 'script' ) )
-            // InternalGames.g:3727:1: ( 'script' )
+            // InternalGames.g:3720:1: ( ( 'script' ) )
+            // InternalGames.g:3721:1: ( 'script' )
             {
-            // InternalGames.g:3727:1: ( 'script' )
-            // InternalGames.g:3728:2: 'script'
+            // InternalGames.g:3721:1: ( 'script' )
+            // InternalGames.g:3722:2: 'script'
             {
              before(grammarAccess.getScriptAccess().getScriptKeyword_0()); 
             match(input,26,FOLLOW_2); 
@@ -11423,14 +11405,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__1"
-    // InternalGames.g:3737:1: rule__Script__Group__1 : rule__Script__Group__1__Impl rule__Script__Group__2 ;
+    // InternalGames.g:3731:1: rule__Script__Group__1 : rule__Script__Group__1__Impl rule__Script__Group__2 ;
     public final void rule__Script__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3741:1: ( rule__Script__Group__1__Impl rule__Script__Group__2 )
-            // InternalGames.g:3742:2: rule__Script__Group__1__Impl rule__Script__Group__2
+            // InternalGames.g:3735:1: ( rule__Script__Group__1__Impl rule__Script__Group__2 )
+            // InternalGames.g:3736:2: rule__Script__Group__1__Impl rule__Script__Group__2
             {
             pushFollow(FOLLOW_6);
             rule__Script__Group__1__Impl();
@@ -11461,21 +11443,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__1__Impl"
-    // InternalGames.g:3749:1: rule__Script__Group__1__Impl : ( ( rule__Script__NameAssignment_1 ) ) ;
+    // InternalGames.g:3743:1: rule__Script__Group__1__Impl : ( ( rule__Script__NameAssignment_1 ) ) ;
     public final void rule__Script__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3753:1: ( ( ( rule__Script__NameAssignment_1 ) ) )
-            // InternalGames.g:3754:1: ( ( rule__Script__NameAssignment_1 ) )
+            // InternalGames.g:3747:1: ( ( ( rule__Script__NameAssignment_1 ) ) )
+            // InternalGames.g:3748:1: ( ( rule__Script__NameAssignment_1 ) )
             {
-            // InternalGames.g:3754:1: ( ( rule__Script__NameAssignment_1 ) )
-            // InternalGames.g:3755:2: ( rule__Script__NameAssignment_1 )
+            // InternalGames.g:3748:1: ( ( rule__Script__NameAssignment_1 ) )
+            // InternalGames.g:3749:2: ( rule__Script__NameAssignment_1 )
             {
              before(grammarAccess.getScriptAccess().getNameAssignment_1()); 
-            // InternalGames.g:3756:2: ( rule__Script__NameAssignment_1 )
-            // InternalGames.g:3756:3: rule__Script__NameAssignment_1
+            // InternalGames.g:3750:2: ( rule__Script__NameAssignment_1 )
+            // InternalGames.g:3750:3: rule__Script__NameAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__Script__NameAssignment_1();
@@ -11508,14 +11490,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__2"
-    // InternalGames.g:3764:1: rule__Script__Group__2 : rule__Script__Group__2__Impl rule__Script__Group__3 ;
+    // InternalGames.g:3758:1: rule__Script__Group__2 : rule__Script__Group__2__Impl rule__Script__Group__3 ;
     public final void rule__Script__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3768:1: ( rule__Script__Group__2__Impl rule__Script__Group__3 )
-            // InternalGames.g:3769:2: rule__Script__Group__2__Impl rule__Script__Group__3
+            // InternalGames.g:3762:1: ( rule__Script__Group__2__Impl rule__Script__Group__3 )
+            // InternalGames.g:3763:2: rule__Script__Group__2__Impl rule__Script__Group__3
             {
             pushFollow(FOLLOW_35);
             rule__Script__Group__2__Impl();
@@ -11546,17 +11528,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__2__Impl"
-    // InternalGames.g:3776:1: rule__Script__Group__2__Impl : ( '{' ) ;
+    // InternalGames.g:3770:1: rule__Script__Group__2__Impl : ( '{' ) ;
     public final void rule__Script__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3780:1: ( ( '{' ) )
-            // InternalGames.g:3781:1: ( '{' )
+            // InternalGames.g:3774:1: ( ( '{' ) )
+            // InternalGames.g:3775:1: ( '{' )
             {
-            // InternalGames.g:3781:1: ( '{' )
-            // InternalGames.g:3782:2: '{'
+            // InternalGames.g:3775:1: ( '{' )
+            // InternalGames.g:3776:2: '{'
             {
              before(grammarAccess.getScriptAccess().getLeftCurlyBracketKeyword_2()); 
             match(input,23,FOLLOW_2); 
@@ -11583,14 +11565,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__3"
-    // InternalGames.g:3791:1: rule__Script__Group__3 : rule__Script__Group__3__Impl rule__Script__Group__4 ;
+    // InternalGames.g:3785:1: rule__Script__Group__3 : rule__Script__Group__3__Impl rule__Script__Group__4 ;
     public final void rule__Script__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3795:1: ( rule__Script__Group__3__Impl rule__Script__Group__4 )
-            // InternalGames.g:3796:2: rule__Script__Group__3__Impl rule__Script__Group__4
+            // InternalGames.g:3789:1: ( rule__Script__Group__3__Impl rule__Script__Group__4 )
+            // InternalGames.g:3790:2: rule__Script__Group__3__Impl rule__Script__Group__4
             {
             pushFollow(FOLLOW_35);
             rule__Script__Group__3__Impl();
@@ -11621,20 +11603,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__3__Impl"
-    // InternalGames.g:3803:1: rule__Script__Group__3__Impl : ( ( rule__Script__TurnsAssignment_3 )* ) ;
+    // InternalGames.g:3797:1: rule__Script__Group__3__Impl : ( ( rule__Script__TurnsAssignment_3 )* ) ;
     public final void rule__Script__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3807:1: ( ( ( rule__Script__TurnsAssignment_3 )* ) )
-            // InternalGames.g:3808:1: ( ( rule__Script__TurnsAssignment_3 )* )
+            // InternalGames.g:3801:1: ( ( ( rule__Script__TurnsAssignment_3 )* ) )
+            // InternalGames.g:3802:1: ( ( rule__Script__TurnsAssignment_3 )* )
             {
-            // InternalGames.g:3808:1: ( ( rule__Script__TurnsAssignment_3 )* )
-            // InternalGames.g:3809:2: ( rule__Script__TurnsAssignment_3 )*
+            // InternalGames.g:3802:1: ( ( rule__Script__TurnsAssignment_3 )* )
+            // InternalGames.g:3803:2: ( rule__Script__TurnsAssignment_3 )*
             {
              before(grammarAccess.getScriptAccess().getTurnsAssignment_3()); 
-            // InternalGames.g:3810:2: ( rule__Script__TurnsAssignment_3 )*
+            // InternalGames.g:3804:2: ( rule__Script__TurnsAssignment_3 )*
             loop24:
             do {
                 int alt24=2;
@@ -11647,7 +11629,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt24) {
             	case 1 :
-            	    // InternalGames.g:3810:3: rule__Script__TurnsAssignment_3
+            	    // InternalGames.g:3804:3: rule__Script__TurnsAssignment_3
             	    {
             	    pushFollow(FOLLOW_36);
             	    rule__Script__TurnsAssignment_3();
@@ -11686,14 +11668,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__4"
-    // InternalGames.g:3818:1: rule__Script__Group__4 : rule__Script__Group__4__Impl ;
+    // InternalGames.g:3812:1: rule__Script__Group__4 : rule__Script__Group__4__Impl ;
     public final void rule__Script__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3822:1: ( rule__Script__Group__4__Impl )
-            // InternalGames.g:3823:2: rule__Script__Group__4__Impl
+            // InternalGames.g:3816:1: ( rule__Script__Group__4__Impl )
+            // InternalGames.g:3817:2: rule__Script__Group__4__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Script__Group__4__Impl();
@@ -11719,17 +11701,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__Group__4__Impl"
-    // InternalGames.g:3829:1: rule__Script__Group__4__Impl : ( '}' ) ;
+    // InternalGames.g:3823:1: rule__Script__Group__4__Impl : ( '}' ) ;
     public final void rule__Script__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3833:1: ( ( '}' ) )
-            // InternalGames.g:3834:1: ( '}' )
+            // InternalGames.g:3827:1: ( ( '}' ) )
+            // InternalGames.g:3828:1: ( '}' )
             {
-            // InternalGames.g:3834:1: ( '}' )
-            // InternalGames.g:3835:2: '}'
+            // InternalGames.g:3828:1: ( '}' )
+            // InternalGames.g:3829:2: '}'
             {
              before(grammarAccess.getScriptAccess().getRightCurlyBracketKeyword_4()); 
             match(input,25,FOLLOW_2); 
@@ -11756,14 +11738,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__0"
-    // InternalGames.g:3845:1: rule__Turns__Group__0 : rule__Turns__Group__0__Impl rule__Turns__Group__1 ;
+    // InternalGames.g:3839:1: rule__Turns__Group__0 : rule__Turns__Group__0__Impl rule__Turns__Group__1 ;
     public final void rule__Turns__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3849:1: ( rule__Turns__Group__0__Impl rule__Turns__Group__1 )
-            // InternalGames.g:3850:2: rule__Turns__Group__0__Impl rule__Turns__Group__1
+            // InternalGames.g:3843:1: ( rule__Turns__Group__0__Impl rule__Turns__Group__1 )
+            // InternalGames.g:3844:2: rule__Turns__Group__0__Impl rule__Turns__Group__1
             {
             pushFollow(FOLLOW_18);
             rule__Turns__Group__0__Impl();
@@ -11794,17 +11776,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__0__Impl"
-    // InternalGames.g:3857:1: rule__Turns__Group__0__Impl : ( 'turn' ) ;
+    // InternalGames.g:3851:1: rule__Turns__Group__0__Impl : ( 'turn' ) ;
     public final void rule__Turns__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3861:1: ( ( 'turn' ) )
-            // InternalGames.g:3862:1: ( 'turn' )
+            // InternalGames.g:3855:1: ( ( 'turn' ) )
+            // InternalGames.g:3856:1: ( 'turn' )
             {
-            // InternalGames.g:3862:1: ( 'turn' )
-            // InternalGames.g:3863:2: 'turn'
+            // InternalGames.g:3856:1: ( 'turn' )
+            // InternalGames.g:3857:2: 'turn'
             {
              before(grammarAccess.getTurnsAccess().getTurnKeyword_0()); 
             match(input,48,FOLLOW_2); 
@@ -11831,14 +11813,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__1"
-    // InternalGames.g:3872:1: rule__Turns__Group__1 : rule__Turns__Group__1__Impl rule__Turns__Group__2 ;
+    // InternalGames.g:3866:1: rule__Turns__Group__1 : rule__Turns__Group__1__Impl rule__Turns__Group__2 ;
     public final void rule__Turns__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3876:1: ( rule__Turns__Group__1__Impl rule__Turns__Group__2 )
-            // InternalGames.g:3877:2: rule__Turns__Group__1__Impl rule__Turns__Group__2
+            // InternalGames.g:3870:1: ( rule__Turns__Group__1__Impl rule__Turns__Group__2 )
+            // InternalGames.g:3871:2: rule__Turns__Group__1__Impl rule__Turns__Group__2
             {
             pushFollow(FOLLOW_22);
             rule__Turns__Group__1__Impl();
@@ -11869,21 +11851,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__1__Impl"
-    // InternalGames.g:3884:1: rule__Turns__Group__1__Impl : ( ( rule__Turns__IndexAssignment_1 ) ) ;
+    // InternalGames.g:3878:1: rule__Turns__Group__1__Impl : ( ( rule__Turns__IndexAssignment_1 ) ) ;
     public final void rule__Turns__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3888:1: ( ( ( rule__Turns__IndexAssignment_1 ) ) )
-            // InternalGames.g:3889:1: ( ( rule__Turns__IndexAssignment_1 ) )
+            // InternalGames.g:3882:1: ( ( ( rule__Turns__IndexAssignment_1 ) ) )
+            // InternalGames.g:3883:1: ( ( rule__Turns__IndexAssignment_1 ) )
             {
-            // InternalGames.g:3889:1: ( ( rule__Turns__IndexAssignment_1 ) )
-            // InternalGames.g:3890:2: ( rule__Turns__IndexAssignment_1 )
+            // InternalGames.g:3883:1: ( ( rule__Turns__IndexAssignment_1 ) )
+            // InternalGames.g:3884:2: ( rule__Turns__IndexAssignment_1 )
             {
              before(grammarAccess.getTurnsAccess().getIndexAssignment_1()); 
-            // InternalGames.g:3891:2: ( rule__Turns__IndexAssignment_1 )
-            // InternalGames.g:3891:3: rule__Turns__IndexAssignment_1
+            // InternalGames.g:3885:2: ( rule__Turns__IndexAssignment_1 )
+            // InternalGames.g:3885:3: rule__Turns__IndexAssignment_1
             {
             pushFollow(FOLLOW_2);
             rule__Turns__IndexAssignment_1();
@@ -11916,14 +11898,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__2"
-    // InternalGames.g:3899:1: rule__Turns__Group__2 : rule__Turns__Group__2__Impl rule__Turns__Group__3 ;
+    // InternalGames.g:3893:1: rule__Turns__Group__2 : rule__Turns__Group__2__Impl rule__Turns__Group__3 ;
     public final void rule__Turns__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3903:1: ( rule__Turns__Group__2__Impl rule__Turns__Group__3 )
-            // InternalGames.g:3904:2: rule__Turns__Group__2__Impl rule__Turns__Group__3
+            // InternalGames.g:3897:1: ( rule__Turns__Group__2__Impl rule__Turns__Group__3 )
+            // InternalGames.g:3898:2: rule__Turns__Group__2__Impl rule__Turns__Group__3
             {
             pushFollow(FOLLOW_5);
             rule__Turns__Group__2__Impl();
@@ -11954,17 +11936,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__2__Impl"
-    // InternalGames.g:3911:1: rule__Turns__Group__2__Impl : ( ':' ) ;
+    // InternalGames.g:3905:1: rule__Turns__Group__2__Impl : ( ':' ) ;
     public final void rule__Turns__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3915:1: ( ( ':' ) )
-            // InternalGames.g:3916:1: ( ':' )
+            // InternalGames.g:3909:1: ( ( ':' ) )
+            // InternalGames.g:3910:1: ( ':' )
             {
-            // InternalGames.g:3916:1: ( ':' )
-            // InternalGames.g:3917:2: ':'
+            // InternalGames.g:3910:1: ( ':' )
+            // InternalGames.g:3911:2: ':'
             {
              before(grammarAccess.getTurnsAccess().getColonKeyword_2()); 
             match(input,37,FOLLOW_2); 
@@ -11991,14 +11973,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__3"
-    // InternalGames.g:3926:1: rule__Turns__Group__3 : rule__Turns__Group__3__Impl rule__Turns__Group__4 ;
+    // InternalGames.g:3920:1: rule__Turns__Group__3 : rule__Turns__Group__3__Impl rule__Turns__Group__4 ;
     public final void rule__Turns__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3930:1: ( rule__Turns__Group__3__Impl rule__Turns__Group__4 )
-            // InternalGames.g:3931:2: rule__Turns__Group__3__Impl rule__Turns__Group__4
+            // InternalGames.g:3924:1: ( rule__Turns__Group__3__Impl rule__Turns__Group__4 )
+            // InternalGames.g:3925:2: rule__Turns__Group__3__Impl rule__Turns__Group__4
             {
             pushFollow(FOLLOW_5);
             rule__Turns__Group__3__Impl();
@@ -12029,21 +12011,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__3__Impl"
-    // InternalGames.g:3938:1: rule__Turns__Group__3__Impl : ( ( rule__Turns__PlayerAssignment_3 ) ) ;
+    // InternalGames.g:3932:1: rule__Turns__Group__3__Impl : ( ( rule__Turns__PlayerAssignment_3 ) ) ;
     public final void rule__Turns__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3942:1: ( ( ( rule__Turns__PlayerAssignment_3 ) ) )
-            // InternalGames.g:3943:1: ( ( rule__Turns__PlayerAssignment_3 ) )
+            // InternalGames.g:3936:1: ( ( ( rule__Turns__PlayerAssignment_3 ) ) )
+            // InternalGames.g:3937:1: ( ( rule__Turns__PlayerAssignment_3 ) )
             {
-            // InternalGames.g:3943:1: ( ( rule__Turns__PlayerAssignment_3 ) )
-            // InternalGames.g:3944:2: ( rule__Turns__PlayerAssignment_3 )
+            // InternalGames.g:3937:1: ( ( rule__Turns__PlayerAssignment_3 ) )
+            // InternalGames.g:3938:2: ( rule__Turns__PlayerAssignment_3 )
             {
              before(grammarAccess.getTurnsAccess().getPlayerAssignment_3()); 
-            // InternalGames.g:3945:2: ( rule__Turns__PlayerAssignment_3 )
-            // InternalGames.g:3945:3: rule__Turns__PlayerAssignment_3
+            // InternalGames.g:3939:2: ( rule__Turns__PlayerAssignment_3 )
+            // InternalGames.g:3939:3: rule__Turns__PlayerAssignment_3
             {
             pushFollow(FOLLOW_2);
             rule__Turns__PlayerAssignment_3();
@@ -12076,14 +12058,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__4"
-    // InternalGames.g:3953:1: rule__Turns__Group__4 : rule__Turns__Group__4__Impl rule__Turns__Group__5 ;
+    // InternalGames.g:3947:1: rule__Turns__Group__4 : rule__Turns__Group__4__Impl rule__Turns__Group__5 ;
     public final void rule__Turns__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3957:1: ( rule__Turns__Group__4__Impl rule__Turns__Group__5 )
-            // InternalGames.g:3958:2: rule__Turns__Group__4__Impl rule__Turns__Group__5
+            // InternalGames.g:3951:1: ( rule__Turns__Group__4__Impl rule__Turns__Group__5 )
+            // InternalGames.g:3952:2: rule__Turns__Group__4__Impl rule__Turns__Group__5
             {
             pushFollow(FOLLOW_11);
             rule__Turns__Group__4__Impl();
@@ -12114,21 +12096,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__4__Impl"
-    // InternalGames.g:3965:1: rule__Turns__Group__4__Impl : ( ( rule__Turns__DecisionAssignment_4 ) ) ;
+    // InternalGames.g:3959:1: rule__Turns__Group__4__Impl : ( ( rule__Turns__DecisionAssignment_4 ) ) ;
     public final void rule__Turns__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3969:1: ( ( ( rule__Turns__DecisionAssignment_4 ) ) )
-            // InternalGames.g:3970:1: ( ( rule__Turns__DecisionAssignment_4 ) )
+            // InternalGames.g:3963:1: ( ( ( rule__Turns__DecisionAssignment_4 ) ) )
+            // InternalGames.g:3964:1: ( ( rule__Turns__DecisionAssignment_4 ) )
             {
-            // InternalGames.g:3970:1: ( ( rule__Turns__DecisionAssignment_4 ) )
-            // InternalGames.g:3971:2: ( rule__Turns__DecisionAssignment_4 )
+            // InternalGames.g:3964:1: ( ( rule__Turns__DecisionAssignment_4 ) )
+            // InternalGames.g:3965:2: ( rule__Turns__DecisionAssignment_4 )
             {
              before(grammarAccess.getTurnsAccess().getDecisionAssignment_4()); 
-            // InternalGames.g:3972:2: ( rule__Turns__DecisionAssignment_4 )
-            // InternalGames.g:3972:3: rule__Turns__DecisionAssignment_4
+            // InternalGames.g:3966:2: ( rule__Turns__DecisionAssignment_4 )
+            // InternalGames.g:3966:3: rule__Turns__DecisionAssignment_4
             {
             pushFollow(FOLLOW_2);
             rule__Turns__DecisionAssignment_4();
@@ -12161,14 +12143,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__5"
-    // InternalGames.g:3980:1: rule__Turns__Group__5 : rule__Turns__Group__5__Impl ;
+    // InternalGames.g:3974:1: rule__Turns__Group__5 : rule__Turns__Group__5__Impl ;
     public final void rule__Turns__Group__5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3984:1: ( rule__Turns__Group__5__Impl )
-            // InternalGames.g:3985:2: rule__Turns__Group__5__Impl
+            // InternalGames.g:3978:1: ( rule__Turns__Group__5__Impl )
+            // InternalGames.g:3979:2: rule__Turns__Group__5__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Turns__Group__5__Impl();
@@ -12194,17 +12176,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__Group__5__Impl"
-    // InternalGames.g:3991:1: rule__Turns__Group__5__Impl : ( ';' ) ;
+    // InternalGames.g:3985:1: rule__Turns__Group__5__Impl : ( ';' ) ;
     public final void rule__Turns__Group__5__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:3995:1: ( ( ';' ) )
-            // InternalGames.g:3996:1: ( ';' )
+            // InternalGames.g:3989:1: ( ( ';' ) )
+            // InternalGames.g:3990:1: ( ';' )
             {
-            // InternalGames.g:3996:1: ( ';' )
-            // InternalGames.g:3997:2: ';'
+            // InternalGames.g:3990:1: ( ';' )
+            // InternalGames.g:3991:2: ';'
             {
              before(grammarAccess.getTurnsAccess().getSemicolonKeyword_5()); 
             match(input,28,FOLLOW_2); 
@@ -12231,14 +12213,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__0"
-    // InternalGames.g:4007:1: rule__Conditional__Group__0 : rule__Conditional__Group__0__Impl rule__Conditional__Group__1 ;
+    // InternalGames.g:4001:1: rule__Conditional__Group__0 : rule__Conditional__Group__0__Impl rule__Conditional__Group__1 ;
     public final void rule__Conditional__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4011:1: ( rule__Conditional__Group__0__Impl rule__Conditional__Group__1 )
-            // InternalGames.g:4012:2: rule__Conditional__Group__0__Impl rule__Conditional__Group__1
+            // InternalGames.g:4005:1: ( rule__Conditional__Group__0__Impl rule__Conditional__Group__1 )
+            // InternalGames.g:4006:2: rule__Conditional__Group__0__Impl rule__Conditional__Group__1
             {
             pushFollow(FOLLOW_24);
             rule__Conditional__Group__0__Impl();
@@ -12269,17 +12251,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__0__Impl"
-    // InternalGames.g:4019:1: rule__Conditional__Group__0__Impl : ( 'if' ) ;
+    // InternalGames.g:4013:1: rule__Conditional__Group__0__Impl : ( 'if' ) ;
     public final void rule__Conditional__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4023:1: ( ( 'if' ) )
-            // InternalGames.g:4024:1: ( 'if' )
+            // InternalGames.g:4017:1: ( ( 'if' ) )
+            // InternalGames.g:4018:1: ( 'if' )
             {
-            // InternalGames.g:4024:1: ( 'if' )
-            // InternalGames.g:4025:2: 'if'
+            // InternalGames.g:4018:1: ( 'if' )
+            // InternalGames.g:4019:2: 'if'
             {
              before(grammarAccess.getConditionalAccess().getIfKeyword_0()); 
             match(input,49,FOLLOW_2); 
@@ -12306,14 +12288,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__1"
-    // InternalGames.g:4034:1: rule__Conditional__Group__1 : rule__Conditional__Group__1__Impl rule__Conditional__Group__2 ;
+    // InternalGames.g:4028:1: rule__Conditional__Group__1 : rule__Conditional__Group__1__Impl rule__Conditional__Group__2 ;
     public final void rule__Conditional__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4038:1: ( rule__Conditional__Group__1__Impl rule__Conditional__Group__2 )
-            // InternalGames.g:4039:2: rule__Conditional__Group__1__Impl rule__Conditional__Group__2
+            // InternalGames.g:4032:1: ( rule__Conditional__Group__1__Impl rule__Conditional__Group__2 )
+            // InternalGames.g:4033:2: rule__Conditional__Group__1__Impl rule__Conditional__Group__2
             {
             pushFollow(FOLLOW_15);
             rule__Conditional__Group__1__Impl();
@@ -12344,17 +12326,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__1__Impl"
-    // InternalGames.g:4046:1: rule__Conditional__Group__1__Impl : ( '(' ) ;
+    // InternalGames.g:4040:1: rule__Conditional__Group__1__Impl : ( '(' ) ;
     public final void rule__Conditional__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4050:1: ( ( '(' ) )
-            // InternalGames.g:4051:1: ( '(' )
+            // InternalGames.g:4044:1: ( ( '(' ) )
+            // InternalGames.g:4045:1: ( '(' )
             {
-            // InternalGames.g:4051:1: ( '(' )
-            // InternalGames.g:4052:2: '('
+            // InternalGames.g:4045:1: ( '(' )
+            // InternalGames.g:4046:2: '('
             {
              before(grammarAccess.getConditionalAccess().getLeftParenthesisKeyword_1()); 
             match(input,41,FOLLOW_2); 
@@ -12381,14 +12363,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__2"
-    // InternalGames.g:4061:1: rule__Conditional__Group__2 : rule__Conditional__Group__2__Impl rule__Conditional__Group__3 ;
+    // InternalGames.g:4055:1: rule__Conditional__Group__2 : rule__Conditional__Group__2__Impl rule__Conditional__Group__3 ;
     public final void rule__Conditional__Group__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4065:1: ( rule__Conditional__Group__2__Impl rule__Conditional__Group__3 )
-            // InternalGames.g:4066:2: rule__Conditional__Group__2__Impl rule__Conditional__Group__3
+            // InternalGames.g:4059:1: ( rule__Conditional__Group__2__Impl rule__Conditional__Group__3 )
+            // InternalGames.g:4060:2: rule__Conditional__Group__2__Impl rule__Conditional__Group__3
             {
             pushFollow(FOLLOW_26);
             rule__Conditional__Group__2__Impl();
@@ -12419,21 +12401,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__2__Impl"
-    // InternalGames.g:4073:1: rule__Conditional__Group__2__Impl : ( ( rule__Conditional__ConditionAssignment_2 ) ) ;
+    // InternalGames.g:4067:1: rule__Conditional__Group__2__Impl : ( ( rule__Conditional__ConditionAssignment_2 ) ) ;
     public final void rule__Conditional__Group__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4077:1: ( ( ( rule__Conditional__ConditionAssignment_2 ) ) )
-            // InternalGames.g:4078:1: ( ( rule__Conditional__ConditionAssignment_2 ) )
+            // InternalGames.g:4071:1: ( ( ( rule__Conditional__ConditionAssignment_2 ) ) )
+            // InternalGames.g:4072:1: ( ( rule__Conditional__ConditionAssignment_2 ) )
             {
-            // InternalGames.g:4078:1: ( ( rule__Conditional__ConditionAssignment_2 ) )
-            // InternalGames.g:4079:2: ( rule__Conditional__ConditionAssignment_2 )
+            // InternalGames.g:4072:1: ( ( rule__Conditional__ConditionAssignment_2 ) )
+            // InternalGames.g:4073:2: ( rule__Conditional__ConditionAssignment_2 )
             {
              before(grammarAccess.getConditionalAccess().getConditionAssignment_2()); 
-            // InternalGames.g:4080:2: ( rule__Conditional__ConditionAssignment_2 )
-            // InternalGames.g:4080:3: rule__Conditional__ConditionAssignment_2
+            // InternalGames.g:4074:2: ( rule__Conditional__ConditionAssignment_2 )
+            // InternalGames.g:4074:3: rule__Conditional__ConditionAssignment_2
             {
             pushFollow(FOLLOW_2);
             rule__Conditional__ConditionAssignment_2();
@@ -12466,14 +12448,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__3"
-    // InternalGames.g:4088:1: rule__Conditional__Group__3 : rule__Conditional__Group__3__Impl rule__Conditional__Group__4 ;
+    // InternalGames.g:4082:1: rule__Conditional__Group__3 : rule__Conditional__Group__3__Impl rule__Conditional__Group__4 ;
     public final void rule__Conditional__Group__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4092:1: ( rule__Conditional__Group__3__Impl rule__Conditional__Group__4 )
-            // InternalGames.g:4093:2: rule__Conditional__Group__3__Impl rule__Conditional__Group__4
+            // InternalGames.g:4086:1: ( rule__Conditional__Group__3__Impl rule__Conditional__Group__4 )
+            // InternalGames.g:4087:2: rule__Conditional__Group__3__Impl rule__Conditional__Group__4
             {
             pushFollow(FOLLOW_6);
             rule__Conditional__Group__3__Impl();
@@ -12504,17 +12486,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__3__Impl"
-    // InternalGames.g:4100:1: rule__Conditional__Group__3__Impl : ( ')' ) ;
+    // InternalGames.g:4094:1: rule__Conditional__Group__3__Impl : ( ')' ) ;
     public final void rule__Conditional__Group__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4104:1: ( ( ')' ) )
-            // InternalGames.g:4105:1: ( ')' )
+            // InternalGames.g:4098:1: ( ( ')' ) )
+            // InternalGames.g:4099:1: ( ')' )
             {
-            // InternalGames.g:4105:1: ( ')' )
-            // InternalGames.g:4106:2: ')'
+            // InternalGames.g:4099:1: ( ')' )
+            // InternalGames.g:4100:2: ')'
             {
              before(grammarAccess.getConditionalAccess().getRightParenthesisKeyword_3()); 
             match(input,43,FOLLOW_2); 
@@ -12541,14 +12523,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__4"
-    // InternalGames.g:4115:1: rule__Conditional__Group__4 : rule__Conditional__Group__4__Impl rule__Conditional__Group__5 ;
+    // InternalGames.g:4109:1: rule__Conditional__Group__4 : rule__Conditional__Group__4__Impl rule__Conditional__Group__5 ;
     public final void rule__Conditional__Group__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4119:1: ( rule__Conditional__Group__4__Impl rule__Conditional__Group__5 )
-            // InternalGames.g:4120:2: rule__Conditional__Group__4__Impl rule__Conditional__Group__5
+            // InternalGames.g:4113:1: ( rule__Conditional__Group__4__Impl rule__Conditional__Group__5 )
+            // InternalGames.g:4114:2: rule__Conditional__Group__4__Impl rule__Conditional__Group__5
             {
             pushFollow(FOLLOW_37);
             rule__Conditional__Group__4__Impl();
@@ -12579,21 +12561,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__4__Impl"
-    // InternalGames.g:4127:1: rule__Conditional__Group__4__Impl : ( ( rule__Conditional__ThenBlockAssignment_4 ) ) ;
+    // InternalGames.g:4121:1: rule__Conditional__Group__4__Impl : ( ( rule__Conditional__ThenBlockAssignment_4 ) ) ;
     public final void rule__Conditional__Group__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4131:1: ( ( ( rule__Conditional__ThenBlockAssignment_4 ) ) )
-            // InternalGames.g:4132:1: ( ( rule__Conditional__ThenBlockAssignment_4 ) )
+            // InternalGames.g:4125:1: ( ( ( rule__Conditional__ThenBlockAssignment_4 ) ) )
+            // InternalGames.g:4126:1: ( ( rule__Conditional__ThenBlockAssignment_4 ) )
             {
-            // InternalGames.g:4132:1: ( ( rule__Conditional__ThenBlockAssignment_4 ) )
-            // InternalGames.g:4133:2: ( rule__Conditional__ThenBlockAssignment_4 )
+            // InternalGames.g:4126:1: ( ( rule__Conditional__ThenBlockAssignment_4 ) )
+            // InternalGames.g:4127:2: ( rule__Conditional__ThenBlockAssignment_4 )
             {
              before(grammarAccess.getConditionalAccess().getThenBlockAssignment_4()); 
-            // InternalGames.g:4134:2: ( rule__Conditional__ThenBlockAssignment_4 )
-            // InternalGames.g:4134:3: rule__Conditional__ThenBlockAssignment_4
+            // InternalGames.g:4128:2: ( rule__Conditional__ThenBlockAssignment_4 )
+            // InternalGames.g:4128:3: rule__Conditional__ThenBlockAssignment_4
             {
             pushFollow(FOLLOW_2);
             rule__Conditional__ThenBlockAssignment_4();
@@ -12626,14 +12608,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__5"
-    // InternalGames.g:4142:1: rule__Conditional__Group__5 : rule__Conditional__Group__5__Impl rule__Conditional__Group__6 ;
+    // InternalGames.g:4136:1: rule__Conditional__Group__5 : rule__Conditional__Group__5__Impl rule__Conditional__Group__6 ;
     public final void rule__Conditional__Group__5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4146:1: ( rule__Conditional__Group__5__Impl rule__Conditional__Group__6 )
-            // InternalGames.g:4147:2: rule__Conditional__Group__5__Impl rule__Conditional__Group__6
+            // InternalGames.g:4140:1: ( rule__Conditional__Group__5__Impl rule__Conditional__Group__6 )
+            // InternalGames.g:4141:2: rule__Conditional__Group__5__Impl rule__Conditional__Group__6
             {
             pushFollow(FOLLOW_37);
             rule__Conditional__Group__5__Impl();
@@ -12664,20 +12646,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__5__Impl"
-    // InternalGames.g:4154:1: rule__Conditional__Group__5__Impl : ( ( rule__Conditional__Group_5__0 )* ) ;
+    // InternalGames.g:4148:1: rule__Conditional__Group__5__Impl : ( ( rule__Conditional__Group_5__0 )* ) ;
     public final void rule__Conditional__Group__5__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4158:1: ( ( ( rule__Conditional__Group_5__0 )* ) )
-            // InternalGames.g:4159:1: ( ( rule__Conditional__Group_5__0 )* )
+            // InternalGames.g:4152:1: ( ( ( rule__Conditional__Group_5__0 )* ) )
+            // InternalGames.g:4153:1: ( ( rule__Conditional__Group_5__0 )* )
             {
-            // InternalGames.g:4159:1: ( ( rule__Conditional__Group_5__0 )* )
-            // InternalGames.g:4160:2: ( rule__Conditional__Group_5__0 )*
+            // InternalGames.g:4153:1: ( ( rule__Conditional__Group_5__0 )* )
+            // InternalGames.g:4154:2: ( rule__Conditional__Group_5__0 )*
             {
              before(grammarAccess.getConditionalAccess().getGroup_5()); 
-            // InternalGames.g:4161:2: ( rule__Conditional__Group_5__0 )*
+            // InternalGames.g:4155:2: ( rule__Conditional__Group_5__0 )*
             loop25:
             do {
                 int alt25=2;
@@ -12690,7 +12672,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt25) {
             	case 1 :
-            	    // InternalGames.g:4161:3: rule__Conditional__Group_5__0
+            	    // InternalGames.g:4155:3: rule__Conditional__Group_5__0
             	    {
             	    pushFollow(FOLLOW_38);
             	    rule__Conditional__Group_5__0();
@@ -12729,14 +12711,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__6"
-    // InternalGames.g:4169:1: rule__Conditional__Group__6 : rule__Conditional__Group__6__Impl ;
+    // InternalGames.g:4163:1: rule__Conditional__Group__6 : rule__Conditional__Group__6__Impl ;
     public final void rule__Conditional__Group__6() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4173:1: ( rule__Conditional__Group__6__Impl )
-            // InternalGames.g:4174:2: rule__Conditional__Group__6__Impl
+            // InternalGames.g:4167:1: ( rule__Conditional__Group__6__Impl )
+            // InternalGames.g:4168:2: rule__Conditional__Group__6__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Conditional__Group__6__Impl();
@@ -12762,20 +12744,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group__6__Impl"
-    // InternalGames.g:4180:1: rule__Conditional__Group__6__Impl : ( ( rule__Conditional__Group_6__0 )? ) ;
+    // InternalGames.g:4174:1: rule__Conditional__Group__6__Impl : ( ( rule__Conditional__Group_6__0 )? ) ;
     public final void rule__Conditional__Group__6__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4184:1: ( ( ( rule__Conditional__Group_6__0 )? ) )
-            // InternalGames.g:4185:1: ( ( rule__Conditional__Group_6__0 )? )
+            // InternalGames.g:4178:1: ( ( ( rule__Conditional__Group_6__0 )? ) )
+            // InternalGames.g:4179:1: ( ( rule__Conditional__Group_6__0 )? )
             {
-            // InternalGames.g:4185:1: ( ( rule__Conditional__Group_6__0 )? )
-            // InternalGames.g:4186:2: ( rule__Conditional__Group_6__0 )?
+            // InternalGames.g:4179:1: ( ( rule__Conditional__Group_6__0 )? )
+            // InternalGames.g:4180:2: ( rule__Conditional__Group_6__0 )?
             {
              before(grammarAccess.getConditionalAccess().getGroup_6()); 
-            // InternalGames.g:4187:2: ( rule__Conditional__Group_6__0 )?
+            // InternalGames.g:4181:2: ( rule__Conditional__Group_6__0 )?
             int alt26=2;
             int LA26_0 = input.LA(1);
 
@@ -12784,7 +12766,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             }
             switch (alt26) {
                 case 1 :
-                    // InternalGames.g:4187:3: rule__Conditional__Group_6__0
+                    // InternalGames.g:4181:3: rule__Conditional__Group_6__0
                     {
                     pushFollow(FOLLOW_2);
                     rule__Conditional__Group_6__0();
@@ -12820,14 +12802,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__0"
-    // InternalGames.g:4196:1: rule__Conditional__Group_5__0 : rule__Conditional__Group_5__0__Impl rule__Conditional__Group_5__1 ;
+    // InternalGames.g:4190:1: rule__Conditional__Group_5__0 : rule__Conditional__Group_5__0__Impl rule__Conditional__Group_5__1 ;
     public final void rule__Conditional__Group_5__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4200:1: ( rule__Conditional__Group_5__0__Impl rule__Conditional__Group_5__1 )
-            // InternalGames.g:4201:2: rule__Conditional__Group_5__0__Impl rule__Conditional__Group_5__1
+            // InternalGames.g:4194:1: ( rule__Conditional__Group_5__0__Impl rule__Conditional__Group_5__1 )
+            // InternalGames.g:4195:2: rule__Conditional__Group_5__0__Impl rule__Conditional__Group_5__1
             {
             pushFollow(FOLLOW_24);
             rule__Conditional__Group_5__0__Impl();
@@ -12858,17 +12840,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__0__Impl"
-    // InternalGames.g:4208:1: rule__Conditional__Group_5__0__Impl : ( 'elif' ) ;
+    // InternalGames.g:4202:1: rule__Conditional__Group_5__0__Impl : ( 'elif' ) ;
     public final void rule__Conditional__Group_5__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4212:1: ( ( 'elif' ) )
-            // InternalGames.g:4213:1: ( 'elif' )
+            // InternalGames.g:4206:1: ( ( 'elif' ) )
+            // InternalGames.g:4207:1: ( 'elif' )
             {
-            // InternalGames.g:4213:1: ( 'elif' )
-            // InternalGames.g:4214:2: 'elif'
+            // InternalGames.g:4207:1: ( 'elif' )
+            // InternalGames.g:4208:2: 'elif'
             {
              before(grammarAccess.getConditionalAccess().getElifKeyword_5_0()); 
             match(input,50,FOLLOW_2); 
@@ -12895,14 +12877,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__1"
-    // InternalGames.g:4223:1: rule__Conditional__Group_5__1 : rule__Conditional__Group_5__1__Impl rule__Conditional__Group_5__2 ;
+    // InternalGames.g:4217:1: rule__Conditional__Group_5__1 : rule__Conditional__Group_5__1__Impl rule__Conditional__Group_5__2 ;
     public final void rule__Conditional__Group_5__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4227:1: ( rule__Conditional__Group_5__1__Impl rule__Conditional__Group_5__2 )
-            // InternalGames.g:4228:2: rule__Conditional__Group_5__1__Impl rule__Conditional__Group_5__2
+            // InternalGames.g:4221:1: ( rule__Conditional__Group_5__1__Impl rule__Conditional__Group_5__2 )
+            // InternalGames.g:4222:2: rule__Conditional__Group_5__1__Impl rule__Conditional__Group_5__2
             {
             pushFollow(FOLLOW_15);
             rule__Conditional__Group_5__1__Impl();
@@ -12933,17 +12915,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__1__Impl"
-    // InternalGames.g:4235:1: rule__Conditional__Group_5__1__Impl : ( '(' ) ;
+    // InternalGames.g:4229:1: rule__Conditional__Group_5__1__Impl : ( '(' ) ;
     public final void rule__Conditional__Group_5__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4239:1: ( ( '(' ) )
-            // InternalGames.g:4240:1: ( '(' )
+            // InternalGames.g:4233:1: ( ( '(' ) )
+            // InternalGames.g:4234:1: ( '(' )
             {
-            // InternalGames.g:4240:1: ( '(' )
-            // InternalGames.g:4241:2: '('
+            // InternalGames.g:4234:1: ( '(' )
+            // InternalGames.g:4235:2: '('
             {
              before(grammarAccess.getConditionalAccess().getLeftParenthesisKeyword_5_1()); 
             match(input,41,FOLLOW_2); 
@@ -12970,14 +12952,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__2"
-    // InternalGames.g:4250:1: rule__Conditional__Group_5__2 : rule__Conditional__Group_5__2__Impl rule__Conditional__Group_5__3 ;
+    // InternalGames.g:4244:1: rule__Conditional__Group_5__2 : rule__Conditional__Group_5__2__Impl rule__Conditional__Group_5__3 ;
     public final void rule__Conditional__Group_5__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4254:1: ( rule__Conditional__Group_5__2__Impl rule__Conditional__Group_5__3 )
-            // InternalGames.g:4255:2: rule__Conditional__Group_5__2__Impl rule__Conditional__Group_5__3
+            // InternalGames.g:4248:1: ( rule__Conditional__Group_5__2__Impl rule__Conditional__Group_5__3 )
+            // InternalGames.g:4249:2: rule__Conditional__Group_5__2__Impl rule__Conditional__Group_5__3
             {
             pushFollow(FOLLOW_26);
             rule__Conditional__Group_5__2__Impl();
@@ -13008,21 +12990,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__2__Impl"
-    // InternalGames.g:4262:1: rule__Conditional__Group_5__2__Impl : ( ( rule__Conditional__ElifConditionsAssignment_5_2 ) ) ;
+    // InternalGames.g:4256:1: rule__Conditional__Group_5__2__Impl : ( ( rule__Conditional__ElifConditionsAssignment_5_2 ) ) ;
     public final void rule__Conditional__Group_5__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4266:1: ( ( ( rule__Conditional__ElifConditionsAssignment_5_2 ) ) )
-            // InternalGames.g:4267:1: ( ( rule__Conditional__ElifConditionsAssignment_5_2 ) )
+            // InternalGames.g:4260:1: ( ( ( rule__Conditional__ElifConditionsAssignment_5_2 ) ) )
+            // InternalGames.g:4261:1: ( ( rule__Conditional__ElifConditionsAssignment_5_2 ) )
             {
-            // InternalGames.g:4267:1: ( ( rule__Conditional__ElifConditionsAssignment_5_2 ) )
-            // InternalGames.g:4268:2: ( rule__Conditional__ElifConditionsAssignment_5_2 )
+            // InternalGames.g:4261:1: ( ( rule__Conditional__ElifConditionsAssignment_5_2 ) )
+            // InternalGames.g:4262:2: ( rule__Conditional__ElifConditionsAssignment_5_2 )
             {
              before(grammarAccess.getConditionalAccess().getElifConditionsAssignment_5_2()); 
-            // InternalGames.g:4269:2: ( rule__Conditional__ElifConditionsAssignment_5_2 )
-            // InternalGames.g:4269:3: rule__Conditional__ElifConditionsAssignment_5_2
+            // InternalGames.g:4263:2: ( rule__Conditional__ElifConditionsAssignment_5_2 )
+            // InternalGames.g:4263:3: rule__Conditional__ElifConditionsAssignment_5_2
             {
             pushFollow(FOLLOW_2);
             rule__Conditional__ElifConditionsAssignment_5_2();
@@ -13055,14 +13037,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__3"
-    // InternalGames.g:4277:1: rule__Conditional__Group_5__3 : rule__Conditional__Group_5__3__Impl rule__Conditional__Group_5__4 ;
+    // InternalGames.g:4271:1: rule__Conditional__Group_5__3 : rule__Conditional__Group_5__3__Impl rule__Conditional__Group_5__4 ;
     public final void rule__Conditional__Group_5__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4281:1: ( rule__Conditional__Group_5__3__Impl rule__Conditional__Group_5__4 )
-            // InternalGames.g:4282:2: rule__Conditional__Group_5__3__Impl rule__Conditional__Group_5__4
+            // InternalGames.g:4275:1: ( rule__Conditional__Group_5__3__Impl rule__Conditional__Group_5__4 )
+            // InternalGames.g:4276:2: rule__Conditional__Group_5__3__Impl rule__Conditional__Group_5__4
             {
             pushFollow(FOLLOW_6);
             rule__Conditional__Group_5__3__Impl();
@@ -13093,17 +13075,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__3__Impl"
-    // InternalGames.g:4289:1: rule__Conditional__Group_5__3__Impl : ( ')' ) ;
+    // InternalGames.g:4283:1: rule__Conditional__Group_5__3__Impl : ( ')' ) ;
     public final void rule__Conditional__Group_5__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4293:1: ( ( ')' ) )
-            // InternalGames.g:4294:1: ( ')' )
+            // InternalGames.g:4287:1: ( ( ')' ) )
+            // InternalGames.g:4288:1: ( ')' )
             {
-            // InternalGames.g:4294:1: ( ')' )
-            // InternalGames.g:4295:2: ')'
+            // InternalGames.g:4288:1: ( ')' )
+            // InternalGames.g:4289:2: ')'
             {
              before(grammarAccess.getConditionalAccess().getRightParenthesisKeyword_5_3()); 
             match(input,43,FOLLOW_2); 
@@ -13130,14 +13112,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__4"
-    // InternalGames.g:4304:1: rule__Conditional__Group_5__4 : rule__Conditional__Group_5__4__Impl ;
+    // InternalGames.g:4298:1: rule__Conditional__Group_5__4 : rule__Conditional__Group_5__4__Impl ;
     public final void rule__Conditional__Group_5__4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4308:1: ( rule__Conditional__Group_5__4__Impl )
-            // InternalGames.g:4309:2: rule__Conditional__Group_5__4__Impl
+            // InternalGames.g:4302:1: ( rule__Conditional__Group_5__4__Impl )
+            // InternalGames.g:4303:2: rule__Conditional__Group_5__4__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Conditional__Group_5__4__Impl();
@@ -13163,21 +13145,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_5__4__Impl"
-    // InternalGames.g:4315:1: rule__Conditional__Group_5__4__Impl : ( ( rule__Conditional__ElifBlocksAssignment_5_4 ) ) ;
+    // InternalGames.g:4309:1: rule__Conditional__Group_5__4__Impl : ( ( rule__Conditional__ElifBlocksAssignment_5_4 ) ) ;
     public final void rule__Conditional__Group_5__4__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4319:1: ( ( ( rule__Conditional__ElifBlocksAssignment_5_4 ) ) )
-            // InternalGames.g:4320:1: ( ( rule__Conditional__ElifBlocksAssignment_5_4 ) )
+            // InternalGames.g:4313:1: ( ( ( rule__Conditional__ElifBlocksAssignment_5_4 ) ) )
+            // InternalGames.g:4314:1: ( ( rule__Conditional__ElifBlocksAssignment_5_4 ) )
             {
-            // InternalGames.g:4320:1: ( ( rule__Conditional__ElifBlocksAssignment_5_4 ) )
-            // InternalGames.g:4321:2: ( rule__Conditional__ElifBlocksAssignment_5_4 )
+            // InternalGames.g:4314:1: ( ( rule__Conditional__ElifBlocksAssignment_5_4 ) )
+            // InternalGames.g:4315:2: ( rule__Conditional__ElifBlocksAssignment_5_4 )
             {
              before(grammarAccess.getConditionalAccess().getElifBlocksAssignment_5_4()); 
-            // InternalGames.g:4322:2: ( rule__Conditional__ElifBlocksAssignment_5_4 )
-            // InternalGames.g:4322:3: rule__Conditional__ElifBlocksAssignment_5_4
+            // InternalGames.g:4316:2: ( rule__Conditional__ElifBlocksAssignment_5_4 )
+            // InternalGames.g:4316:3: rule__Conditional__ElifBlocksAssignment_5_4
             {
             pushFollow(FOLLOW_2);
             rule__Conditional__ElifBlocksAssignment_5_4();
@@ -13210,14 +13192,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_6__0"
-    // InternalGames.g:4331:1: rule__Conditional__Group_6__0 : rule__Conditional__Group_6__0__Impl rule__Conditional__Group_6__1 ;
+    // InternalGames.g:4325:1: rule__Conditional__Group_6__0 : rule__Conditional__Group_6__0__Impl rule__Conditional__Group_6__1 ;
     public final void rule__Conditional__Group_6__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4335:1: ( rule__Conditional__Group_6__0__Impl rule__Conditional__Group_6__1 )
-            // InternalGames.g:4336:2: rule__Conditional__Group_6__0__Impl rule__Conditional__Group_6__1
+            // InternalGames.g:4329:1: ( rule__Conditional__Group_6__0__Impl rule__Conditional__Group_6__1 )
+            // InternalGames.g:4330:2: rule__Conditional__Group_6__0__Impl rule__Conditional__Group_6__1
             {
             pushFollow(FOLLOW_6);
             rule__Conditional__Group_6__0__Impl();
@@ -13248,17 +13230,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_6__0__Impl"
-    // InternalGames.g:4343:1: rule__Conditional__Group_6__0__Impl : ( 'else' ) ;
+    // InternalGames.g:4337:1: rule__Conditional__Group_6__0__Impl : ( 'else' ) ;
     public final void rule__Conditional__Group_6__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4347:1: ( ( 'else' ) )
-            // InternalGames.g:4348:1: ( 'else' )
+            // InternalGames.g:4341:1: ( ( 'else' ) )
+            // InternalGames.g:4342:1: ( 'else' )
             {
-            // InternalGames.g:4348:1: ( 'else' )
-            // InternalGames.g:4349:2: 'else'
+            // InternalGames.g:4342:1: ( 'else' )
+            // InternalGames.g:4343:2: 'else'
             {
              before(grammarAccess.getConditionalAccess().getElseKeyword_6_0()); 
             match(input,51,FOLLOW_2); 
@@ -13285,14 +13267,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_6__1"
-    // InternalGames.g:4358:1: rule__Conditional__Group_6__1 : rule__Conditional__Group_6__1__Impl ;
+    // InternalGames.g:4352:1: rule__Conditional__Group_6__1 : rule__Conditional__Group_6__1__Impl ;
     public final void rule__Conditional__Group_6__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4362:1: ( rule__Conditional__Group_6__1__Impl )
-            // InternalGames.g:4363:2: rule__Conditional__Group_6__1__Impl
+            // InternalGames.g:4356:1: ( rule__Conditional__Group_6__1__Impl )
+            // InternalGames.g:4357:2: rule__Conditional__Group_6__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Conditional__Group_6__1__Impl();
@@ -13318,21 +13300,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__Group_6__1__Impl"
-    // InternalGames.g:4369:1: rule__Conditional__Group_6__1__Impl : ( ( rule__Conditional__ElseBlockAssignment_6_1 ) ) ;
+    // InternalGames.g:4363:1: rule__Conditional__Group_6__1__Impl : ( ( rule__Conditional__ElseBlockAssignment_6_1 ) ) ;
     public final void rule__Conditional__Group_6__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4373:1: ( ( ( rule__Conditional__ElseBlockAssignment_6_1 ) ) )
-            // InternalGames.g:4374:1: ( ( rule__Conditional__ElseBlockAssignment_6_1 ) )
+            // InternalGames.g:4367:1: ( ( ( rule__Conditional__ElseBlockAssignment_6_1 ) ) )
+            // InternalGames.g:4368:1: ( ( rule__Conditional__ElseBlockAssignment_6_1 ) )
             {
-            // InternalGames.g:4374:1: ( ( rule__Conditional__ElseBlockAssignment_6_1 ) )
-            // InternalGames.g:4375:2: ( rule__Conditional__ElseBlockAssignment_6_1 )
+            // InternalGames.g:4368:1: ( ( rule__Conditional__ElseBlockAssignment_6_1 ) )
+            // InternalGames.g:4369:2: ( rule__Conditional__ElseBlockAssignment_6_1 )
             {
              before(grammarAccess.getConditionalAccess().getElseBlockAssignment_6_1()); 
-            // InternalGames.g:4376:2: ( rule__Conditional__ElseBlockAssignment_6_1 )
-            // InternalGames.g:4376:3: rule__Conditional__ElseBlockAssignment_6_1
+            // InternalGames.g:4370:2: ( rule__Conditional__ElseBlockAssignment_6_1 )
+            // InternalGames.g:4370:3: rule__Conditional__ElseBlockAssignment_6_1
             {
             pushFollow(FOLLOW_2);
             rule__Conditional__ElseBlockAssignment_6_1();
@@ -13365,14 +13347,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_0__0"
-    // InternalGames.g:4385:1: rule__LValue__Group_0__0 : rule__LValue__Group_0__0__Impl rule__LValue__Group_0__1 ;
+    // InternalGames.g:4379:1: rule__LValue__Group_0__0 : rule__LValue__Group_0__0__Impl rule__LValue__Group_0__1 ;
     public final void rule__LValue__Group_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4389:1: ( rule__LValue__Group_0__0__Impl rule__LValue__Group_0__1 )
-            // InternalGames.g:4390:2: rule__LValue__Group_0__0__Impl rule__LValue__Group_0__1
+            // InternalGames.g:4383:1: ( rule__LValue__Group_0__0__Impl rule__LValue__Group_0__1 )
+            // InternalGames.g:4384:2: rule__LValue__Group_0__0__Impl rule__LValue__Group_0__1
             {
             pushFollow(FOLLOW_5);
             rule__LValue__Group_0__0__Impl();
@@ -13403,21 +13385,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_0__0__Impl"
-    // InternalGames.g:4397:1: rule__LValue__Group_0__0__Impl : ( () ) ;
+    // InternalGames.g:4391:1: rule__LValue__Group_0__0__Impl : ( () ) ;
     public final void rule__LValue__Group_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4401:1: ( ( () ) )
-            // InternalGames.g:4402:1: ( () )
+            // InternalGames.g:4395:1: ( ( () ) )
+            // InternalGames.g:4396:1: ( () )
             {
-            // InternalGames.g:4402:1: ( () )
-            // InternalGames.g:4403:2: ()
+            // InternalGames.g:4396:1: ( () )
+            // InternalGames.g:4397:2: ()
             {
              before(grammarAccess.getLValueAccess().getPlayerHealthLValueAction_0_0()); 
-            // InternalGames.g:4404:2: ()
-            // InternalGames.g:4404:3: 
+            // InternalGames.g:4398:2: ()
+            // InternalGames.g:4398:3: 
             {
             }
 
@@ -13440,14 +13422,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_0__1"
-    // InternalGames.g:4412:1: rule__LValue__Group_0__1 : rule__LValue__Group_0__1__Impl rule__LValue__Group_0__2 ;
+    // InternalGames.g:4406:1: rule__LValue__Group_0__1 : rule__LValue__Group_0__1__Impl rule__LValue__Group_0__2 ;
     public final void rule__LValue__Group_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4416:1: ( rule__LValue__Group_0__1__Impl rule__LValue__Group_0__2 )
-            // InternalGames.g:4417:2: rule__LValue__Group_0__1__Impl rule__LValue__Group_0__2
+            // InternalGames.g:4410:1: ( rule__LValue__Group_0__1__Impl rule__LValue__Group_0__2 )
+            // InternalGames.g:4411:2: rule__LValue__Group_0__1__Impl rule__LValue__Group_0__2
             {
             pushFollow(FOLLOW_39);
             rule__LValue__Group_0__1__Impl();
@@ -13478,21 +13460,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_0__1__Impl"
-    // InternalGames.g:4424:1: rule__LValue__Group_0__1__Impl : ( ( rule__LValue__PlayerAssignment_0_1 ) ) ;
+    // InternalGames.g:4418:1: rule__LValue__Group_0__1__Impl : ( ( rule__LValue__PlayerAssignment_0_1 ) ) ;
     public final void rule__LValue__Group_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4428:1: ( ( ( rule__LValue__PlayerAssignment_0_1 ) ) )
-            // InternalGames.g:4429:1: ( ( rule__LValue__PlayerAssignment_0_1 ) )
+            // InternalGames.g:4422:1: ( ( ( rule__LValue__PlayerAssignment_0_1 ) ) )
+            // InternalGames.g:4423:1: ( ( rule__LValue__PlayerAssignment_0_1 ) )
             {
-            // InternalGames.g:4429:1: ( ( rule__LValue__PlayerAssignment_0_1 ) )
-            // InternalGames.g:4430:2: ( rule__LValue__PlayerAssignment_0_1 )
+            // InternalGames.g:4423:1: ( ( rule__LValue__PlayerAssignment_0_1 ) )
+            // InternalGames.g:4424:2: ( rule__LValue__PlayerAssignment_0_1 )
             {
              before(grammarAccess.getLValueAccess().getPlayerAssignment_0_1()); 
-            // InternalGames.g:4431:2: ( rule__LValue__PlayerAssignment_0_1 )
-            // InternalGames.g:4431:3: rule__LValue__PlayerAssignment_0_1
+            // InternalGames.g:4425:2: ( rule__LValue__PlayerAssignment_0_1 )
+            // InternalGames.g:4425:3: rule__LValue__PlayerAssignment_0_1
             {
             pushFollow(FOLLOW_2);
             rule__LValue__PlayerAssignment_0_1();
@@ -13525,14 +13507,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_0__2"
-    // InternalGames.g:4439:1: rule__LValue__Group_0__2 : rule__LValue__Group_0__2__Impl rule__LValue__Group_0__3 ;
+    // InternalGames.g:4433:1: rule__LValue__Group_0__2 : rule__LValue__Group_0__2__Impl rule__LValue__Group_0__3 ;
     public final void rule__LValue__Group_0__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4443:1: ( rule__LValue__Group_0__2__Impl rule__LValue__Group_0__3 )
-            // InternalGames.g:4444:2: rule__LValue__Group_0__2__Impl rule__LValue__Group_0__3
+            // InternalGames.g:4437:1: ( rule__LValue__Group_0__2__Impl rule__LValue__Group_0__3 )
+            // InternalGames.g:4438:2: rule__LValue__Group_0__2__Impl rule__LValue__Group_0__3
             {
             pushFollow(FOLLOW_40);
             rule__LValue__Group_0__2__Impl();
@@ -13563,17 +13545,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_0__2__Impl"
-    // InternalGames.g:4451:1: rule__LValue__Group_0__2__Impl : ( '.' ) ;
+    // InternalGames.g:4445:1: rule__LValue__Group_0__2__Impl : ( '.' ) ;
     public final void rule__LValue__Group_0__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4455:1: ( ( '.' ) )
-            // InternalGames.g:4456:1: ( '.' )
+            // InternalGames.g:4449:1: ( ( '.' ) )
+            // InternalGames.g:4450:1: ( '.' )
             {
-            // InternalGames.g:4456:1: ( '.' )
-            // InternalGames.g:4457:2: '.'
+            // InternalGames.g:4450:1: ( '.' )
+            // InternalGames.g:4451:2: '.'
             {
              before(grammarAccess.getLValueAccess().getFullStopKeyword_0_2()); 
             match(input,52,FOLLOW_2); 
@@ -13600,14 +13582,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_0__3"
-    // InternalGames.g:4466:1: rule__LValue__Group_0__3 : rule__LValue__Group_0__3__Impl ;
+    // InternalGames.g:4460:1: rule__LValue__Group_0__3 : rule__LValue__Group_0__3__Impl ;
     public final void rule__LValue__Group_0__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4470:1: ( rule__LValue__Group_0__3__Impl )
-            // InternalGames.g:4471:2: rule__LValue__Group_0__3__Impl
+            // InternalGames.g:4464:1: ( rule__LValue__Group_0__3__Impl )
+            // InternalGames.g:4465:2: rule__LValue__Group_0__3__Impl
             {
             pushFollow(FOLLOW_2);
             rule__LValue__Group_0__3__Impl();
@@ -13633,17 +13615,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_0__3__Impl"
-    // InternalGames.g:4477:1: rule__LValue__Group_0__3__Impl : ( 'health' ) ;
+    // InternalGames.g:4471:1: rule__LValue__Group_0__3__Impl : ( 'health' ) ;
     public final void rule__LValue__Group_0__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4481:1: ( ( 'health' ) )
-            // InternalGames.g:4482:1: ( 'health' )
+            // InternalGames.g:4475:1: ( ( 'health' ) )
+            // InternalGames.g:4476:1: ( 'health' )
             {
-            // InternalGames.g:4482:1: ( 'health' )
-            // InternalGames.g:4483:2: 'health'
+            // InternalGames.g:4476:1: ( 'health' )
+            // InternalGames.g:4477:2: 'health'
             {
              before(grammarAccess.getLValueAccess().getHealthKeyword_0_3()); 
             match(input,32,FOLLOW_2); 
@@ -13670,14 +13652,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_1__0"
-    // InternalGames.g:4493:1: rule__LValue__Group_1__0 : rule__LValue__Group_1__0__Impl rule__LValue__Group_1__1 ;
+    // InternalGames.g:4487:1: rule__LValue__Group_1__0 : rule__LValue__Group_1__0__Impl rule__LValue__Group_1__1 ;
     public final void rule__LValue__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4497:1: ( rule__LValue__Group_1__0__Impl rule__LValue__Group_1__1 )
-            // InternalGames.g:4498:2: rule__LValue__Group_1__0__Impl rule__LValue__Group_1__1
+            // InternalGames.g:4491:1: ( rule__LValue__Group_1__0__Impl rule__LValue__Group_1__1 )
+            // InternalGames.g:4492:2: rule__LValue__Group_1__0__Impl rule__LValue__Group_1__1
             {
             pushFollow(FOLLOW_5);
             rule__LValue__Group_1__0__Impl();
@@ -13708,21 +13690,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_1__0__Impl"
-    // InternalGames.g:4505:1: rule__LValue__Group_1__0__Impl : ( () ) ;
+    // InternalGames.g:4499:1: rule__LValue__Group_1__0__Impl : ( () ) ;
     public final void rule__LValue__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4509:1: ( ( () ) )
-            // InternalGames.g:4510:1: ( () )
+            // InternalGames.g:4503:1: ( ( () ) )
+            // InternalGames.g:4504:1: ( () )
             {
-            // InternalGames.g:4510:1: ( () )
-            // InternalGames.g:4511:2: ()
+            // InternalGames.g:4504:1: ( () )
+            // InternalGames.g:4505:2: ()
             {
              before(grammarAccess.getLValueAccess().getPlayerVarLValueAction_1_0()); 
-            // InternalGames.g:4512:2: ()
-            // InternalGames.g:4512:3: 
+            // InternalGames.g:4506:2: ()
+            // InternalGames.g:4506:3: 
             {
             }
 
@@ -13745,14 +13727,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_1__1"
-    // InternalGames.g:4520:1: rule__LValue__Group_1__1 : rule__LValue__Group_1__1__Impl rule__LValue__Group_1__2 ;
+    // InternalGames.g:4514:1: rule__LValue__Group_1__1 : rule__LValue__Group_1__1__Impl rule__LValue__Group_1__2 ;
     public final void rule__LValue__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4524:1: ( rule__LValue__Group_1__1__Impl rule__LValue__Group_1__2 )
-            // InternalGames.g:4525:2: rule__LValue__Group_1__1__Impl rule__LValue__Group_1__2
+            // InternalGames.g:4518:1: ( rule__LValue__Group_1__1__Impl rule__LValue__Group_1__2 )
+            // InternalGames.g:4519:2: rule__LValue__Group_1__1__Impl rule__LValue__Group_1__2
             {
             pushFollow(FOLLOW_39);
             rule__LValue__Group_1__1__Impl();
@@ -13783,21 +13765,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_1__1__Impl"
-    // InternalGames.g:4532:1: rule__LValue__Group_1__1__Impl : ( ( rule__LValue__PlayerAssignment_1_1 ) ) ;
+    // InternalGames.g:4526:1: rule__LValue__Group_1__1__Impl : ( ( rule__LValue__PlayerAssignment_1_1 ) ) ;
     public final void rule__LValue__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4536:1: ( ( ( rule__LValue__PlayerAssignment_1_1 ) ) )
-            // InternalGames.g:4537:1: ( ( rule__LValue__PlayerAssignment_1_1 ) )
+            // InternalGames.g:4530:1: ( ( ( rule__LValue__PlayerAssignment_1_1 ) ) )
+            // InternalGames.g:4531:1: ( ( rule__LValue__PlayerAssignment_1_1 ) )
             {
-            // InternalGames.g:4537:1: ( ( rule__LValue__PlayerAssignment_1_1 ) )
-            // InternalGames.g:4538:2: ( rule__LValue__PlayerAssignment_1_1 )
+            // InternalGames.g:4531:1: ( ( rule__LValue__PlayerAssignment_1_1 ) )
+            // InternalGames.g:4532:2: ( rule__LValue__PlayerAssignment_1_1 )
             {
              before(grammarAccess.getLValueAccess().getPlayerAssignment_1_1()); 
-            // InternalGames.g:4539:2: ( rule__LValue__PlayerAssignment_1_1 )
-            // InternalGames.g:4539:3: rule__LValue__PlayerAssignment_1_1
+            // InternalGames.g:4533:2: ( rule__LValue__PlayerAssignment_1_1 )
+            // InternalGames.g:4533:3: rule__LValue__PlayerAssignment_1_1
             {
             pushFollow(FOLLOW_2);
             rule__LValue__PlayerAssignment_1_1();
@@ -13830,14 +13812,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_1__2"
-    // InternalGames.g:4547:1: rule__LValue__Group_1__2 : rule__LValue__Group_1__2__Impl rule__LValue__Group_1__3 ;
+    // InternalGames.g:4541:1: rule__LValue__Group_1__2 : rule__LValue__Group_1__2__Impl rule__LValue__Group_1__3 ;
     public final void rule__LValue__Group_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4551:1: ( rule__LValue__Group_1__2__Impl rule__LValue__Group_1__3 )
-            // InternalGames.g:4552:2: rule__LValue__Group_1__2__Impl rule__LValue__Group_1__3
+            // InternalGames.g:4545:1: ( rule__LValue__Group_1__2__Impl rule__LValue__Group_1__3 )
+            // InternalGames.g:4546:2: rule__LValue__Group_1__2__Impl rule__LValue__Group_1__3
             {
             pushFollow(FOLLOW_5);
             rule__LValue__Group_1__2__Impl();
@@ -13868,17 +13850,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_1__2__Impl"
-    // InternalGames.g:4559:1: rule__LValue__Group_1__2__Impl : ( '.' ) ;
+    // InternalGames.g:4553:1: rule__LValue__Group_1__2__Impl : ( '.' ) ;
     public final void rule__LValue__Group_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4563:1: ( ( '.' ) )
-            // InternalGames.g:4564:1: ( '.' )
+            // InternalGames.g:4557:1: ( ( '.' ) )
+            // InternalGames.g:4558:1: ( '.' )
             {
-            // InternalGames.g:4564:1: ( '.' )
-            // InternalGames.g:4565:2: '.'
+            // InternalGames.g:4558:1: ( '.' )
+            // InternalGames.g:4559:2: '.'
             {
              before(grammarAccess.getLValueAccess().getFullStopKeyword_1_2()); 
             match(input,52,FOLLOW_2); 
@@ -13905,14 +13887,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_1__3"
-    // InternalGames.g:4574:1: rule__LValue__Group_1__3 : rule__LValue__Group_1__3__Impl ;
+    // InternalGames.g:4568:1: rule__LValue__Group_1__3 : rule__LValue__Group_1__3__Impl ;
     public final void rule__LValue__Group_1__3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4578:1: ( rule__LValue__Group_1__3__Impl )
-            // InternalGames.g:4579:2: rule__LValue__Group_1__3__Impl
+            // InternalGames.g:4572:1: ( rule__LValue__Group_1__3__Impl )
+            // InternalGames.g:4573:2: rule__LValue__Group_1__3__Impl
             {
             pushFollow(FOLLOW_2);
             rule__LValue__Group_1__3__Impl();
@@ -13938,21 +13920,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_1__3__Impl"
-    // InternalGames.g:4585:1: rule__LValue__Group_1__3__Impl : ( ( rule__LValue__VarNameAssignment_1_3 ) ) ;
+    // InternalGames.g:4579:1: rule__LValue__Group_1__3__Impl : ( ( rule__LValue__VarNameAssignment_1_3 ) ) ;
     public final void rule__LValue__Group_1__3__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4589:1: ( ( ( rule__LValue__VarNameAssignment_1_3 ) ) )
-            // InternalGames.g:4590:1: ( ( rule__LValue__VarNameAssignment_1_3 ) )
+            // InternalGames.g:4583:1: ( ( ( rule__LValue__VarNameAssignment_1_3 ) ) )
+            // InternalGames.g:4584:1: ( ( rule__LValue__VarNameAssignment_1_3 ) )
             {
-            // InternalGames.g:4590:1: ( ( rule__LValue__VarNameAssignment_1_3 ) )
-            // InternalGames.g:4591:2: ( rule__LValue__VarNameAssignment_1_3 )
+            // InternalGames.g:4584:1: ( ( rule__LValue__VarNameAssignment_1_3 ) )
+            // InternalGames.g:4585:2: ( rule__LValue__VarNameAssignment_1_3 )
             {
              before(grammarAccess.getLValueAccess().getVarNameAssignment_1_3()); 
-            // InternalGames.g:4592:2: ( rule__LValue__VarNameAssignment_1_3 )
-            // InternalGames.g:4592:3: rule__LValue__VarNameAssignment_1_3
+            // InternalGames.g:4586:2: ( rule__LValue__VarNameAssignment_1_3 )
+            // InternalGames.g:4586:3: rule__LValue__VarNameAssignment_1_3
             {
             pushFollow(FOLLOW_2);
             rule__LValue__VarNameAssignment_1_3();
@@ -13985,14 +13967,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_2__0"
-    // InternalGames.g:4601:1: rule__LValue__Group_2__0 : rule__LValue__Group_2__0__Impl rule__LValue__Group_2__1 ;
+    // InternalGames.g:4595:1: rule__LValue__Group_2__0 : rule__LValue__Group_2__0__Impl rule__LValue__Group_2__1 ;
     public final void rule__LValue__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4605:1: ( rule__LValue__Group_2__0__Impl rule__LValue__Group_2__1 )
-            // InternalGames.g:4606:2: rule__LValue__Group_2__0__Impl rule__LValue__Group_2__1
+            // InternalGames.g:4599:1: ( rule__LValue__Group_2__0__Impl rule__LValue__Group_2__1 )
+            // InternalGames.g:4600:2: rule__LValue__Group_2__0__Impl rule__LValue__Group_2__1
             {
             pushFollow(FOLLOW_5);
             rule__LValue__Group_2__0__Impl();
@@ -14023,21 +14005,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_2__0__Impl"
-    // InternalGames.g:4613:1: rule__LValue__Group_2__0__Impl : ( () ) ;
+    // InternalGames.g:4607:1: rule__LValue__Group_2__0__Impl : ( () ) ;
     public final void rule__LValue__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4617:1: ( ( () ) )
-            // InternalGames.g:4618:1: ( () )
+            // InternalGames.g:4611:1: ( ( () ) )
+            // InternalGames.g:4612:1: ( () )
             {
-            // InternalGames.g:4618:1: ( () )
-            // InternalGames.g:4619:2: ()
+            // InternalGames.g:4612:1: ( () )
+            // InternalGames.g:4613:2: ()
             {
              before(grammarAccess.getLValueAccess().getVarLValueAction_2_0()); 
-            // InternalGames.g:4620:2: ()
-            // InternalGames.g:4620:3: 
+            // InternalGames.g:4614:2: ()
+            // InternalGames.g:4614:3: 
             {
             }
 
@@ -14060,14 +14042,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_2__1"
-    // InternalGames.g:4628:1: rule__LValue__Group_2__1 : rule__LValue__Group_2__1__Impl ;
+    // InternalGames.g:4622:1: rule__LValue__Group_2__1 : rule__LValue__Group_2__1__Impl ;
     public final void rule__LValue__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4632:1: ( rule__LValue__Group_2__1__Impl )
-            // InternalGames.g:4633:2: rule__LValue__Group_2__1__Impl
+            // InternalGames.g:4626:1: ( rule__LValue__Group_2__1__Impl )
+            // InternalGames.g:4627:2: rule__LValue__Group_2__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__LValue__Group_2__1__Impl();
@@ -14093,21 +14075,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__Group_2__1__Impl"
-    // InternalGames.g:4639:1: rule__LValue__Group_2__1__Impl : ( ( rule__LValue__VarNameAssignment_2_1 ) ) ;
+    // InternalGames.g:4633:1: rule__LValue__Group_2__1__Impl : ( ( rule__LValue__VarNameAssignment_2_1 ) ) ;
     public final void rule__LValue__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4643:1: ( ( ( rule__LValue__VarNameAssignment_2_1 ) ) )
-            // InternalGames.g:4644:1: ( ( rule__LValue__VarNameAssignment_2_1 ) )
+            // InternalGames.g:4637:1: ( ( ( rule__LValue__VarNameAssignment_2_1 ) ) )
+            // InternalGames.g:4638:1: ( ( rule__LValue__VarNameAssignment_2_1 ) )
             {
-            // InternalGames.g:4644:1: ( ( rule__LValue__VarNameAssignment_2_1 ) )
-            // InternalGames.g:4645:2: ( rule__LValue__VarNameAssignment_2_1 )
+            // InternalGames.g:4638:1: ( ( rule__LValue__VarNameAssignment_2_1 ) )
+            // InternalGames.g:4639:2: ( rule__LValue__VarNameAssignment_2_1 )
             {
              before(grammarAccess.getLValueAccess().getVarNameAssignment_2_1()); 
-            // InternalGames.g:4646:2: ( rule__LValue__VarNameAssignment_2_1 )
-            // InternalGames.g:4646:3: rule__LValue__VarNameAssignment_2_1
+            // InternalGames.g:4640:2: ( rule__LValue__VarNameAssignment_2_1 )
+            // InternalGames.g:4640:3: rule__LValue__VarNameAssignment_2_1
             {
             pushFollow(FOLLOW_2);
             rule__LValue__VarNameAssignment_2_1();
@@ -14140,14 +14122,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group__0"
-    // InternalGames.g:4655:1: rule__OrExpression__Group__0 : rule__OrExpression__Group__0__Impl rule__OrExpression__Group__1 ;
+    // InternalGames.g:4649:1: rule__OrExpression__Group__0 : rule__OrExpression__Group__0__Impl rule__OrExpression__Group__1 ;
     public final void rule__OrExpression__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4659:1: ( rule__OrExpression__Group__0__Impl rule__OrExpression__Group__1 )
-            // InternalGames.g:4660:2: rule__OrExpression__Group__0__Impl rule__OrExpression__Group__1
+            // InternalGames.g:4653:1: ( rule__OrExpression__Group__0__Impl rule__OrExpression__Group__1 )
+            // InternalGames.g:4654:2: rule__OrExpression__Group__0__Impl rule__OrExpression__Group__1
             {
             pushFollow(FOLLOW_41);
             rule__OrExpression__Group__0__Impl();
@@ -14178,17 +14160,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group__0__Impl"
-    // InternalGames.g:4667:1: rule__OrExpression__Group__0__Impl : ( ruleAndExpression ) ;
+    // InternalGames.g:4661:1: rule__OrExpression__Group__0__Impl : ( ruleAndExpression ) ;
     public final void rule__OrExpression__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4671:1: ( ( ruleAndExpression ) )
-            // InternalGames.g:4672:1: ( ruleAndExpression )
+            // InternalGames.g:4665:1: ( ( ruleAndExpression ) )
+            // InternalGames.g:4666:1: ( ruleAndExpression )
             {
-            // InternalGames.g:4672:1: ( ruleAndExpression )
-            // InternalGames.g:4673:2: ruleAndExpression
+            // InternalGames.g:4666:1: ( ruleAndExpression )
+            // InternalGames.g:4667:2: ruleAndExpression
             {
              before(grammarAccess.getOrExpressionAccess().getAndExpressionParserRuleCall_0()); 
             pushFollow(FOLLOW_2);
@@ -14219,14 +14201,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group__1"
-    // InternalGames.g:4682:1: rule__OrExpression__Group__1 : rule__OrExpression__Group__1__Impl ;
+    // InternalGames.g:4676:1: rule__OrExpression__Group__1 : rule__OrExpression__Group__1__Impl ;
     public final void rule__OrExpression__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4686:1: ( rule__OrExpression__Group__1__Impl )
-            // InternalGames.g:4687:2: rule__OrExpression__Group__1__Impl
+            // InternalGames.g:4680:1: ( rule__OrExpression__Group__1__Impl )
+            // InternalGames.g:4681:2: rule__OrExpression__Group__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__OrExpression__Group__1__Impl();
@@ -14252,20 +14234,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group__1__Impl"
-    // InternalGames.g:4693:1: rule__OrExpression__Group__1__Impl : ( ( rule__OrExpression__Group_1__0 )* ) ;
+    // InternalGames.g:4687:1: rule__OrExpression__Group__1__Impl : ( ( rule__OrExpression__Group_1__0 )* ) ;
     public final void rule__OrExpression__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4697:1: ( ( ( rule__OrExpression__Group_1__0 )* ) )
-            // InternalGames.g:4698:1: ( ( rule__OrExpression__Group_1__0 )* )
+            // InternalGames.g:4691:1: ( ( ( rule__OrExpression__Group_1__0 )* ) )
+            // InternalGames.g:4692:1: ( ( rule__OrExpression__Group_1__0 )* )
             {
-            // InternalGames.g:4698:1: ( ( rule__OrExpression__Group_1__0 )* )
-            // InternalGames.g:4699:2: ( rule__OrExpression__Group_1__0 )*
+            // InternalGames.g:4692:1: ( ( rule__OrExpression__Group_1__0 )* )
+            // InternalGames.g:4693:2: ( rule__OrExpression__Group_1__0 )*
             {
              before(grammarAccess.getOrExpressionAccess().getGroup_1()); 
-            // InternalGames.g:4700:2: ( rule__OrExpression__Group_1__0 )*
+            // InternalGames.g:4694:2: ( rule__OrExpression__Group_1__0 )*
             loop27:
             do {
                 int alt27=2;
@@ -14278,7 +14260,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt27) {
             	case 1 :
-            	    // InternalGames.g:4700:3: rule__OrExpression__Group_1__0
+            	    // InternalGames.g:4694:3: rule__OrExpression__Group_1__0
             	    {
             	    pushFollow(FOLLOW_42);
             	    rule__OrExpression__Group_1__0();
@@ -14317,14 +14299,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group_1__0"
-    // InternalGames.g:4709:1: rule__OrExpression__Group_1__0 : rule__OrExpression__Group_1__0__Impl rule__OrExpression__Group_1__1 ;
+    // InternalGames.g:4703:1: rule__OrExpression__Group_1__0 : rule__OrExpression__Group_1__0__Impl rule__OrExpression__Group_1__1 ;
     public final void rule__OrExpression__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4713:1: ( rule__OrExpression__Group_1__0__Impl rule__OrExpression__Group_1__1 )
-            // InternalGames.g:4714:2: rule__OrExpression__Group_1__0__Impl rule__OrExpression__Group_1__1
+            // InternalGames.g:4707:1: ( rule__OrExpression__Group_1__0__Impl rule__OrExpression__Group_1__1 )
+            // InternalGames.g:4708:2: rule__OrExpression__Group_1__0__Impl rule__OrExpression__Group_1__1
             {
             pushFollow(FOLLOW_41);
             rule__OrExpression__Group_1__0__Impl();
@@ -14355,21 +14337,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group_1__0__Impl"
-    // InternalGames.g:4721:1: rule__OrExpression__Group_1__0__Impl : ( () ) ;
+    // InternalGames.g:4715:1: rule__OrExpression__Group_1__0__Impl : ( () ) ;
     public final void rule__OrExpression__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4725:1: ( ( () ) )
-            // InternalGames.g:4726:1: ( () )
+            // InternalGames.g:4719:1: ( ( () ) )
+            // InternalGames.g:4720:1: ( () )
             {
-            // InternalGames.g:4726:1: ( () )
-            // InternalGames.g:4727:2: ()
+            // InternalGames.g:4720:1: ( () )
+            // InternalGames.g:4721:2: ()
             {
              before(grammarAccess.getOrExpressionAccess().getOrExpressionLeftAction_1_0()); 
-            // InternalGames.g:4728:2: ()
-            // InternalGames.g:4728:3: 
+            // InternalGames.g:4722:2: ()
+            // InternalGames.g:4722:3: 
             {
             }
 
@@ -14392,14 +14374,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group_1__1"
-    // InternalGames.g:4736:1: rule__OrExpression__Group_1__1 : rule__OrExpression__Group_1__1__Impl rule__OrExpression__Group_1__2 ;
+    // InternalGames.g:4730:1: rule__OrExpression__Group_1__1 : rule__OrExpression__Group_1__1__Impl rule__OrExpression__Group_1__2 ;
     public final void rule__OrExpression__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4740:1: ( rule__OrExpression__Group_1__1__Impl rule__OrExpression__Group_1__2 )
-            // InternalGames.g:4741:2: rule__OrExpression__Group_1__1__Impl rule__OrExpression__Group_1__2
+            // InternalGames.g:4734:1: ( rule__OrExpression__Group_1__1__Impl rule__OrExpression__Group_1__2 )
+            // InternalGames.g:4735:2: rule__OrExpression__Group_1__1__Impl rule__OrExpression__Group_1__2
             {
             pushFollow(FOLLOW_15);
             rule__OrExpression__Group_1__1__Impl();
@@ -14430,17 +14412,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group_1__1__Impl"
-    // InternalGames.g:4748:1: rule__OrExpression__Group_1__1__Impl : ( 'or' ) ;
+    // InternalGames.g:4742:1: rule__OrExpression__Group_1__1__Impl : ( 'or' ) ;
     public final void rule__OrExpression__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4752:1: ( ( 'or' ) )
-            // InternalGames.g:4753:1: ( 'or' )
+            // InternalGames.g:4746:1: ( ( 'or' ) )
+            // InternalGames.g:4747:1: ( 'or' )
             {
-            // InternalGames.g:4753:1: ( 'or' )
-            // InternalGames.g:4754:2: 'or'
+            // InternalGames.g:4747:1: ( 'or' )
+            // InternalGames.g:4748:2: 'or'
             {
              before(grammarAccess.getOrExpressionAccess().getOrKeyword_1_1()); 
             match(input,53,FOLLOW_2); 
@@ -14467,14 +14449,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group_1__2"
-    // InternalGames.g:4763:1: rule__OrExpression__Group_1__2 : rule__OrExpression__Group_1__2__Impl ;
+    // InternalGames.g:4757:1: rule__OrExpression__Group_1__2 : rule__OrExpression__Group_1__2__Impl ;
     public final void rule__OrExpression__Group_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4767:1: ( rule__OrExpression__Group_1__2__Impl )
-            // InternalGames.g:4768:2: rule__OrExpression__Group_1__2__Impl
+            // InternalGames.g:4761:1: ( rule__OrExpression__Group_1__2__Impl )
+            // InternalGames.g:4762:2: rule__OrExpression__Group_1__2__Impl
             {
             pushFollow(FOLLOW_2);
             rule__OrExpression__Group_1__2__Impl();
@@ -14500,21 +14482,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__Group_1__2__Impl"
-    // InternalGames.g:4774:1: rule__OrExpression__Group_1__2__Impl : ( ( rule__OrExpression__RightAssignment_1_2 ) ) ;
+    // InternalGames.g:4768:1: rule__OrExpression__Group_1__2__Impl : ( ( rule__OrExpression__RightAssignment_1_2 ) ) ;
     public final void rule__OrExpression__Group_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4778:1: ( ( ( rule__OrExpression__RightAssignment_1_2 ) ) )
-            // InternalGames.g:4779:1: ( ( rule__OrExpression__RightAssignment_1_2 ) )
+            // InternalGames.g:4772:1: ( ( ( rule__OrExpression__RightAssignment_1_2 ) ) )
+            // InternalGames.g:4773:1: ( ( rule__OrExpression__RightAssignment_1_2 ) )
             {
-            // InternalGames.g:4779:1: ( ( rule__OrExpression__RightAssignment_1_2 ) )
-            // InternalGames.g:4780:2: ( rule__OrExpression__RightAssignment_1_2 )
+            // InternalGames.g:4773:1: ( ( rule__OrExpression__RightAssignment_1_2 ) )
+            // InternalGames.g:4774:2: ( rule__OrExpression__RightAssignment_1_2 )
             {
              before(grammarAccess.getOrExpressionAccess().getRightAssignment_1_2()); 
-            // InternalGames.g:4781:2: ( rule__OrExpression__RightAssignment_1_2 )
-            // InternalGames.g:4781:3: rule__OrExpression__RightAssignment_1_2
+            // InternalGames.g:4775:2: ( rule__OrExpression__RightAssignment_1_2 )
+            // InternalGames.g:4775:3: rule__OrExpression__RightAssignment_1_2
             {
             pushFollow(FOLLOW_2);
             rule__OrExpression__RightAssignment_1_2();
@@ -14547,14 +14529,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group__0"
-    // InternalGames.g:4790:1: rule__AndExpression__Group__0 : rule__AndExpression__Group__0__Impl rule__AndExpression__Group__1 ;
+    // InternalGames.g:4784:1: rule__AndExpression__Group__0 : rule__AndExpression__Group__0__Impl rule__AndExpression__Group__1 ;
     public final void rule__AndExpression__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4794:1: ( rule__AndExpression__Group__0__Impl rule__AndExpression__Group__1 )
-            // InternalGames.g:4795:2: rule__AndExpression__Group__0__Impl rule__AndExpression__Group__1
+            // InternalGames.g:4788:1: ( rule__AndExpression__Group__0__Impl rule__AndExpression__Group__1 )
+            // InternalGames.g:4789:2: rule__AndExpression__Group__0__Impl rule__AndExpression__Group__1
             {
             pushFollow(FOLLOW_43);
             rule__AndExpression__Group__0__Impl();
@@ -14585,17 +14567,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group__0__Impl"
-    // InternalGames.g:4802:1: rule__AndExpression__Group__0__Impl : ( ruleComparisonExpression ) ;
+    // InternalGames.g:4796:1: rule__AndExpression__Group__0__Impl : ( ruleComparisonExpression ) ;
     public final void rule__AndExpression__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4806:1: ( ( ruleComparisonExpression ) )
-            // InternalGames.g:4807:1: ( ruleComparisonExpression )
+            // InternalGames.g:4800:1: ( ( ruleComparisonExpression ) )
+            // InternalGames.g:4801:1: ( ruleComparisonExpression )
             {
-            // InternalGames.g:4807:1: ( ruleComparisonExpression )
-            // InternalGames.g:4808:2: ruleComparisonExpression
+            // InternalGames.g:4801:1: ( ruleComparisonExpression )
+            // InternalGames.g:4802:2: ruleComparisonExpression
             {
              before(grammarAccess.getAndExpressionAccess().getComparisonExpressionParserRuleCall_0()); 
             pushFollow(FOLLOW_2);
@@ -14626,14 +14608,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group__1"
-    // InternalGames.g:4817:1: rule__AndExpression__Group__1 : rule__AndExpression__Group__1__Impl ;
+    // InternalGames.g:4811:1: rule__AndExpression__Group__1 : rule__AndExpression__Group__1__Impl ;
     public final void rule__AndExpression__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4821:1: ( rule__AndExpression__Group__1__Impl )
-            // InternalGames.g:4822:2: rule__AndExpression__Group__1__Impl
+            // InternalGames.g:4815:1: ( rule__AndExpression__Group__1__Impl )
+            // InternalGames.g:4816:2: rule__AndExpression__Group__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__AndExpression__Group__1__Impl();
@@ -14659,20 +14641,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group__1__Impl"
-    // InternalGames.g:4828:1: rule__AndExpression__Group__1__Impl : ( ( rule__AndExpression__Group_1__0 )* ) ;
+    // InternalGames.g:4822:1: rule__AndExpression__Group__1__Impl : ( ( rule__AndExpression__Group_1__0 )* ) ;
     public final void rule__AndExpression__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4832:1: ( ( ( rule__AndExpression__Group_1__0 )* ) )
-            // InternalGames.g:4833:1: ( ( rule__AndExpression__Group_1__0 )* )
+            // InternalGames.g:4826:1: ( ( ( rule__AndExpression__Group_1__0 )* ) )
+            // InternalGames.g:4827:1: ( ( rule__AndExpression__Group_1__0 )* )
             {
-            // InternalGames.g:4833:1: ( ( rule__AndExpression__Group_1__0 )* )
-            // InternalGames.g:4834:2: ( rule__AndExpression__Group_1__0 )*
+            // InternalGames.g:4827:1: ( ( rule__AndExpression__Group_1__0 )* )
+            // InternalGames.g:4828:2: ( rule__AndExpression__Group_1__0 )*
             {
              before(grammarAccess.getAndExpressionAccess().getGroup_1()); 
-            // InternalGames.g:4835:2: ( rule__AndExpression__Group_1__0 )*
+            // InternalGames.g:4829:2: ( rule__AndExpression__Group_1__0 )*
             loop28:
             do {
                 int alt28=2;
@@ -14685,7 +14667,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt28) {
             	case 1 :
-            	    // InternalGames.g:4835:3: rule__AndExpression__Group_1__0
+            	    // InternalGames.g:4829:3: rule__AndExpression__Group_1__0
             	    {
             	    pushFollow(FOLLOW_44);
             	    rule__AndExpression__Group_1__0();
@@ -14724,14 +14706,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group_1__0"
-    // InternalGames.g:4844:1: rule__AndExpression__Group_1__0 : rule__AndExpression__Group_1__0__Impl rule__AndExpression__Group_1__1 ;
+    // InternalGames.g:4838:1: rule__AndExpression__Group_1__0 : rule__AndExpression__Group_1__0__Impl rule__AndExpression__Group_1__1 ;
     public final void rule__AndExpression__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4848:1: ( rule__AndExpression__Group_1__0__Impl rule__AndExpression__Group_1__1 )
-            // InternalGames.g:4849:2: rule__AndExpression__Group_1__0__Impl rule__AndExpression__Group_1__1
+            // InternalGames.g:4842:1: ( rule__AndExpression__Group_1__0__Impl rule__AndExpression__Group_1__1 )
+            // InternalGames.g:4843:2: rule__AndExpression__Group_1__0__Impl rule__AndExpression__Group_1__1
             {
             pushFollow(FOLLOW_43);
             rule__AndExpression__Group_1__0__Impl();
@@ -14762,21 +14744,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group_1__0__Impl"
-    // InternalGames.g:4856:1: rule__AndExpression__Group_1__0__Impl : ( () ) ;
+    // InternalGames.g:4850:1: rule__AndExpression__Group_1__0__Impl : ( () ) ;
     public final void rule__AndExpression__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4860:1: ( ( () ) )
-            // InternalGames.g:4861:1: ( () )
+            // InternalGames.g:4854:1: ( ( () ) )
+            // InternalGames.g:4855:1: ( () )
             {
-            // InternalGames.g:4861:1: ( () )
-            // InternalGames.g:4862:2: ()
+            // InternalGames.g:4855:1: ( () )
+            // InternalGames.g:4856:2: ()
             {
              before(grammarAccess.getAndExpressionAccess().getAndExpressionLeftAction_1_0()); 
-            // InternalGames.g:4863:2: ()
-            // InternalGames.g:4863:3: 
+            // InternalGames.g:4857:2: ()
+            // InternalGames.g:4857:3: 
             {
             }
 
@@ -14799,14 +14781,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group_1__1"
-    // InternalGames.g:4871:1: rule__AndExpression__Group_1__1 : rule__AndExpression__Group_1__1__Impl rule__AndExpression__Group_1__2 ;
+    // InternalGames.g:4865:1: rule__AndExpression__Group_1__1 : rule__AndExpression__Group_1__1__Impl rule__AndExpression__Group_1__2 ;
     public final void rule__AndExpression__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4875:1: ( rule__AndExpression__Group_1__1__Impl rule__AndExpression__Group_1__2 )
-            // InternalGames.g:4876:2: rule__AndExpression__Group_1__1__Impl rule__AndExpression__Group_1__2
+            // InternalGames.g:4869:1: ( rule__AndExpression__Group_1__1__Impl rule__AndExpression__Group_1__2 )
+            // InternalGames.g:4870:2: rule__AndExpression__Group_1__1__Impl rule__AndExpression__Group_1__2
             {
             pushFollow(FOLLOW_15);
             rule__AndExpression__Group_1__1__Impl();
@@ -14837,17 +14819,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group_1__1__Impl"
-    // InternalGames.g:4883:1: rule__AndExpression__Group_1__1__Impl : ( 'and' ) ;
+    // InternalGames.g:4877:1: rule__AndExpression__Group_1__1__Impl : ( 'and' ) ;
     public final void rule__AndExpression__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4887:1: ( ( 'and' ) )
-            // InternalGames.g:4888:1: ( 'and' )
+            // InternalGames.g:4881:1: ( ( 'and' ) )
+            // InternalGames.g:4882:1: ( 'and' )
             {
-            // InternalGames.g:4888:1: ( 'and' )
-            // InternalGames.g:4889:2: 'and'
+            // InternalGames.g:4882:1: ( 'and' )
+            // InternalGames.g:4883:2: 'and'
             {
              before(grammarAccess.getAndExpressionAccess().getAndKeyword_1_1()); 
             match(input,54,FOLLOW_2); 
@@ -14874,14 +14856,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group_1__2"
-    // InternalGames.g:4898:1: rule__AndExpression__Group_1__2 : rule__AndExpression__Group_1__2__Impl ;
+    // InternalGames.g:4892:1: rule__AndExpression__Group_1__2 : rule__AndExpression__Group_1__2__Impl ;
     public final void rule__AndExpression__Group_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4902:1: ( rule__AndExpression__Group_1__2__Impl )
-            // InternalGames.g:4903:2: rule__AndExpression__Group_1__2__Impl
+            // InternalGames.g:4896:1: ( rule__AndExpression__Group_1__2__Impl )
+            // InternalGames.g:4897:2: rule__AndExpression__Group_1__2__Impl
             {
             pushFollow(FOLLOW_2);
             rule__AndExpression__Group_1__2__Impl();
@@ -14907,21 +14889,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__Group_1__2__Impl"
-    // InternalGames.g:4909:1: rule__AndExpression__Group_1__2__Impl : ( ( rule__AndExpression__RightAssignment_1_2 ) ) ;
+    // InternalGames.g:4903:1: rule__AndExpression__Group_1__2__Impl : ( ( rule__AndExpression__RightAssignment_1_2 ) ) ;
     public final void rule__AndExpression__Group_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4913:1: ( ( ( rule__AndExpression__RightAssignment_1_2 ) ) )
-            // InternalGames.g:4914:1: ( ( rule__AndExpression__RightAssignment_1_2 ) )
+            // InternalGames.g:4907:1: ( ( ( rule__AndExpression__RightAssignment_1_2 ) ) )
+            // InternalGames.g:4908:1: ( ( rule__AndExpression__RightAssignment_1_2 ) )
             {
-            // InternalGames.g:4914:1: ( ( rule__AndExpression__RightAssignment_1_2 ) )
-            // InternalGames.g:4915:2: ( rule__AndExpression__RightAssignment_1_2 )
+            // InternalGames.g:4908:1: ( ( rule__AndExpression__RightAssignment_1_2 ) )
+            // InternalGames.g:4909:2: ( rule__AndExpression__RightAssignment_1_2 )
             {
              before(grammarAccess.getAndExpressionAccess().getRightAssignment_1_2()); 
-            // InternalGames.g:4916:2: ( rule__AndExpression__RightAssignment_1_2 )
-            // InternalGames.g:4916:3: rule__AndExpression__RightAssignment_1_2
+            // InternalGames.g:4910:2: ( rule__AndExpression__RightAssignment_1_2 )
+            // InternalGames.g:4910:3: rule__AndExpression__RightAssignment_1_2
             {
             pushFollow(FOLLOW_2);
             rule__AndExpression__RightAssignment_1_2();
@@ -14954,14 +14936,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group__0"
-    // InternalGames.g:4925:1: rule__ComparisonExpression__Group__0 : rule__ComparisonExpression__Group__0__Impl rule__ComparisonExpression__Group__1 ;
+    // InternalGames.g:4919:1: rule__ComparisonExpression__Group__0 : rule__ComparisonExpression__Group__0__Impl rule__ComparisonExpression__Group__1 ;
     public final void rule__ComparisonExpression__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4929:1: ( rule__ComparisonExpression__Group__0__Impl rule__ComparisonExpression__Group__1 )
-            // InternalGames.g:4930:2: rule__ComparisonExpression__Group__0__Impl rule__ComparisonExpression__Group__1
+            // InternalGames.g:4923:1: ( rule__ComparisonExpression__Group__0__Impl rule__ComparisonExpression__Group__1 )
+            // InternalGames.g:4924:2: rule__ComparisonExpression__Group__0__Impl rule__ComparisonExpression__Group__1
             {
             pushFollow(FOLLOW_45);
             rule__ComparisonExpression__Group__0__Impl();
@@ -14992,17 +14974,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group__0__Impl"
-    // InternalGames.g:4937:1: rule__ComparisonExpression__Group__0__Impl : ( ruleAddition ) ;
+    // InternalGames.g:4931:1: rule__ComparisonExpression__Group__0__Impl : ( ruleAddition ) ;
     public final void rule__ComparisonExpression__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4941:1: ( ( ruleAddition ) )
-            // InternalGames.g:4942:1: ( ruleAddition )
+            // InternalGames.g:4935:1: ( ( ruleAddition ) )
+            // InternalGames.g:4936:1: ( ruleAddition )
             {
-            // InternalGames.g:4942:1: ( ruleAddition )
-            // InternalGames.g:4943:2: ruleAddition
+            // InternalGames.g:4936:1: ( ruleAddition )
+            // InternalGames.g:4937:2: ruleAddition
             {
              before(grammarAccess.getComparisonExpressionAccess().getAdditionParserRuleCall_0()); 
             pushFollow(FOLLOW_2);
@@ -15033,14 +15015,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group__1"
-    // InternalGames.g:4952:1: rule__ComparisonExpression__Group__1 : rule__ComparisonExpression__Group__1__Impl ;
+    // InternalGames.g:4946:1: rule__ComparisonExpression__Group__1 : rule__ComparisonExpression__Group__1__Impl ;
     public final void rule__ComparisonExpression__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4956:1: ( rule__ComparisonExpression__Group__1__Impl )
-            // InternalGames.g:4957:2: rule__ComparisonExpression__Group__1__Impl
+            // InternalGames.g:4950:1: ( rule__ComparisonExpression__Group__1__Impl )
+            // InternalGames.g:4951:2: rule__ComparisonExpression__Group__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__ComparisonExpression__Group__1__Impl();
@@ -15066,20 +15048,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group__1__Impl"
-    // InternalGames.g:4963:1: rule__ComparisonExpression__Group__1__Impl : ( ( rule__ComparisonExpression__Group_1__0 )* ) ;
+    // InternalGames.g:4957:1: rule__ComparisonExpression__Group__1__Impl : ( ( rule__ComparisonExpression__Group_1__0 )* ) ;
     public final void rule__ComparisonExpression__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4967:1: ( ( ( rule__ComparisonExpression__Group_1__0 )* ) )
-            // InternalGames.g:4968:1: ( ( rule__ComparisonExpression__Group_1__0 )* )
+            // InternalGames.g:4961:1: ( ( ( rule__ComparisonExpression__Group_1__0 )* ) )
+            // InternalGames.g:4962:1: ( ( rule__ComparisonExpression__Group_1__0 )* )
             {
-            // InternalGames.g:4968:1: ( ( rule__ComparisonExpression__Group_1__0 )* )
-            // InternalGames.g:4969:2: ( rule__ComparisonExpression__Group_1__0 )*
+            // InternalGames.g:4962:1: ( ( rule__ComparisonExpression__Group_1__0 )* )
+            // InternalGames.g:4963:2: ( rule__ComparisonExpression__Group_1__0 )*
             {
              before(grammarAccess.getComparisonExpressionAccess().getGroup_1()); 
-            // InternalGames.g:4970:2: ( rule__ComparisonExpression__Group_1__0 )*
+            // InternalGames.g:4964:2: ( rule__ComparisonExpression__Group_1__0 )*
             loop29:
             do {
                 int alt29=2;
@@ -15092,7 +15074,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt29) {
             	case 1 :
-            	    // InternalGames.g:4970:3: rule__ComparisonExpression__Group_1__0
+            	    // InternalGames.g:4964:3: rule__ComparisonExpression__Group_1__0
             	    {
             	    pushFollow(FOLLOW_46);
             	    rule__ComparisonExpression__Group_1__0();
@@ -15131,14 +15113,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group_1__0"
-    // InternalGames.g:4979:1: rule__ComparisonExpression__Group_1__0 : rule__ComparisonExpression__Group_1__0__Impl rule__ComparisonExpression__Group_1__1 ;
+    // InternalGames.g:4973:1: rule__ComparisonExpression__Group_1__0 : rule__ComparisonExpression__Group_1__0__Impl rule__ComparisonExpression__Group_1__1 ;
     public final void rule__ComparisonExpression__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4983:1: ( rule__ComparisonExpression__Group_1__0__Impl rule__ComparisonExpression__Group_1__1 )
-            // InternalGames.g:4984:2: rule__ComparisonExpression__Group_1__0__Impl rule__ComparisonExpression__Group_1__1
+            // InternalGames.g:4977:1: ( rule__ComparisonExpression__Group_1__0__Impl rule__ComparisonExpression__Group_1__1 )
+            // InternalGames.g:4978:2: rule__ComparisonExpression__Group_1__0__Impl rule__ComparisonExpression__Group_1__1
             {
             pushFollow(FOLLOW_45);
             rule__ComparisonExpression__Group_1__0__Impl();
@@ -15169,21 +15151,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group_1__0__Impl"
-    // InternalGames.g:4991:1: rule__ComparisonExpression__Group_1__0__Impl : ( () ) ;
+    // InternalGames.g:4985:1: rule__ComparisonExpression__Group_1__0__Impl : ( () ) ;
     public final void rule__ComparisonExpression__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:4995:1: ( ( () ) )
-            // InternalGames.g:4996:1: ( () )
+            // InternalGames.g:4989:1: ( ( () ) )
+            // InternalGames.g:4990:1: ( () )
             {
-            // InternalGames.g:4996:1: ( () )
-            // InternalGames.g:4997:2: ()
+            // InternalGames.g:4990:1: ( () )
+            // InternalGames.g:4991:2: ()
             {
              before(grammarAccess.getComparisonExpressionAccess().getComparisonLeftAction_1_0()); 
-            // InternalGames.g:4998:2: ()
-            // InternalGames.g:4998:3: 
+            // InternalGames.g:4992:2: ()
+            // InternalGames.g:4992:3: 
             {
             }
 
@@ -15206,14 +15188,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group_1__1"
-    // InternalGames.g:5006:1: rule__ComparisonExpression__Group_1__1 : rule__ComparisonExpression__Group_1__1__Impl rule__ComparisonExpression__Group_1__2 ;
+    // InternalGames.g:5000:1: rule__ComparisonExpression__Group_1__1 : rule__ComparisonExpression__Group_1__1__Impl rule__ComparisonExpression__Group_1__2 ;
     public final void rule__ComparisonExpression__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5010:1: ( rule__ComparisonExpression__Group_1__1__Impl rule__ComparisonExpression__Group_1__2 )
-            // InternalGames.g:5011:2: rule__ComparisonExpression__Group_1__1__Impl rule__ComparisonExpression__Group_1__2
+            // InternalGames.g:5004:1: ( rule__ComparisonExpression__Group_1__1__Impl rule__ComparisonExpression__Group_1__2 )
+            // InternalGames.g:5005:2: rule__ComparisonExpression__Group_1__1__Impl rule__ComparisonExpression__Group_1__2
             {
             pushFollow(FOLLOW_15);
             rule__ComparisonExpression__Group_1__1__Impl();
@@ -15244,21 +15226,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group_1__1__Impl"
-    // InternalGames.g:5018:1: rule__ComparisonExpression__Group_1__1__Impl : ( ( rule__ComparisonExpression__OpAssignment_1_1 ) ) ;
+    // InternalGames.g:5012:1: rule__ComparisonExpression__Group_1__1__Impl : ( ( rule__ComparisonExpression__OpAssignment_1_1 ) ) ;
     public final void rule__ComparisonExpression__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5022:1: ( ( ( rule__ComparisonExpression__OpAssignment_1_1 ) ) )
-            // InternalGames.g:5023:1: ( ( rule__ComparisonExpression__OpAssignment_1_1 ) )
+            // InternalGames.g:5016:1: ( ( ( rule__ComparisonExpression__OpAssignment_1_1 ) ) )
+            // InternalGames.g:5017:1: ( ( rule__ComparisonExpression__OpAssignment_1_1 ) )
             {
-            // InternalGames.g:5023:1: ( ( rule__ComparisonExpression__OpAssignment_1_1 ) )
-            // InternalGames.g:5024:2: ( rule__ComparisonExpression__OpAssignment_1_1 )
+            // InternalGames.g:5017:1: ( ( rule__ComparisonExpression__OpAssignment_1_1 ) )
+            // InternalGames.g:5018:2: ( rule__ComparisonExpression__OpAssignment_1_1 )
             {
              before(grammarAccess.getComparisonExpressionAccess().getOpAssignment_1_1()); 
-            // InternalGames.g:5025:2: ( rule__ComparisonExpression__OpAssignment_1_1 )
-            // InternalGames.g:5025:3: rule__ComparisonExpression__OpAssignment_1_1
+            // InternalGames.g:5019:2: ( rule__ComparisonExpression__OpAssignment_1_1 )
+            // InternalGames.g:5019:3: rule__ComparisonExpression__OpAssignment_1_1
             {
             pushFollow(FOLLOW_2);
             rule__ComparisonExpression__OpAssignment_1_1();
@@ -15291,14 +15273,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group_1__2"
-    // InternalGames.g:5033:1: rule__ComparisonExpression__Group_1__2 : rule__ComparisonExpression__Group_1__2__Impl ;
+    // InternalGames.g:5027:1: rule__ComparisonExpression__Group_1__2 : rule__ComparisonExpression__Group_1__2__Impl ;
     public final void rule__ComparisonExpression__Group_1__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5037:1: ( rule__ComparisonExpression__Group_1__2__Impl )
-            // InternalGames.g:5038:2: rule__ComparisonExpression__Group_1__2__Impl
+            // InternalGames.g:5031:1: ( rule__ComparisonExpression__Group_1__2__Impl )
+            // InternalGames.g:5032:2: rule__ComparisonExpression__Group_1__2__Impl
             {
             pushFollow(FOLLOW_2);
             rule__ComparisonExpression__Group_1__2__Impl();
@@ -15324,21 +15306,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__Group_1__2__Impl"
-    // InternalGames.g:5044:1: rule__ComparisonExpression__Group_1__2__Impl : ( ( rule__ComparisonExpression__RightAssignment_1_2 ) ) ;
+    // InternalGames.g:5038:1: rule__ComparisonExpression__Group_1__2__Impl : ( ( rule__ComparisonExpression__RightAssignment_1_2 ) ) ;
     public final void rule__ComparisonExpression__Group_1__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5048:1: ( ( ( rule__ComparisonExpression__RightAssignment_1_2 ) ) )
-            // InternalGames.g:5049:1: ( ( rule__ComparisonExpression__RightAssignment_1_2 ) )
+            // InternalGames.g:5042:1: ( ( ( rule__ComparisonExpression__RightAssignment_1_2 ) ) )
+            // InternalGames.g:5043:1: ( ( rule__ComparisonExpression__RightAssignment_1_2 ) )
             {
-            // InternalGames.g:5049:1: ( ( rule__ComparisonExpression__RightAssignment_1_2 ) )
-            // InternalGames.g:5050:2: ( rule__ComparisonExpression__RightAssignment_1_2 )
+            // InternalGames.g:5043:1: ( ( rule__ComparisonExpression__RightAssignment_1_2 ) )
+            // InternalGames.g:5044:2: ( rule__ComparisonExpression__RightAssignment_1_2 )
             {
              before(grammarAccess.getComparisonExpressionAccess().getRightAssignment_1_2()); 
-            // InternalGames.g:5051:2: ( rule__ComparisonExpression__RightAssignment_1_2 )
-            // InternalGames.g:5051:3: rule__ComparisonExpression__RightAssignment_1_2
+            // InternalGames.g:5045:2: ( rule__ComparisonExpression__RightAssignment_1_2 )
+            // InternalGames.g:5045:3: rule__ComparisonExpression__RightAssignment_1_2
             {
             pushFollow(FOLLOW_2);
             rule__ComparisonExpression__RightAssignment_1_2();
@@ -15371,14 +15353,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group__0"
-    // InternalGames.g:5060:1: rule__Addition__Group__0 : rule__Addition__Group__0__Impl rule__Addition__Group__1 ;
+    // InternalGames.g:5054:1: rule__Addition__Group__0 : rule__Addition__Group__0__Impl rule__Addition__Group__1 ;
     public final void rule__Addition__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5064:1: ( rule__Addition__Group__0__Impl rule__Addition__Group__1 )
-            // InternalGames.g:5065:2: rule__Addition__Group__0__Impl rule__Addition__Group__1
+            // InternalGames.g:5058:1: ( rule__Addition__Group__0__Impl rule__Addition__Group__1 )
+            // InternalGames.g:5059:2: rule__Addition__Group__0__Impl rule__Addition__Group__1
             {
             pushFollow(FOLLOW_47);
             rule__Addition__Group__0__Impl();
@@ -15409,17 +15391,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group__0__Impl"
-    // InternalGames.g:5072:1: rule__Addition__Group__0__Impl : ( ruleMultiplication ) ;
+    // InternalGames.g:5066:1: rule__Addition__Group__0__Impl : ( ruleMultiplication ) ;
     public final void rule__Addition__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5076:1: ( ( ruleMultiplication ) )
-            // InternalGames.g:5077:1: ( ruleMultiplication )
+            // InternalGames.g:5070:1: ( ( ruleMultiplication ) )
+            // InternalGames.g:5071:1: ( ruleMultiplication )
             {
-            // InternalGames.g:5077:1: ( ruleMultiplication )
-            // InternalGames.g:5078:2: ruleMultiplication
+            // InternalGames.g:5071:1: ( ruleMultiplication )
+            // InternalGames.g:5072:2: ruleMultiplication
             {
              before(grammarAccess.getAdditionAccess().getMultiplicationParserRuleCall_0()); 
             pushFollow(FOLLOW_2);
@@ -15450,14 +15432,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group__1"
-    // InternalGames.g:5087:1: rule__Addition__Group__1 : rule__Addition__Group__1__Impl ;
+    // InternalGames.g:5081:1: rule__Addition__Group__1 : rule__Addition__Group__1__Impl ;
     public final void rule__Addition__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5091:1: ( rule__Addition__Group__1__Impl )
-            // InternalGames.g:5092:2: rule__Addition__Group__1__Impl
+            // InternalGames.g:5085:1: ( rule__Addition__Group__1__Impl )
+            // InternalGames.g:5086:2: rule__Addition__Group__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Addition__Group__1__Impl();
@@ -15483,20 +15465,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group__1__Impl"
-    // InternalGames.g:5098:1: rule__Addition__Group__1__Impl : ( ( rule__Addition__Group_1__0 )* ) ;
+    // InternalGames.g:5092:1: rule__Addition__Group__1__Impl : ( ( rule__Addition__Group_1__0 )* ) ;
     public final void rule__Addition__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5102:1: ( ( ( rule__Addition__Group_1__0 )* ) )
-            // InternalGames.g:5103:1: ( ( rule__Addition__Group_1__0 )* )
+            // InternalGames.g:5096:1: ( ( ( rule__Addition__Group_1__0 )* ) )
+            // InternalGames.g:5097:1: ( ( rule__Addition__Group_1__0 )* )
             {
-            // InternalGames.g:5103:1: ( ( rule__Addition__Group_1__0 )* )
-            // InternalGames.g:5104:2: ( rule__Addition__Group_1__0 )*
+            // InternalGames.g:5097:1: ( ( rule__Addition__Group_1__0 )* )
+            // InternalGames.g:5098:2: ( rule__Addition__Group_1__0 )*
             {
              before(grammarAccess.getAdditionAccess().getGroup_1()); 
-            // InternalGames.g:5105:2: ( rule__Addition__Group_1__0 )*
+            // InternalGames.g:5099:2: ( rule__Addition__Group_1__0 )*
             loop30:
             do {
                 int alt30=2;
@@ -15509,7 +15491,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt30) {
             	case 1 :
-            	    // InternalGames.g:5105:3: rule__Addition__Group_1__0
+            	    // InternalGames.g:5099:3: rule__Addition__Group_1__0
             	    {
             	    pushFollow(FOLLOW_48);
             	    rule__Addition__Group_1__0();
@@ -15548,14 +15530,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1__0"
-    // InternalGames.g:5114:1: rule__Addition__Group_1__0 : rule__Addition__Group_1__0__Impl rule__Addition__Group_1__1 ;
+    // InternalGames.g:5108:1: rule__Addition__Group_1__0 : rule__Addition__Group_1__0__Impl rule__Addition__Group_1__1 ;
     public final void rule__Addition__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5118:1: ( rule__Addition__Group_1__0__Impl rule__Addition__Group_1__1 )
-            // InternalGames.g:5119:2: rule__Addition__Group_1__0__Impl rule__Addition__Group_1__1
+            // InternalGames.g:5112:1: ( rule__Addition__Group_1__0__Impl rule__Addition__Group_1__1 )
+            // InternalGames.g:5113:2: rule__Addition__Group_1__0__Impl rule__Addition__Group_1__1
             {
             pushFollow(FOLLOW_15);
             rule__Addition__Group_1__0__Impl();
@@ -15586,21 +15568,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1__0__Impl"
-    // InternalGames.g:5126:1: rule__Addition__Group_1__0__Impl : ( ( rule__Addition__Alternatives_1_0 ) ) ;
+    // InternalGames.g:5120:1: rule__Addition__Group_1__0__Impl : ( ( rule__Addition__Alternatives_1_0 ) ) ;
     public final void rule__Addition__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5130:1: ( ( ( rule__Addition__Alternatives_1_0 ) ) )
-            // InternalGames.g:5131:1: ( ( rule__Addition__Alternatives_1_0 ) )
+            // InternalGames.g:5124:1: ( ( ( rule__Addition__Alternatives_1_0 ) ) )
+            // InternalGames.g:5125:1: ( ( rule__Addition__Alternatives_1_0 ) )
             {
-            // InternalGames.g:5131:1: ( ( rule__Addition__Alternatives_1_0 ) )
-            // InternalGames.g:5132:2: ( rule__Addition__Alternatives_1_0 )
+            // InternalGames.g:5125:1: ( ( rule__Addition__Alternatives_1_0 ) )
+            // InternalGames.g:5126:2: ( rule__Addition__Alternatives_1_0 )
             {
              before(grammarAccess.getAdditionAccess().getAlternatives_1_0()); 
-            // InternalGames.g:5133:2: ( rule__Addition__Alternatives_1_0 )
-            // InternalGames.g:5133:3: rule__Addition__Alternatives_1_0
+            // InternalGames.g:5127:2: ( rule__Addition__Alternatives_1_0 )
+            // InternalGames.g:5127:3: rule__Addition__Alternatives_1_0
             {
             pushFollow(FOLLOW_2);
             rule__Addition__Alternatives_1_0();
@@ -15633,14 +15615,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1__1"
-    // InternalGames.g:5141:1: rule__Addition__Group_1__1 : rule__Addition__Group_1__1__Impl ;
+    // InternalGames.g:5135:1: rule__Addition__Group_1__1 : rule__Addition__Group_1__1__Impl ;
     public final void rule__Addition__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5145:1: ( rule__Addition__Group_1__1__Impl )
-            // InternalGames.g:5146:2: rule__Addition__Group_1__1__Impl
+            // InternalGames.g:5139:1: ( rule__Addition__Group_1__1__Impl )
+            // InternalGames.g:5140:2: rule__Addition__Group_1__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Addition__Group_1__1__Impl();
@@ -15666,21 +15648,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1__1__Impl"
-    // InternalGames.g:5152:1: rule__Addition__Group_1__1__Impl : ( ( rule__Addition__RightAssignment_1_1 ) ) ;
+    // InternalGames.g:5146:1: rule__Addition__Group_1__1__Impl : ( ( rule__Addition__RightAssignment_1_1 ) ) ;
     public final void rule__Addition__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5156:1: ( ( ( rule__Addition__RightAssignment_1_1 ) ) )
-            // InternalGames.g:5157:1: ( ( rule__Addition__RightAssignment_1_1 ) )
+            // InternalGames.g:5150:1: ( ( ( rule__Addition__RightAssignment_1_1 ) ) )
+            // InternalGames.g:5151:1: ( ( rule__Addition__RightAssignment_1_1 ) )
             {
-            // InternalGames.g:5157:1: ( ( rule__Addition__RightAssignment_1_1 ) )
-            // InternalGames.g:5158:2: ( rule__Addition__RightAssignment_1_1 )
+            // InternalGames.g:5151:1: ( ( rule__Addition__RightAssignment_1_1 ) )
+            // InternalGames.g:5152:2: ( rule__Addition__RightAssignment_1_1 )
             {
              before(grammarAccess.getAdditionAccess().getRightAssignment_1_1()); 
-            // InternalGames.g:5159:2: ( rule__Addition__RightAssignment_1_1 )
-            // InternalGames.g:5159:3: rule__Addition__RightAssignment_1_1
+            // InternalGames.g:5153:2: ( rule__Addition__RightAssignment_1_1 )
+            // InternalGames.g:5153:3: rule__Addition__RightAssignment_1_1
             {
             pushFollow(FOLLOW_2);
             rule__Addition__RightAssignment_1_1();
@@ -15713,14 +15695,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1_0_0__0"
-    // InternalGames.g:5168:1: rule__Addition__Group_1_0_0__0 : rule__Addition__Group_1_0_0__0__Impl rule__Addition__Group_1_0_0__1 ;
+    // InternalGames.g:5162:1: rule__Addition__Group_1_0_0__0 : rule__Addition__Group_1_0_0__0__Impl rule__Addition__Group_1_0_0__1 ;
     public final void rule__Addition__Group_1_0_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5172:1: ( rule__Addition__Group_1_0_0__0__Impl rule__Addition__Group_1_0_0__1 )
-            // InternalGames.g:5173:2: rule__Addition__Group_1_0_0__0__Impl rule__Addition__Group_1_0_0__1
+            // InternalGames.g:5166:1: ( rule__Addition__Group_1_0_0__0__Impl rule__Addition__Group_1_0_0__1 )
+            // InternalGames.g:5167:2: rule__Addition__Group_1_0_0__0__Impl rule__Addition__Group_1_0_0__1
             {
             pushFollow(FOLLOW_49);
             rule__Addition__Group_1_0_0__0__Impl();
@@ -15751,21 +15733,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1_0_0__0__Impl"
-    // InternalGames.g:5180:1: rule__Addition__Group_1_0_0__0__Impl : ( () ) ;
+    // InternalGames.g:5174:1: rule__Addition__Group_1_0_0__0__Impl : ( () ) ;
     public final void rule__Addition__Group_1_0_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5184:1: ( ( () ) )
-            // InternalGames.g:5185:1: ( () )
+            // InternalGames.g:5178:1: ( ( () ) )
+            // InternalGames.g:5179:1: ( () )
             {
-            // InternalGames.g:5185:1: ( () )
-            // InternalGames.g:5186:2: ()
+            // InternalGames.g:5179:1: ( () )
+            // InternalGames.g:5180:2: ()
             {
              before(grammarAccess.getAdditionAccess().getPlusLeftAction_1_0_0_0()); 
-            // InternalGames.g:5187:2: ()
-            // InternalGames.g:5187:3: 
+            // InternalGames.g:5181:2: ()
+            // InternalGames.g:5181:3: 
             {
             }
 
@@ -15788,14 +15770,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1_0_0__1"
-    // InternalGames.g:5195:1: rule__Addition__Group_1_0_0__1 : rule__Addition__Group_1_0_0__1__Impl ;
+    // InternalGames.g:5189:1: rule__Addition__Group_1_0_0__1 : rule__Addition__Group_1_0_0__1__Impl ;
     public final void rule__Addition__Group_1_0_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5199:1: ( rule__Addition__Group_1_0_0__1__Impl )
-            // InternalGames.g:5200:2: rule__Addition__Group_1_0_0__1__Impl
+            // InternalGames.g:5193:1: ( rule__Addition__Group_1_0_0__1__Impl )
+            // InternalGames.g:5194:2: rule__Addition__Group_1_0_0__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Addition__Group_1_0_0__1__Impl();
@@ -15821,17 +15803,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1_0_0__1__Impl"
-    // InternalGames.g:5206:1: rule__Addition__Group_1_0_0__1__Impl : ( '+' ) ;
+    // InternalGames.g:5200:1: rule__Addition__Group_1_0_0__1__Impl : ( '+' ) ;
     public final void rule__Addition__Group_1_0_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5210:1: ( ( '+' ) )
-            // InternalGames.g:5211:1: ( '+' )
+            // InternalGames.g:5204:1: ( ( '+' ) )
+            // InternalGames.g:5205:1: ( '+' )
             {
-            // InternalGames.g:5211:1: ( '+' )
-            // InternalGames.g:5212:2: '+'
+            // InternalGames.g:5205:1: ( '+' )
+            // InternalGames.g:5206:2: '+'
             {
              before(grammarAccess.getAdditionAccess().getPlusSignKeyword_1_0_0_1()); 
             match(input,55,FOLLOW_2); 
@@ -15858,14 +15840,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1_0_1__0"
-    // InternalGames.g:5222:1: rule__Addition__Group_1_0_1__0 : rule__Addition__Group_1_0_1__0__Impl rule__Addition__Group_1_0_1__1 ;
+    // InternalGames.g:5216:1: rule__Addition__Group_1_0_1__0 : rule__Addition__Group_1_0_1__0__Impl rule__Addition__Group_1_0_1__1 ;
     public final void rule__Addition__Group_1_0_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5226:1: ( rule__Addition__Group_1_0_1__0__Impl rule__Addition__Group_1_0_1__1 )
-            // InternalGames.g:5227:2: rule__Addition__Group_1_0_1__0__Impl rule__Addition__Group_1_0_1__1
+            // InternalGames.g:5220:1: ( rule__Addition__Group_1_0_1__0__Impl rule__Addition__Group_1_0_1__1 )
+            // InternalGames.g:5221:2: rule__Addition__Group_1_0_1__0__Impl rule__Addition__Group_1_0_1__1
             {
             pushFollow(FOLLOW_47);
             rule__Addition__Group_1_0_1__0__Impl();
@@ -15896,21 +15878,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1_0_1__0__Impl"
-    // InternalGames.g:5234:1: rule__Addition__Group_1_0_1__0__Impl : ( () ) ;
+    // InternalGames.g:5228:1: rule__Addition__Group_1_0_1__0__Impl : ( () ) ;
     public final void rule__Addition__Group_1_0_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5238:1: ( ( () ) )
-            // InternalGames.g:5239:1: ( () )
+            // InternalGames.g:5232:1: ( ( () ) )
+            // InternalGames.g:5233:1: ( () )
             {
-            // InternalGames.g:5239:1: ( () )
-            // InternalGames.g:5240:2: ()
+            // InternalGames.g:5233:1: ( () )
+            // InternalGames.g:5234:2: ()
             {
              before(grammarAccess.getAdditionAccess().getMinusLeftAction_1_0_1_0()); 
-            // InternalGames.g:5241:2: ()
-            // InternalGames.g:5241:3: 
+            // InternalGames.g:5235:2: ()
+            // InternalGames.g:5235:3: 
             {
             }
 
@@ -15933,14 +15915,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1_0_1__1"
-    // InternalGames.g:5249:1: rule__Addition__Group_1_0_1__1 : rule__Addition__Group_1_0_1__1__Impl ;
+    // InternalGames.g:5243:1: rule__Addition__Group_1_0_1__1 : rule__Addition__Group_1_0_1__1__Impl ;
     public final void rule__Addition__Group_1_0_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5253:1: ( rule__Addition__Group_1_0_1__1__Impl )
-            // InternalGames.g:5254:2: rule__Addition__Group_1_0_1__1__Impl
+            // InternalGames.g:5247:1: ( rule__Addition__Group_1_0_1__1__Impl )
+            // InternalGames.g:5248:2: rule__Addition__Group_1_0_1__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Addition__Group_1_0_1__1__Impl();
@@ -15966,17 +15948,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__Group_1_0_1__1__Impl"
-    // InternalGames.g:5260:1: rule__Addition__Group_1_0_1__1__Impl : ( '-' ) ;
+    // InternalGames.g:5254:1: rule__Addition__Group_1_0_1__1__Impl : ( '-' ) ;
     public final void rule__Addition__Group_1_0_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5264:1: ( ( '-' ) )
-            // InternalGames.g:5265:1: ( '-' )
+            // InternalGames.g:5258:1: ( ( '-' ) )
+            // InternalGames.g:5259:1: ( '-' )
             {
-            // InternalGames.g:5265:1: ( '-' )
-            // InternalGames.g:5266:2: '-'
+            // InternalGames.g:5259:1: ( '-' )
+            // InternalGames.g:5260:2: '-'
             {
              before(grammarAccess.getAdditionAccess().getHyphenMinusKeyword_1_0_1_1()); 
             match(input,56,FOLLOW_2); 
@@ -16003,14 +15985,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group__0"
-    // InternalGames.g:5276:1: rule__Multiplication__Group__0 : rule__Multiplication__Group__0__Impl rule__Multiplication__Group__1 ;
+    // InternalGames.g:5270:1: rule__Multiplication__Group__0 : rule__Multiplication__Group__0__Impl rule__Multiplication__Group__1 ;
     public final void rule__Multiplication__Group__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5280:1: ( rule__Multiplication__Group__0__Impl rule__Multiplication__Group__1 )
-            // InternalGames.g:5281:2: rule__Multiplication__Group__0__Impl rule__Multiplication__Group__1
+            // InternalGames.g:5274:1: ( rule__Multiplication__Group__0__Impl rule__Multiplication__Group__1 )
+            // InternalGames.g:5275:2: rule__Multiplication__Group__0__Impl rule__Multiplication__Group__1
             {
             pushFollow(FOLLOW_50);
             rule__Multiplication__Group__0__Impl();
@@ -16041,17 +16023,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group__0__Impl"
-    // InternalGames.g:5288:1: rule__Multiplication__Group__0__Impl : ( rulePrimary ) ;
+    // InternalGames.g:5282:1: rule__Multiplication__Group__0__Impl : ( rulePrimary ) ;
     public final void rule__Multiplication__Group__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5292:1: ( ( rulePrimary ) )
-            // InternalGames.g:5293:1: ( rulePrimary )
+            // InternalGames.g:5286:1: ( ( rulePrimary ) )
+            // InternalGames.g:5287:1: ( rulePrimary )
             {
-            // InternalGames.g:5293:1: ( rulePrimary )
-            // InternalGames.g:5294:2: rulePrimary
+            // InternalGames.g:5287:1: ( rulePrimary )
+            // InternalGames.g:5288:2: rulePrimary
             {
              before(grammarAccess.getMultiplicationAccess().getPrimaryParserRuleCall_0()); 
             pushFollow(FOLLOW_2);
@@ -16082,14 +16064,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group__1"
-    // InternalGames.g:5303:1: rule__Multiplication__Group__1 : rule__Multiplication__Group__1__Impl ;
+    // InternalGames.g:5297:1: rule__Multiplication__Group__1 : rule__Multiplication__Group__1__Impl ;
     public final void rule__Multiplication__Group__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5307:1: ( rule__Multiplication__Group__1__Impl )
-            // InternalGames.g:5308:2: rule__Multiplication__Group__1__Impl
+            // InternalGames.g:5301:1: ( rule__Multiplication__Group__1__Impl )
+            // InternalGames.g:5302:2: rule__Multiplication__Group__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Multiplication__Group__1__Impl();
@@ -16115,20 +16097,20 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group__1__Impl"
-    // InternalGames.g:5314:1: rule__Multiplication__Group__1__Impl : ( ( rule__Multiplication__Group_1__0 )* ) ;
+    // InternalGames.g:5308:1: rule__Multiplication__Group__1__Impl : ( ( rule__Multiplication__Group_1__0 )* ) ;
     public final void rule__Multiplication__Group__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5318:1: ( ( ( rule__Multiplication__Group_1__0 )* ) )
-            // InternalGames.g:5319:1: ( ( rule__Multiplication__Group_1__0 )* )
+            // InternalGames.g:5312:1: ( ( ( rule__Multiplication__Group_1__0 )* ) )
+            // InternalGames.g:5313:1: ( ( rule__Multiplication__Group_1__0 )* )
             {
-            // InternalGames.g:5319:1: ( ( rule__Multiplication__Group_1__0 )* )
-            // InternalGames.g:5320:2: ( rule__Multiplication__Group_1__0 )*
+            // InternalGames.g:5313:1: ( ( rule__Multiplication__Group_1__0 )* )
+            // InternalGames.g:5314:2: ( rule__Multiplication__Group_1__0 )*
             {
              before(grammarAccess.getMultiplicationAccess().getGroup_1()); 
-            // InternalGames.g:5321:2: ( rule__Multiplication__Group_1__0 )*
+            // InternalGames.g:5315:2: ( rule__Multiplication__Group_1__0 )*
             loop31:
             do {
                 int alt31=2;
@@ -16141,7 +16123,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
                 switch (alt31) {
             	case 1 :
-            	    // InternalGames.g:5321:3: rule__Multiplication__Group_1__0
+            	    // InternalGames.g:5315:3: rule__Multiplication__Group_1__0
             	    {
             	    pushFollow(FOLLOW_51);
             	    rule__Multiplication__Group_1__0();
@@ -16180,14 +16162,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1__0"
-    // InternalGames.g:5330:1: rule__Multiplication__Group_1__0 : rule__Multiplication__Group_1__0__Impl rule__Multiplication__Group_1__1 ;
+    // InternalGames.g:5324:1: rule__Multiplication__Group_1__0 : rule__Multiplication__Group_1__0__Impl rule__Multiplication__Group_1__1 ;
     public final void rule__Multiplication__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5334:1: ( rule__Multiplication__Group_1__0__Impl rule__Multiplication__Group_1__1 )
-            // InternalGames.g:5335:2: rule__Multiplication__Group_1__0__Impl rule__Multiplication__Group_1__1
+            // InternalGames.g:5328:1: ( rule__Multiplication__Group_1__0__Impl rule__Multiplication__Group_1__1 )
+            // InternalGames.g:5329:2: rule__Multiplication__Group_1__0__Impl rule__Multiplication__Group_1__1
             {
             pushFollow(FOLLOW_15);
             rule__Multiplication__Group_1__0__Impl();
@@ -16218,21 +16200,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1__0__Impl"
-    // InternalGames.g:5342:1: rule__Multiplication__Group_1__0__Impl : ( ( rule__Multiplication__Alternatives_1_0 ) ) ;
+    // InternalGames.g:5336:1: rule__Multiplication__Group_1__0__Impl : ( ( rule__Multiplication__Alternatives_1_0 ) ) ;
     public final void rule__Multiplication__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5346:1: ( ( ( rule__Multiplication__Alternatives_1_0 ) ) )
-            // InternalGames.g:5347:1: ( ( rule__Multiplication__Alternatives_1_0 ) )
+            // InternalGames.g:5340:1: ( ( ( rule__Multiplication__Alternatives_1_0 ) ) )
+            // InternalGames.g:5341:1: ( ( rule__Multiplication__Alternatives_1_0 ) )
             {
-            // InternalGames.g:5347:1: ( ( rule__Multiplication__Alternatives_1_0 ) )
-            // InternalGames.g:5348:2: ( rule__Multiplication__Alternatives_1_0 )
+            // InternalGames.g:5341:1: ( ( rule__Multiplication__Alternatives_1_0 ) )
+            // InternalGames.g:5342:2: ( rule__Multiplication__Alternatives_1_0 )
             {
              before(grammarAccess.getMultiplicationAccess().getAlternatives_1_0()); 
-            // InternalGames.g:5349:2: ( rule__Multiplication__Alternatives_1_0 )
-            // InternalGames.g:5349:3: rule__Multiplication__Alternatives_1_0
+            // InternalGames.g:5343:2: ( rule__Multiplication__Alternatives_1_0 )
+            // InternalGames.g:5343:3: rule__Multiplication__Alternatives_1_0
             {
             pushFollow(FOLLOW_2);
             rule__Multiplication__Alternatives_1_0();
@@ -16265,14 +16247,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1__1"
-    // InternalGames.g:5357:1: rule__Multiplication__Group_1__1 : rule__Multiplication__Group_1__1__Impl ;
+    // InternalGames.g:5351:1: rule__Multiplication__Group_1__1 : rule__Multiplication__Group_1__1__Impl ;
     public final void rule__Multiplication__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5361:1: ( rule__Multiplication__Group_1__1__Impl )
-            // InternalGames.g:5362:2: rule__Multiplication__Group_1__1__Impl
+            // InternalGames.g:5355:1: ( rule__Multiplication__Group_1__1__Impl )
+            // InternalGames.g:5356:2: rule__Multiplication__Group_1__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Multiplication__Group_1__1__Impl();
@@ -16298,21 +16280,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1__1__Impl"
-    // InternalGames.g:5368:1: rule__Multiplication__Group_1__1__Impl : ( ( rule__Multiplication__RightAssignment_1_1 ) ) ;
+    // InternalGames.g:5362:1: rule__Multiplication__Group_1__1__Impl : ( ( rule__Multiplication__RightAssignment_1_1 ) ) ;
     public final void rule__Multiplication__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5372:1: ( ( ( rule__Multiplication__RightAssignment_1_1 ) ) )
-            // InternalGames.g:5373:1: ( ( rule__Multiplication__RightAssignment_1_1 ) )
+            // InternalGames.g:5366:1: ( ( ( rule__Multiplication__RightAssignment_1_1 ) ) )
+            // InternalGames.g:5367:1: ( ( rule__Multiplication__RightAssignment_1_1 ) )
             {
-            // InternalGames.g:5373:1: ( ( rule__Multiplication__RightAssignment_1_1 ) )
-            // InternalGames.g:5374:2: ( rule__Multiplication__RightAssignment_1_1 )
+            // InternalGames.g:5367:1: ( ( rule__Multiplication__RightAssignment_1_1 ) )
+            // InternalGames.g:5368:2: ( rule__Multiplication__RightAssignment_1_1 )
             {
              before(grammarAccess.getMultiplicationAccess().getRightAssignment_1_1()); 
-            // InternalGames.g:5375:2: ( rule__Multiplication__RightAssignment_1_1 )
-            // InternalGames.g:5375:3: rule__Multiplication__RightAssignment_1_1
+            // InternalGames.g:5369:2: ( rule__Multiplication__RightAssignment_1_1 )
+            // InternalGames.g:5369:3: rule__Multiplication__RightAssignment_1_1
             {
             pushFollow(FOLLOW_2);
             rule__Multiplication__RightAssignment_1_1();
@@ -16345,14 +16327,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1_0_0__0"
-    // InternalGames.g:5384:1: rule__Multiplication__Group_1_0_0__0 : rule__Multiplication__Group_1_0_0__0__Impl rule__Multiplication__Group_1_0_0__1 ;
+    // InternalGames.g:5378:1: rule__Multiplication__Group_1_0_0__0 : rule__Multiplication__Group_1_0_0__0__Impl rule__Multiplication__Group_1_0_0__1 ;
     public final void rule__Multiplication__Group_1_0_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5388:1: ( rule__Multiplication__Group_1_0_0__0__Impl rule__Multiplication__Group_1_0_0__1 )
-            // InternalGames.g:5389:2: rule__Multiplication__Group_1_0_0__0__Impl rule__Multiplication__Group_1_0_0__1
+            // InternalGames.g:5382:1: ( rule__Multiplication__Group_1_0_0__0__Impl rule__Multiplication__Group_1_0_0__1 )
+            // InternalGames.g:5383:2: rule__Multiplication__Group_1_0_0__0__Impl rule__Multiplication__Group_1_0_0__1
             {
             pushFollow(FOLLOW_52);
             rule__Multiplication__Group_1_0_0__0__Impl();
@@ -16383,21 +16365,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1_0_0__0__Impl"
-    // InternalGames.g:5396:1: rule__Multiplication__Group_1_0_0__0__Impl : ( () ) ;
+    // InternalGames.g:5390:1: rule__Multiplication__Group_1_0_0__0__Impl : ( () ) ;
     public final void rule__Multiplication__Group_1_0_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5400:1: ( ( () ) )
-            // InternalGames.g:5401:1: ( () )
+            // InternalGames.g:5394:1: ( ( () ) )
+            // InternalGames.g:5395:1: ( () )
             {
-            // InternalGames.g:5401:1: ( () )
-            // InternalGames.g:5402:2: ()
+            // InternalGames.g:5395:1: ( () )
+            // InternalGames.g:5396:2: ()
             {
              before(grammarAccess.getMultiplicationAccess().getMultLeftAction_1_0_0_0()); 
-            // InternalGames.g:5403:2: ()
-            // InternalGames.g:5403:3: 
+            // InternalGames.g:5397:2: ()
+            // InternalGames.g:5397:3: 
             {
             }
 
@@ -16420,14 +16402,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1_0_0__1"
-    // InternalGames.g:5411:1: rule__Multiplication__Group_1_0_0__1 : rule__Multiplication__Group_1_0_0__1__Impl ;
+    // InternalGames.g:5405:1: rule__Multiplication__Group_1_0_0__1 : rule__Multiplication__Group_1_0_0__1__Impl ;
     public final void rule__Multiplication__Group_1_0_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5415:1: ( rule__Multiplication__Group_1_0_0__1__Impl )
-            // InternalGames.g:5416:2: rule__Multiplication__Group_1_0_0__1__Impl
+            // InternalGames.g:5409:1: ( rule__Multiplication__Group_1_0_0__1__Impl )
+            // InternalGames.g:5410:2: rule__Multiplication__Group_1_0_0__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Multiplication__Group_1_0_0__1__Impl();
@@ -16453,17 +16435,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1_0_0__1__Impl"
-    // InternalGames.g:5422:1: rule__Multiplication__Group_1_0_0__1__Impl : ( '*' ) ;
+    // InternalGames.g:5416:1: rule__Multiplication__Group_1_0_0__1__Impl : ( '*' ) ;
     public final void rule__Multiplication__Group_1_0_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5426:1: ( ( '*' ) )
-            // InternalGames.g:5427:1: ( '*' )
+            // InternalGames.g:5420:1: ( ( '*' ) )
+            // InternalGames.g:5421:1: ( '*' )
             {
-            // InternalGames.g:5427:1: ( '*' )
-            // InternalGames.g:5428:2: '*'
+            // InternalGames.g:5421:1: ( '*' )
+            // InternalGames.g:5422:2: '*'
             {
              before(grammarAccess.getMultiplicationAccess().getAsteriskKeyword_1_0_0_1()); 
             match(input,57,FOLLOW_2); 
@@ -16490,14 +16472,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1_0_1__0"
-    // InternalGames.g:5438:1: rule__Multiplication__Group_1_0_1__0 : rule__Multiplication__Group_1_0_1__0__Impl rule__Multiplication__Group_1_0_1__1 ;
+    // InternalGames.g:5432:1: rule__Multiplication__Group_1_0_1__0 : rule__Multiplication__Group_1_0_1__0__Impl rule__Multiplication__Group_1_0_1__1 ;
     public final void rule__Multiplication__Group_1_0_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5442:1: ( rule__Multiplication__Group_1_0_1__0__Impl rule__Multiplication__Group_1_0_1__1 )
-            // InternalGames.g:5443:2: rule__Multiplication__Group_1_0_1__0__Impl rule__Multiplication__Group_1_0_1__1
+            // InternalGames.g:5436:1: ( rule__Multiplication__Group_1_0_1__0__Impl rule__Multiplication__Group_1_0_1__1 )
+            // InternalGames.g:5437:2: rule__Multiplication__Group_1_0_1__0__Impl rule__Multiplication__Group_1_0_1__1
             {
             pushFollow(FOLLOW_50);
             rule__Multiplication__Group_1_0_1__0__Impl();
@@ -16528,21 +16510,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1_0_1__0__Impl"
-    // InternalGames.g:5450:1: rule__Multiplication__Group_1_0_1__0__Impl : ( () ) ;
+    // InternalGames.g:5444:1: rule__Multiplication__Group_1_0_1__0__Impl : ( () ) ;
     public final void rule__Multiplication__Group_1_0_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5454:1: ( ( () ) )
-            // InternalGames.g:5455:1: ( () )
+            // InternalGames.g:5448:1: ( ( () ) )
+            // InternalGames.g:5449:1: ( () )
             {
-            // InternalGames.g:5455:1: ( () )
-            // InternalGames.g:5456:2: ()
+            // InternalGames.g:5449:1: ( () )
+            // InternalGames.g:5450:2: ()
             {
              before(grammarAccess.getMultiplicationAccess().getDivLeftAction_1_0_1_0()); 
-            // InternalGames.g:5457:2: ()
-            // InternalGames.g:5457:3: 
+            // InternalGames.g:5451:2: ()
+            // InternalGames.g:5451:3: 
             {
             }
 
@@ -16565,14 +16547,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1_0_1__1"
-    // InternalGames.g:5465:1: rule__Multiplication__Group_1_0_1__1 : rule__Multiplication__Group_1_0_1__1__Impl ;
+    // InternalGames.g:5459:1: rule__Multiplication__Group_1_0_1__1 : rule__Multiplication__Group_1_0_1__1__Impl ;
     public final void rule__Multiplication__Group_1_0_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5469:1: ( rule__Multiplication__Group_1_0_1__1__Impl )
-            // InternalGames.g:5470:2: rule__Multiplication__Group_1_0_1__1__Impl
+            // InternalGames.g:5463:1: ( rule__Multiplication__Group_1_0_1__1__Impl )
+            // InternalGames.g:5464:2: rule__Multiplication__Group_1_0_1__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Multiplication__Group_1_0_1__1__Impl();
@@ -16598,17 +16580,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__Group_1_0_1__1__Impl"
-    // InternalGames.g:5476:1: rule__Multiplication__Group_1_0_1__1__Impl : ( '/' ) ;
+    // InternalGames.g:5470:1: rule__Multiplication__Group_1_0_1__1__Impl : ( '/' ) ;
     public final void rule__Multiplication__Group_1_0_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5480:1: ( ( '/' ) )
-            // InternalGames.g:5481:1: ( '/' )
+            // InternalGames.g:5474:1: ( ( '/' ) )
+            // InternalGames.g:5475:1: ( '/' )
             {
-            // InternalGames.g:5481:1: ( '/' )
-            // InternalGames.g:5482:2: '/'
+            // InternalGames.g:5475:1: ( '/' )
+            // InternalGames.g:5476:2: '/'
             {
              before(grammarAccess.getMultiplicationAccess().getSolidusKeyword_1_0_1_1()); 
             match(input,58,FOLLOW_2); 
@@ -16635,14 +16617,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_0__0"
-    // InternalGames.g:5492:1: rule__Primary__Group_0__0 : rule__Primary__Group_0__0__Impl rule__Primary__Group_0__1 ;
+    // InternalGames.g:5486:1: rule__Primary__Group_0__0 : rule__Primary__Group_0__0__Impl rule__Primary__Group_0__1 ;
     public final void rule__Primary__Group_0__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5496:1: ( rule__Primary__Group_0__0__Impl rule__Primary__Group_0__1 )
-            // InternalGames.g:5497:2: rule__Primary__Group_0__0__Impl rule__Primary__Group_0__1
+            // InternalGames.g:5490:1: ( rule__Primary__Group_0__0__Impl rule__Primary__Group_0__1 )
+            // InternalGames.g:5491:2: rule__Primary__Group_0__0__Impl rule__Primary__Group_0__1
             {
             pushFollow(FOLLOW_15);
             rule__Primary__Group_0__0__Impl();
@@ -16673,17 +16655,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_0__0__Impl"
-    // InternalGames.g:5504:1: rule__Primary__Group_0__0__Impl : ( '(' ) ;
+    // InternalGames.g:5498:1: rule__Primary__Group_0__0__Impl : ( '(' ) ;
     public final void rule__Primary__Group_0__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5508:1: ( ( '(' ) )
-            // InternalGames.g:5509:1: ( '(' )
+            // InternalGames.g:5502:1: ( ( '(' ) )
+            // InternalGames.g:5503:1: ( '(' )
             {
-            // InternalGames.g:5509:1: ( '(' )
-            // InternalGames.g:5510:2: '('
+            // InternalGames.g:5503:1: ( '(' )
+            // InternalGames.g:5504:2: '('
             {
              before(grammarAccess.getPrimaryAccess().getLeftParenthesisKeyword_0_0()); 
             match(input,41,FOLLOW_2); 
@@ -16710,14 +16692,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_0__1"
-    // InternalGames.g:5519:1: rule__Primary__Group_0__1 : rule__Primary__Group_0__1__Impl rule__Primary__Group_0__2 ;
+    // InternalGames.g:5513:1: rule__Primary__Group_0__1 : rule__Primary__Group_0__1__Impl rule__Primary__Group_0__2 ;
     public final void rule__Primary__Group_0__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5523:1: ( rule__Primary__Group_0__1__Impl rule__Primary__Group_0__2 )
-            // InternalGames.g:5524:2: rule__Primary__Group_0__1__Impl rule__Primary__Group_0__2
+            // InternalGames.g:5517:1: ( rule__Primary__Group_0__1__Impl rule__Primary__Group_0__2 )
+            // InternalGames.g:5518:2: rule__Primary__Group_0__1__Impl rule__Primary__Group_0__2
             {
             pushFollow(FOLLOW_26);
             rule__Primary__Group_0__1__Impl();
@@ -16748,17 +16730,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_0__1__Impl"
-    // InternalGames.g:5531:1: rule__Primary__Group_0__1__Impl : ( ruleExpression ) ;
+    // InternalGames.g:5525:1: rule__Primary__Group_0__1__Impl : ( ruleExpression ) ;
     public final void rule__Primary__Group_0__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5535:1: ( ( ruleExpression ) )
-            // InternalGames.g:5536:1: ( ruleExpression )
+            // InternalGames.g:5529:1: ( ( ruleExpression ) )
+            // InternalGames.g:5530:1: ( ruleExpression )
             {
-            // InternalGames.g:5536:1: ( ruleExpression )
-            // InternalGames.g:5537:2: ruleExpression
+            // InternalGames.g:5530:1: ( ruleExpression )
+            // InternalGames.g:5531:2: ruleExpression
             {
              before(grammarAccess.getPrimaryAccess().getExpressionParserRuleCall_0_1()); 
             pushFollow(FOLLOW_2);
@@ -16789,14 +16771,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_0__2"
-    // InternalGames.g:5546:1: rule__Primary__Group_0__2 : rule__Primary__Group_0__2__Impl ;
+    // InternalGames.g:5540:1: rule__Primary__Group_0__2 : rule__Primary__Group_0__2__Impl ;
     public final void rule__Primary__Group_0__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5550:1: ( rule__Primary__Group_0__2__Impl )
-            // InternalGames.g:5551:2: rule__Primary__Group_0__2__Impl
+            // InternalGames.g:5544:1: ( rule__Primary__Group_0__2__Impl )
+            // InternalGames.g:5545:2: rule__Primary__Group_0__2__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Primary__Group_0__2__Impl();
@@ -16822,17 +16804,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_0__2__Impl"
-    // InternalGames.g:5557:1: rule__Primary__Group_0__2__Impl : ( ')' ) ;
+    // InternalGames.g:5551:1: rule__Primary__Group_0__2__Impl : ( ')' ) ;
     public final void rule__Primary__Group_0__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5561:1: ( ( ')' ) )
-            // InternalGames.g:5562:1: ( ')' )
+            // InternalGames.g:5555:1: ( ( ')' ) )
+            // InternalGames.g:5556:1: ( ')' )
             {
-            // InternalGames.g:5562:1: ( ')' )
-            // InternalGames.g:5563:2: ')'
+            // InternalGames.g:5556:1: ( ')' )
+            // InternalGames.g:5557:2: ')'
             {
              before(grammarAccess.getPrimaryAccess().getRightParenthesisKeyword_0_2()); 
             match(input,43,FOLLOW_2); 
@@ -16859,14 +16841,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_1__0"
-    // InternalGames.g:5573:1: rule__Primary__Group_1__0 : rule__Primary__Group_1__0__Impl rule__Primary__Group_1__1 ;
+    // InternalGames.g:5567:1: rule__Primary__Group_1__0 : rule__Primary__Group_1__0__Impl rule__Primary__Group_1__1 ;
     public final void rule__Primary__Group_1__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5577:1: ( rule__Primary__Group_1__0__Impl rule__Primary__Group_1__1 )
-            // InternalGames.g:5578:2: rule__Primary__Group_1__0__Impl rule__Primary__Group_1__1
+            // InternalGames.g:5571:1: ( rule__Primary__Group_1__0__Impl rule__Primary__Group_1__1 )
+            // InternalGames.g:5572:2: rule__Primary__Group_1__0__Impl rule__Primary__Group_1__1
             {
             pushFollow(FOLLOW_18);
             rule__Primary__Group_1__0__Impl();
@@ -16897,21 +16879,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_1__0__Impl"
-    // InternalGames.g:5585:1: rule__Primary__Group_1__0__Impl : ( () ) ;
+    // InternalGames.g:5579:1: rule__Primary__Group_1__0__Impl : ( () ) ;
     public final void rule__Primary__Group_1__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5589:1: ( ( () ) )
-            // InternalGames.g:5590:1: ( () )
+            // InternalGames.g:5583:1: ( ( () ) )
+            // InternalGames.g:5584:1: ( () )
             {
-            // InternalGames.g:5590:1: ( () )
-            // InternalGames.g:5591:2: ()
+            // InternalGames.g:5584:1: ( () )
+            // InternalGames.g:5585:2: ()
             {
              before(grammarAccess.getPrimaryAccess().getIntConstantAction_1_0()); 
-            // InternalGames.g:5592:2: ()
-            // InternalGames.g:5592:3: 
+            // InternalGames.g:5586:2: ()
+            // InternalGames.g:5586:3: 
             {
             }
 
@@ -16934,14 +16916,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_1__1"
-    // InternalGames.g:5600:1: rule__Primary__Group_1__1 : rule__Primary__Group_1__1__Impl ;
+    // InternalGames.g:5594:1: rule__Primary__Group_1__1 : rule__Primary__Group_1__1__Impl ;
     public final void rule__Primary__Group_1__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5604:1: ( rule__Primary__Group_1__1__Impl )
-            // InternalGames.g:5605:2: rule__Primary__Group_1__1__Impl
+            // InternalGames.g:5598:1: ( rule__Primary__Group_1__1__Impl )
+            // InternalGames.g:5599:2: rule__Primary__Group_1__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Primary__Group_1__1__Impl();
@@ -16967,21 +16949,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_1__1__Impl"
-    // InternalGames.g:5611:1: rule__Primary__Group_1__1__Impl : ( ( rule__Primary__ValueAssignment_1_1 ) ) ;
+    // InternalGames.g:5605:1: rule__Primary__Group_1__1__Impl : ( ( rule__Primary__ValueAssignment_1_1 ) ) ;
     public final void rule__Primary__Group_1__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5615:1: ( ( ( rule__Primary__ValueAssignment_1_1 ) ) )
-            // InternalGames.g:5616:1: ( ( rule__Primary__ValueAssignment_1_1 ) )
+            // InternalGames.g:5609:1: ( ( ( rule__Primary__ValueAssignment_1_1 ) ) )
+            // InternalGames.g:5610:1: ( ( rule__Primary__ValueAssignment_1_1 ) )
             {
-            // InternalGames.g:5616:1: ( ( rule__Primary__ValueAssignment_1_1 ) )
-            // InternalGames.g:5617:2: ( rule__Primary__ValueAssignment_1_1 )
+            // InternalGames.g:5610:1: ( ( rule__Primary__ValueAssignment_1_1 ) )
+            // InternalGames.g:5611:2: ( rule__Primary__ValueAssignment_1_1 )
             {
              before(grammarAccess.getPrimaryAccess().getValueAssignment_1_1()); 
-            // InternalGames.g:5618:2: ( rule__Primary__ValueAssignment_1_1 )
-            // InternalGames.g:5618:3: rule__Primary__ValueAssignment_1_1
+            // InternalGames.g:5612:2: ( rule__Primary__ValueAssignment_1_1 )
+            // InternalGames.g:5612:3: rule__Primary__ValueAssignment_1_1
             {
             pushFollow(FOLLOW_2);
             rule__Primary__ValueAssignment_1_1();
@@ -17014,14 +16996,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_2__0"
-    // InternalGames.g:5627:1: rule__Primary__Group_2__0 : rule__Primary__Group_2__0__Impl rule__Primary__Group_2__1 ;
+    // InternalGames.g:5621:1: rule__Primary__Group_2__0 : rule__Primary__Group_2__0__Impl rule__Primary__Group_2__1 ;
     public final void rule__Primary__Group_2__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5631:1: ( rule__Primary__Group_2__0__Impl rule__Primary__Group_2__1 )
-            // InternalGames.g:5632:2: rule__Primary__Group_2__0__Impl rule__Primary__Group_2__1
+            // InternalGames.g:5625:1: ( rule__Primary__Group_2__0__Impl rule__Primary__Group_2__1 )
+            // InternalGames.g:5626:2: rule__Primary__Group_2__0__Impl rule__Primary__Group_2__1
             {
             pushFollow(FOLLOW_53);
             rule__Primary__Group_2__0__Impl();
@@ -17052,21 +17034,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_2__0__Impl"
-    // InternalGames.g:5639:1: rule__Primary__Group_2__0__Impl : ( () ) ;
+    // InternalGames.g:5633:1: rule__Primary__Group_2__0__Impl : ( () ) ;
     public final void rule__Primary__Group_2__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5643:1: ( ( () ) )
-            // InternalGames.g:5644:1: ( () )
+            // InternalGames.g:5637:1: ( ( () ) )
+            // InternalGames.g:5638:1: ( () )
             {
-            // InternalGames.g:5644:1: ( () )
-            // InternalGames.g:5645:2: ()
+            // InternalGames.g:5638:1: ( () )
+            // InternalGames.g:5639:2: ()
             {
              before(grammarAccess.getPrimaryAccess().getBoolConstantAction_2_0()); 
-            // InternalGames.g:5646:2: ()
-            // InternalGames.g:5646:3: 
+            // InternalGames.g:5640:2: ()
+            // InternalGames.g:5640:3: 
             {
             }
 
@@ -17089,14 +17071,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_2__1"
-    // InternalGames.g:5654:1: rule__Primary__Group_2__1 : rule__Primary__Group_2__1__Impl ;
+    // InternalGames.g:5648:1: rule__Primary__Group_2__1 : rule__Primary__Group_2__1__Impl ;
     public final void rule__Primary__Group_2__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5658:1: ( rule__Primary__Group_2__1__Impl )
-            // InternalGames.g:5659:2: rule__Primary__Group_2__1__Impl
+            // InternalGames.g:5652:1: ( rule__Primary__Group_2__1__Impl )
+            // InternalGames.g:5653:2: rule__Primary__Group_2__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Primary__Group_2__1__Impl();
@@ -17122,21 +17104,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_2__1__Impl"
-    // InternalGames.g:5665:1: rule__Primary__Group_2__1__Impl : ( ( rule__Primary__ValueAssignment_2_1 ) ) ;
+    // InternalGames.g:5659:1: rule__Primary__Group_2__1__Impl : ( ( rule__Primary__ValueAssignment_2_1 ) ) ;
     public final void rule__Primary__Group_2__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5669:1: ( ( ( rule__Primary__ValueAssignment_2_1 ) ) )
-            // InternalGames.g:5670:1: ( ( rule__Primary__ValueAssignment_2_1 ) )
+            // InternalGames.g:5663:1: ( ( ( rule__Primary__ValueAssignment_2_1 ) ) )
+            // InternalGames.g:5664:1: ( ( rule__Primary__ValueAssignment_2_1 ) )
             {
-            // InternalGames.g:5670:1: ( ( rule__Primary__ValueAssignment_2_1 ) )
-            // InternalGames.g:5671:2: ( rule__Primary__ValueAssignment_2_1 )
+            // InternalGames.g:5664:1: ( ( rule__Primary__ValueAssignment_2_1 ) )
+            // InternalGames.g:5665:2: ( rule__Primary__ValueAssignment_2_1 )
             {
              before(grammarAccess.getPrimaryAccess().getValueAssignment_2_1()); 
-            // InternalGames.g:5672:2: ( rule__Primary__ValueAssignment_2_1 )
-            // InternalGames.g:5672:3: rule__Primary__ValueAssignment_2_1
+            // InternalGames.g:5666:2: ( rule__Primary__ValueAssignment_2_1 )
+            // InternalGames.g:5666:3: rule__Primary__ValueAssignment_2_1
             {
             pushFollow(FOLLOW_2);
             rule__Primary__ValueAssignment_2_1();
@@ -17169,14 +17151,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_3__0"
-    // InternalGames.g:5681:1: rule__Primary__Group_3__0 : rule__Primary__Group_3__0__Impl rule__Primary__Group_3__1 ;
+    // InternalGames.g:5675:1: rule__Primary__Group_3__0 : rule__Primary__Group_3__0__Impl rule__Primary__Group_3__1 ;
     public final void rule__Primary__Group_3__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5685:1: ( rule__Primary__Group_3__0__Impl rule__Primary__Group_3__1 )
-            // InternalGames.g:5686:2: rule__Primary__Group_3__0__Impl rule__Primary__Group_3__1
+            // InternalGames.g:5679:1: ( rule__Primary__Group_3__0__Impl rule__Primary__Group_3__1 )
+            // InternalGames.g:5680:2: rule__Primary__Group_3__0__Impl rule__Primary__Group_3__1
             {
             pushFollow(FOLLOW_5);
             rule__Primary__Group_3__0__Impl();
@@ -17207,21 +17189,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_3__0__Impl"
-    // InternalGames.g:5693:1: rule__Primary__Group_3__0__Impl : ( () ) ;
+    // InternalGames.g:5687:1: rule__Primary__Group_3__0__Impl : ( () ) ;
     public final void rule__Primary__Group_3__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5697:1: ( ( () ) )
-            // InternalGames.g:5698:1: ( () )
+            // InternalGames.g:5691:1: ( ( () ) )
+            // InternalGames.g:5692:1: ( () )
             {
-            // InternalGames.g:5698:1: ( () )
-            // InternalGames.g:5699:2: ()
+            // InternalGames.g:5692:1: ( () )
+            // InternalGames.g:5693:2: ()
             {
              before(grammarAccess.getPrimaryAccess().getLValueExprAction_3_0()); 
-            // InternalGames.g:5700:2: ()
-            // InternalGames.g:5700:3: 
+            // InternalGames.g:5694:2: ()
+            // InternalGames.g:5694:3: 
             {
             }
 
@@ -17244,14 +17226,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_3__1"
-    // InternalGames.g:5708:1: rule__Primary__Group_3__1 : rule__Primary__Group_3__1__Impl ;
+    // InternalGames.g:5702:1: rule__Primary__Group_3__1 : rule__Primary__Group_3__1__Impl ;
     public final void rule__Primary__Group_3__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5712:1: ( rule__Primary__Group_3__1__Impl )
-            // InternalGames.g:5713:2: rule__Primary__Group_3__1__Impl
+            // InternalGames.g:5706:1: ( rule__Primary__Group_3__1__Impl )
+            // InternalGames.g:5707:2: rule__Primary__Group_3__1__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Primary__Group_3__1__Impl();
@@ -17277,21 +17259,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_3__1__Impl"
-    // InternalGames.g:5719:1: rule__Primary__Group_3__1__Impl : ( ( rule__Primary__TargetAssignment_3_1 ) ) ;
+    // InternalGames.g:5713:1: rule__Primary__Group_3__1__Impl : ( ( rule__Primary__TargetAssignment_3_1 ) ) ;
     public final void rule__Primary__Group_3__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5723:1: ( ( ( rule__Primary__TargetAssignment_3_1 ) ) )
-            // InternalGames.g:5724:1: ( ( rule__Primary__TargetAssignment_3_1 ) )
+            // InternalGames.g:5717:1: ( ( ( rule__Primary__TargetAssignment_3_1 ) ) )
+            // InternalGames.g:5718:1: ( ( rule__Primary__TargetAssignment_3_1 ) )
             {
-            // InternalGames.g:5724:1: ( ( rule__Primary__TargetAssignment_3_1 ) )
-            // InternalGames.g:5725:2: ( rule__Primary__TargetAssignment_3_1 )
+            // InternalGames.g:5718:1: ( ( rule__Primary__TargetAssignment_3_1 ) )
+            // InternalGames.g:5719:2: ( rule__Primary__TargetAssignment_3_1 )
             {
              before(grammarAccess.getPrimaryAccess().getTargetAssignment_3_1()); 
-            // InternalGames.g:5726:2: ( rule__Primary__TargetAssignment_3_1 )
-            // InternalGames.g:5726:3: rule__Primary__TargetAssignment_3_1
+            // InternalGames.g:5720:2: ( rule__Primary__TargetAssignment_3_1 )
+            // InternalGames.g:5720:3: rule__Primary__TargetAssignment_3_1
             {
             pushFollow(FOLLOW_2);
             rule__Primary__TargetAssignment_3_1();
@@ -17324,14 +17306,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_4__0"
-    // InternalGames.g:5735:1: rule__Primary__Group_4__0 : rule__Primary__Group_4__0__Impl rule__Primary__Group_4__1 ;
+    // InternalGames.g:5729:1: rule__Primary__Group_4__0 : rule__Primary__Group_4__0__Impl rule__Primary__Group_4__1 ;
     public final void rule__Primary__Group_4__0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5739:1: ( rule__Primary__Group_4__0__Impl rule__Primary__Group_4__1 )
-            // InternalGames.g:5740:2: rule__Primary__Group_4__0__Impl rule__Primary__Group_4__1
+            // InternalGames.g:5733:1: ( rule__Primary__Group_4__0__Impl rule__Primary__Group_4__1 )
+            // InternalGames.g:5734:2: rule__Primary__Group_4__0__Impl rule__Primary__Group_4__1
             {
             pushFollow(FOLLOW_15);
             rule__Primary__Group_4__0__Impl();
@@ -17362,21 +17344,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_4__0__Impl"
-    // InternalGames.g:5747:1: rule__Primary__Group_4__0__Impl : ( () ) ;
+    // InternalGames.g:5741:1: rule__Primary__Group_4__0__Impl : ( () ) ;
     public final void rule__Primary__Group_4__0__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5751:1: ( ( () ) )
-            // InternalGames.g:5752:1: ( () )
+            // InternalGames.g:5745:1: ( ( () ) )
+            // InternalGames.g:5746:1: ( () )
             {
-            // InternalGames.g:5752:1: ( () )
-            // InternalGames.g:5753:2: ()
+            // InternalGames.g:5746:1: ( () )
+            // InternalGames.g:5747:2: ()
             {
              before(grammarAccess.getPrimaryAccess().getNotAction_4_0()); 
-            // InternalGames.g:5754:2: ()
-            // InternalGames.g:5754:3: 
+            // InternalGames.g:5748:2: ()
+            // InternalGames.g:5748:3: 
             {
             }
 
@@ -17399,14 +17381,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_4__1"
-    // InternalGames.g:5762:1: rule__Primary__Group_4__1 : rule__Primary__Group_4__1__Impl rule__Primary__Group_4__2 ;
+    // InternalGames.g:5756:1: rule__Primary__Group_4__1 : rule__Primary__Group_4__1__Impl rule__Primary__Group_4__2 ;
     public final void rule__Primary__Group_4__1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5766:1: ( rule__Primary__Group_4__1__Impl rule__Primary__Group_4__2 )
-            // InternalGames.g:5767:2: rule__Primary__Group_4__1__Impl rule__Primary__Group_4__2
+            // InternalGames.g:5760:1: ( rule__Primary__Group_4__1__Impl rule__Primary__Group_4__2 )
+            // InternalGames.g:5761:2: rule__Primary__Group_4__1__Impl rule__Primary__Group_4__2
             {
             pushFollow(FOLLOW_15);
             rule__Primary__Group_4__1__Impl();
@@ -17437,17 +17419,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_4__1__Impl"
-    // InternalGames.g:5774:1: rule__Primary__Group_4__1__Impl : ( '!' ) ;
+    // InternalGames.g:5768:1: rule__Primary__Group_4__1__Impl : ( '!' ) ;
     public final void rule__Primary__Group_4__1__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5778:1: ( ( '!' ) )
-            // InternalGames.g:5779:1: ( '!' )
+            // InternalGames.g:5772:1: ( ( '!' ) )
+            // InternalGames.g:5773:1: ( '!' )
             {
-            // InternalGames.g:5779:1: ( '!' )
-            // InternalGames.g:5780:2: '!'
+            // InternalGames.g:5773:1: ( '!' )
+            // InternalGames.g:5774:2: '!'
             {
              before(grammarAccess.getPrimaryAccess().getExclamationMarkKeyword_4_1()); 
             match(input,59,FOLLOW_2); 
@@ -17474,14 +17456,14 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_4__2"
-    // InternalGames.g:5789:1: rule__Primary__Group_4__2 : rule__Primary__Group_4__2__Impl ;
+    // InternalGames.g:5783:1: rule__Primary__Group_4__2 : rule__Primary__Group_4__2__Impl ;
     public final void rule__Primary__Group_4__2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5793:1: ( rule__Primary__Group_4__2__Impl )
-            // InternalGames.g:5794:2: rule__Primary__Group_4__2__Impl
+            // InternalGames.g:5787:1: ( rule__Primary__Group_4__2__Impl )
+            // InternalGames.g:5788:2: rule__Primary__Group_4__2__Impl
             {
             pushFollow(FOLLOW_2);
             rule__Primary__Group_4__2__Impl();
@@ -17507,21 +17489,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__Group_4__2__Impl"
-    // InternalGames.g:5800:1: rule__Primary__Group_4__2__Impl : ( ( rule__Primary__ExpressionAssignment_4_2 ) ) ;
+    // InternalGames.g:5794:1: rule__Primary__Group_4__2__Impl : ( ( rule__Primary__ExpressionAssignment_4_2 ) ) ;
     public final void rule__Primary__Group_4__2__Impl() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5804:1: ( ( ( rule__Primary__ExpressionAssignment_4_2 ) ) )
-            // InternalGames.g:5805:1: ( ( rule__Primary__ExpressionAssignment_4_2 ) )
+            // InternalGames.g:5798:1: ( ( ( rule__Primary__ExpressionAssignment_4_2 ) ) )
+            // InternalGames.g:5799:1: ( ( rule__Primary__ExpressionAssignment_4_2 ) )
             {
-            // InternalGames.g:5805:1: ( ( rule__Primary__ExpressionAssignment_4_2 ) )
-            // InternalGames.g:5806:2: ( rule__Primary__ExpressionAssignment_4_2 )
+            // InternalGames.g:5799:1: ( ( rule__Primary__ExpressionAssignment_4_2 ) )
+            // InternalGames.g:5800:2: ( rule__Primary__ExpressionAssignment_4_2 )
             {
              before(grammarAccess.getPrimaryAccess().getExpressionAssignment_4_2()); 
-            // InternalGames.g:5807:2: ( rule__Primary__ExpressionAssignment_4_2 )
-            // InternalGames.g:5807:3: rule__Primary__ExpressionAssignment_4_2
+            // InternalGames.g:5801:2: ( rule__Primary__ExpressionAssignment_4_2 )
+            // InternalGames.g:5801:3: rule__Primary__ExpressionAssignment_4_2
             {
             pushFollow(FOLLOW_2);
             rule__Primary__ExpressionAssignment_4_2();
@@ -17554,17 +17536,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__ElementsAssignment_0"
-    // InternalGames.g:5816:1: rule__Model__ElementsAssignment_0 : ( ruleTopLevel ) ;
+    // InternalGames.g:5810:1: rule__Model__ElementsAssignment_0 : ( ruleTopLevel ) ;
     public final void rule__Model__ElementsAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5820:1: ( ( ruleTopLevel ) )
-            // InternalGames.g:5821:2: ( ruleTopLevel )
+            // InternalGames.g:5814:1: ( ( ruleTopLevel ) )
+            // InternalGames.g:5815:2: ( ruleTopLevel )
             {
-            // InternalGames.g:5821:2: ( ruleTopLevel )
-            // InternalGames.g:5822:3: ruleTopLevel
+            // InternalGames.g:5815:2: ( ruleTopLevel )
+            // InternalGames.g:5816:3: ruleTopLevel
             {
              before(grammarAccess.getModelAccess().getElementsTopLevelParserRuleCall_0_0()); 
             pushFollow(FOLLOW_2);
@@ -17595,17 +17577,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__ActionListAssignment_1"
-    // InternalGames.g:5831:1: rule__Model__ActionListAssignment_1 : ( ruleActionList ) ;
+    // InternalGames.g:5825:1: rule__Model__ActionListAssignment_1 : ( ruleActionList ) ;
     public final void rule__Model__ActionListAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5835:1: ( ( ruleActionList ) )
-            // InternalGames.g:5836:2: ( ruleActionList )
+            // InternalGames.g:5829:1: ( ( ruleActionList ) )
+            // InternalGames.g:5830:2: ( ruleActionList )
             {
-            // InternalGames.g:5836:2: ( ruleActionList )
-            // InternalGames.g:5837:3: ruleActionList
+            // InternalGames.g:5830:2: ( ruleActionList )
+            // InternalGames.g:5831:3: ruleActionList
             {
              before(grammarAccess.getModelAccess().getActionListActionListParserRuleCall_1_0()); 
             pushFollow(FOLLOW_2);
@@ -17636,17 +17618,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__GameAssignment_2"
-    // InternalGames.g:5846:1: rule__Model__GameAssignment_2 : ( ruleGame ) ;
+    // InternalGames.g:5840:1: rule__Model__GameAssignment_2 : ( ruleGame ) ;
     public final void rule__Model__GameAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5850:1: ( ( ruleGame ) )
-            // InternalGames.g:5851:2: ( ruleGame )
+            // InternalGames.g:5844:1: ( ( ruleGame ) )
+            // InternalGames.g:5845:2: ( ruleGame )
             {
-            // InternalGames.g:5851:2: ( ruleGame )
-            // InternalGames.g:5852:3: ruleGame
+            // InternalGames.g:5845:2: ( ruleGame )
+            // InternalGames.g:5846:3: ruleGame
             {
              before(grammarAccess.getModelAccess().getGameGameParserRuleCall_2_0()); 
             pushFollow(FOLLOW_2);
@@ -17677,17 +17659,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Model__ScriptAssignment_3"
-    // InternalGames.g:5861:1: rule__Model__ScriptAssignment_3 : ( ruleScript ) ;
+    // InternalGames.g:5855:1: rule__Model__ScriptAssignment_3 : ( ruleScript ) ;
     public final void rule__Model__ScriptAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5865:1: ( ( ruleScript ) )
-            // InternalGames.g:5866:2: ( ruleScript )
+            // InternalGames.g:5859:1: ( ( ruleScript ) )
+            // InternalGames.g:5860:2: ( ruleScript )
             {
-            // InternalGames.g:5866:2: ( ruleScript )
-            // InternalGames.g:5867:3: ruleScript
+            // InternalGames.g:5860:2: ( ruleScript )
+            // InternalGames.g:5861:3: ruleScript
             {
              before(grammarAccess.getModelAccess().getScriptScriptParserRuleCall_3_0()); 
             pushFollow(FOLLOW_2);
@@ -17718,17 +17700,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__NameAssignment_1"
-    // InternalGames.g:5876:1: rule__Game__NameAssignment_1 : ( RULE_ID ) ;
+    // InternalGames.g:5870:1: rule__Game__NameAssignment_1 : ( RULE_ID ) ;
     public final void rule__Game__NameAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5880:1: ( ( RULE_ID ) )
-            // InternalGames.g:5881:2: ( RULE_ID )
+            // InternalGames.g:5874:1: ( ( RULE_ID ) )
+            // InternalGames.g:5875:2: ( RULE_ID )
             {
-            // InternalGames.g:5881:2: ( RULE_ID )
-            // InternalGames.g:5882:3: RULE_ID
+            // InternalGames.g:5875:2: ( RULE_ID )
+            // InternalGames.g:5876:3: RULE_ID
             {
              before(grammarAccess.getGameAccess().getNameIDTerminalRuleCall_1_0()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -17755,21 +17737,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__RuleAssignment_5"
-    // InternalGames.g:5891:1: rule__Game__RuleAssignment_5 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:5885:1: rule__Game__RuleAssignment_5 : ( ( RULE_ID ) ) ;
     public final void rule__Game__RuleAssignment_5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5895:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:5896:2: ( ( RULE_ID ) )
+            // InternalGames.g:5889:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:5890:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:5896:2: ( ( RULE_ID ) )
-            // InternalGames.g:5897:3: ( RULE_ID )
+            // InternalGames.g:5890:2: ( ( RULE_ID ) )
+            // InternalGames.g:5891:3: ( RULE_ID )
             {
              before(grammarAccess.getGameAccess().getRuleRuleCrossReference_5_0()); 
-            // InternalGames.g:5898:3: ( RULE_ID )
-            // InternalGames.g:5899:4: RULE_ID
+            // InternalGames.g:5892:3: ( RULE_ID )
+            // InternalGames.g:5893:4: RULE_ID
             {
              before(grammarAccess.getGameAccess().getRuleRuleIDTerminalRuleCall_5_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -17800,21 +17782,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__ScriptAssignment_9"
-    // InternalGames.g:5910:1: rule__Game__ScriptAssignment_9 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:5904:1: rule__Game__ScriptAssignment_9 : ( ( RULE_ID ) ) ;
     public final void rule__Game__ScriptAssignment_9() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5914:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:5915:2: ( ( RULE_ID ) )
+            // InternalGames.g:5908:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:5909:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:5915:2: ( ( RULE_ID ) )
-            // InternalGames.g:5916:3: ( RULE_ID )
+            // InternalGames.g:5909:2: ( ( RULE_ID ) )
+            // InternalGames.g:5910:3: ( RULE_ID )
             {
              before(grammarAccess.getGameAccess().getScriptScriptCrossReference_9_0()); 
-            // InternalGames.g:5917:3: ( RULE_ID )
-            // InternalGames.g:5918:4: RULE_ID
+            // InternalGames.g:5911:3: ( RULE_ID )
+            // InternalGames.g:5912:4: RULE_ID
             {
              before(grammarAccess.getGameAccess().getScriptScriptIDTerminalRuleCall_9_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -17845,21 +17827,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Player1Assignment_12"
-    // InternalGames.g:5929:1: rule__Game__Player1Assignment_12 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:5923:1: rule__Game__Player1Assignment_12 : ( ( RULE_ID ) ) ;
     public final void rule__Game__Player1Assignment_12() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5933:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:5934:2: ( ( RULE_ID ) )
+            // InternalGames.g:5927:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:5928:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:5934:2: ( ( RULE_ID ) )
-            // InternalGames.g:5935:3: ( RULE_ID )
+            // InternalGames.g:5928:2: ( ( RULE_ID ) )
+            // InternalGames.g:5929:3: ( RULE_ID )
             {
              before(grammarAccess.getGameAccess().getPlayer1PlayerCrossReference_12_0()); 
-            // InternalGames.g:5936:3: ( RULE_ID )
-            // InternalGames.g:5937:4: RULE_ID
+            // InternalGames.g:5930:3: ( RULE_ID )
+            // InternalGames.g:5931:4: RULE_ID
             {
              before(grammarAccess.getGameAccess().getPlayer1PlayerIDTerminalRuleCall_12_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -17890,21 +17872,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Game__Player2Assignment_15"
-    // InternalGames.g:5948:1: rule__Game__Player2Assignment_15 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:5942:1: rule__Game__Player2Assignment_15 : ( ( RULE_ID ) ) ;
     public final void rule__Game__Player2Assignment_15() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5952:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:5953:2: ( ( RULE_ID ) )
+            // InternalGames.g:5946:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:5947:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:5953:2: ( ( RULE_ID ) )
-            // InternalGames.g:5954:3: ( RULE_ID )
+            // InternalGames.g:5947:2: ( ( RULE_ID ) )
+            // InternalGames.g:5948:3: ( RULE_ID )
             {
              before(grammarAccess.getGameAccess().getPlayer2PlayerCrossReference_15_0()); 
-            // InternalGames.g:5955:3: ( RULE_ID )
-            // InternalGames.g:5956:4: RULE_ID
+            // InternalGames.g:5949:3: ( RULE_ID )
+            // InternalGames.g:5950:4: RULE_ID
             {
              before(grammarAccess.getGameAccess().getPlayer2PlayerIDTerminalRuleCall_15_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -17935,17 +17917,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__KindAssignment_0"
-    // InternalGames.g:5967:1: rule__IntVar__KindAssignment_0 : ( ruleVarKind ) ;
+    // InternalGames.g:5961:1: rule__IntVar__KindAssignment_0 : ( ruleVarKind ) ;
     public final void rule__IntVar__KindAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5971:1: ( ( ruleVarKind ) )
-            // InternalGames.g:5972:2: ( ruleVarKind )
+            // InternalGames.g:5965:1: ( ( ruleVarKind ) )
+            // InternalGames.g:5966:2: ( ruleVarKind )
             {
-            // InternalGames.g:5972:2: ( ruleVarKind )
-            // InternalGames.g:5973:3: ruleVarKind
+            // InternalGames.g:5966:2: ( ruleVarKind )
+            // InternalGames.g:5967:3: ruleVarKind
             {
              before(grammarAccess.getIntVarAccess().getKindVarKindEnumRuleCall_0_0()); 
             pushFollow(FOLLOW_2);
@@ -17976,17 +17958,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__TypeAssignment_1"
-    // InternalGames.g:5982:1: rule__IntVar__TypeAssignment_1 : ( ruleType ) ;
+    // InternalGames.g:5976:1: rule__IntVar__TypeAssignment_1 : ( ruleType ) ;
     public final void rule__IntVar__TypeAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:5986:1: ( ( ruleType ) )
-            // InternalGames.g:5987:2: ( ruleType )
+            // InternalGames.g:5980:1: ( ( ruleType ) )
+            // InternalGames.g:5981:2: ( ruleType )
             {
-            // InternalGames.g:5987:2: ( ruleType )
-            // InternalGames.g:5988:3: ruleType
+            // InternalGames.g:5981:2: ( ruleType )
+            // InternalGames.g:5982:3: ruleType
             {
              before(grammarAccess.getIntVarAccess().getTypeTypeParserRuleCall_1_0()); 
             pushFollow(FOLLOW_2);
@@ -18017,17 +17999,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__NameAssignment_2"
-    // InternalGames.g:5997:1: rule__IntVar__NameAssignment_2 : ( RULE_ID ) ;
+    // InternalGames.g:5991:1: rule__IntVar__NameAssignment_2 : ( RULE_ID ) ;
     public final void rule__IntVar__NameAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6001:1: ( ( RULE_ID ) )
-            // InternalGames.g:6002:2: ( RULE_ID )
+            // InternalGames.g:5995:1: ( ( RULE_ID ) )
+            // InternalGames.g:5996:2: ( RULE_ID )
             {
-            // InternalGames.g:6002:2: ( RULE_ID )
-            // InternalGames.g:6003:3: RULE_ID
+            // InternalGames.g:5996:2: ( RULE_ID )
+            // InternalGames.g:5997:3: RULE_ID
             {
              before(grammarAccess.getIntVarAccess().getNameIDTerminalRuleCall_2_0()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18054,17 +18036,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__IntVar__InitAssignment_4"
-    // InternalGames.g:6012:1: rule__IntVar__InitAssignment_4 : ( ruleExpression ) ;
+    // InternalGames.g:6006:1: rule__IntVar__InitAssignment_4 : ( ruleExpression ) ;
     public final void rule__IntVar__InitAssignment_4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6016:1: ( ( ruleExpression ) )
-            // InternalGames.g:6017:2: ( ruleExpression )
+            // InternalGames.g:6010:1: ( ( ruleExpression ) )
+            // InternalGames.g:6011:2: ( ruleExpression )
             {
-            // InternalGames.g:6017:2: ( ruleExpression )
-            // InternalGames.g:6018:3: ruleExpression
+            // InternalGames.g:6011:2: ( ruleExpression )
+            // InternalGames.g:6012:3: ruleExpression
             {
              before(grammarAccess.getIntVarAccess().getInitExpressionParserRuleCall_4_0()); 
             pushFollow(FOLLOW_2);
@@ -18095,21 +18077,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Type__NameAssignment"
-    // InternalGames.g:6027:1: rule__Type__NameAssignment : ( ( rule__Type__NameAlternatives_0 ) ) ;
+    // InternalGames.g:6021:1: rule__Type__NameAssignment : ( ( rule__Type__NameAlternatives_0 ) ) ;
     public final void rule__Type__NameAssignment() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6031:1: ( ( ( rule__Type__NameAlternatives_0 ) ) )
-            // InternalGames.g:6032:2: ( ( rule__Type__NameAlternatives_0 ) )
+            // InternalGames.g:6025:1: ( ( ( rule__Type__NameAlternatives_0 ) ) )
+            // InternalGames.g:6026:2: ( ( rule__Type__NameAlternatives_0 ) )
             {
-            // InternalGames.g:6032:2: ( ( rule__Type__NameAlternatives_0 ) )
-            // InternalGames.g:6033:3: ( rule__Type__NameAlternatives_0 )
+            // InternalGames.g:6026:2: ( ( rule__Type__NameAlternatives_0 ) )
+            // InternalGames.g:6027:3: ( rule__Type__NameAlternatives_0 )
             {
              before(grammarAccess.getTypeAccess().getNameAlternatives_0()); 
-            // InternalGames.g:6034:3: ( rule__Type__NameAlternatives_0 )
-            // InternalGames.g:6034:4: rule__Type__NameAlternatives_0
+            // InternalGames.g:6028:3: ( rule__Type__NameAlternatives_0 )
+            // InternalGames.g:6028:4: rule__Type__NameAlternatives_0
             {
             pushFollow(FOLLOW_2);
             rule__Type__NameAlternatives_0();
@@ -18142,17 +18124,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__TargetAssignment_0"
-    // InternalGames.g:6042:1: rule__Assignment__TargetAssignment_0 : ( ruleLValue ) ;
+    // InternalGames.g:6036:1: rule__Assignment__TargetAssignment_0 : ( ruleLValue ) ;
     public final void rule__Assignment__TargetAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6046:1: ( ( ruleLValue ) )
-            // InternalGames.g:6047:2: ( ruleLValue )
+            // InternalGames.g:6040:1: ( ( ruleLValue ) )
+            // InternalGames.g:6041:2: ( ruleLValue )
             {
-            // InternalGames.g:6047:2: ( ruleLValue )
-            // InternalGames.g:6048:3: ruleLValue
+            // InternalGames.g:6041:2: ( ruleLValue )
+            // InternalGames.g:6042:3: ruleLValue
             {
              before(grammarAccess.getAssignmentAccess().getTargetLValueParserRuleCall_0_0()); 
             pushFollow(FOLLOW_2);
@@ -18183,17 +18165,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Assignment__ExpressionAssignment_2"
-    // InternalGames.g:6057:1: rule__Assignment__ExpressionAssignment_2 : ( ruleExpression ) ;
+    // InternalGames.g:6051:1: rule__Assignment__ExpressionAssignment_2 : ( ruleExpression ) ;
     public final void rule__Assignment__ExpressionAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6061:1: ( ( ruleExpression ) )
-            // InternalGames.g:6062:2: ( ruleExpression )
+            // InternalGames.g:6055:1: ( ( ruleExpression ) )
+            // InternalGames.g:6056:2: ( ruleExpression )
             {
-            // InternalGames.g:6062:2: ( ruleExpression )
-            // InternalGames.g:6063:3: ruleExpression
+            // InternalGames.g:6056:2: ( ruleExpression )
+            // InternalGames.g:6057:3: ruleExpression
             {
              before(grammarAccess.getAssignmentAccess().getExpressionExpressionParserRuleCall_2_0()); 
             pushFollow(FOLLOW_2);
@@ -18224,17 +18206,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__NameAssignment_1"
-    // InternalGames.g:6072:1: rule__Player__NameAssignment_1 : ( RULE_ID ) ;
+    // InternalGames.g:6066:1: rule__Player__NameAssignment_1 : ( RULE_ID ) ;
     public final void rule__Player__NameAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6076:1: ( ( RULE_ID ) )
-            // InternalGames.g:6077:2: ( RULE_ID )
+            // InternalGames.g:6070:1: ( ( RULE_ID ) )
+            // InternalGames.g:6071:2: ( RULE_ID )
             {
-            // InternalGames.g:6077:2: ( RULE_ID )
-            // InternalGames.g:6078:3: RULE_ID
+            // InternalGames.g:6071:2: ( RULE_ID )
+            // InternalGames.g:6072:3: RULE_ID
             {
              before(grammarAccess.getPlayerAccess().getNameIDTerminalRuleCall_1_0()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18261,17 +18243,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__VarsAssignment_3"
-    // InternalGames.g:6087:1: rule__Player__VarsAssignment_3 : ( ruleIntVar ) ;
+    // InternalGames.g:6081:1: rule__Player__VarsAssignment_3 : ( ruleIntVar ) ;
     public final void rule__Player__VarsAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6091:1: ( ( ruleIntVar ) )
-            // InternalGames.g:6092:2: ( ruleIntVar )
+            // InternalGames.g:6085:1: ( ( ruleIntVar ) )
+            // InternalGames.g:6086:2: ( ruleIntVar )
             {
-            // InternalGames.g:6092:2: ( ruleIntVar )
-            // InternalGames.g:6093:3: ruleIntVar
+            // InternalGames.g:6086:2: ( ruleIntVar )
+            // InternalGames.g:6087:3: ruleIntVar
             {
              before(grammarAccess.getPlayerAccess().getVarsIntVarParserRuleCall_3_0()); 
             pushFollow(FOLLOW_2);
@@ -18302,17 +18284,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__HealthAssignment_6"
-    // InternalGames.g:6102:1: rule__Player__HealthAssignment_6 : ( RULE_INT ) ;
+    // InternalGames.g:6096:1: rule__Player__HealthAssignment_6 : ( RULE_INT ) ;
     public final void rule__Player__HealthAssignment_6() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6106:1: ( ( RULE_INT ) )
-            // InternalGames.g:6107:2: ( RULE_INT )
+            // InternalGames.g:6100:1: ( ( RULE_INT ) )
+            // InternalGames.g:6101:2: ( RULE_INT )
             {
-            // InternalGames.g:6107:2: ( RULE_INT )
-            // InternalGames.g:6108:3: RULE_INT
+            // InternalGames.g:6101:2: ( RULE_INT )
+            // InternalGames.g:6102:3: RULE_INT
             {
              before(grammarAccess.getPlayerAccess().getHealthINTTerminalRuleCall_6_0()); 
             match(input,RULE_INT,FOLLOW_2); 
@@ -18339,17 +18321,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__TotalGameEnergyAssignment_7_2"
-    // InternalGames.g:6117:1: rule__Player__TotalGameEnergyAssignment_7_2 : ( RULE_INT ) ;
+    // InternalGames.g:6111:1: rule__Player__TotalGameEnergyAssignment_7_2 : ( RULE_INT ) ;
     public final void rule__Player__TotalGameEnergyAssignment_7_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6121:1: ( ( RULE_INT ) )
-            // InternalGames.g:6122:2: ( RULE_INT )
+            // InternalGames.g:6115:1: ( ( RULE_INT ) )
+            // InternalGames.g:6116:2: ( RULE_INT )
             {
-            // InternalGames.g:6122:2: ( RULE_INT )
-            // InternalGames.g:6123:3: RULE_INT
+            // InternalGames.g:6116:2: ( RULE_INT )
+            // InternalGames.g:6117:3: RULE_INT
             {
              before(grammarAccess.getPlayerAccess().getTotalGameEnergyINTTerminalRuleCall_7_2_0()); 
             match(input,RULE_INT,FOLLOW_2); 
@@ -18376,17 +18358,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__ResourcesAssignment_8_2"
-    // InternalGames.g:6132:1: rule__Player__ResourcesAssignment_8_2 : ( ruleIntVar ) ;
+    // InternalGames.g:6126:1: rule__Player__ResourcesAssignment_8_2 : ( ruleIntVar ) ;
     public final void rule__Player__ResourcesAssignment_8_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6136:1: ( ( ruleIntVar ) )
-            // InternalGames.g:6137:2: ( ruleIntVar )
+            // InternalGames.g:6130:1: ( ( ruleIntVar ) )
+            // InternalGames.g:6131:2: ( ruleIntVar )
             {
-            // InternalGames.g:6137:2: ( ruleIntVar )
-            // InternalGames.g:6138:3: ruleIntVar
+            // InternalGames.g:6131:2: ( ruleIntVar )
+            // InternalGames.g:6132:3: ruleIntVar
             {
              before(grammarAccess.getPlayerAccess().getResourcesIntVarParserRuleCall_8_2_0()); 
             pushFollow(FOLLOW_2);
@@ -18417,17 +18399,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Player__MilitaryResourcesAssignment_9_2"
-    // InternalGames.g:6147:1: rule__Player__MilitaryResourcesAssignment_9_2 : ( ruleIntVar ) ;
+    // InternalGames.g:6141:1: rule__Player__MilitaryResourcesAssignment_9_2 : ( ruleIntVar ) ;
     public final void rule__Player__MilitaryResourcesAssignment_9_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6151:1: ( ( ruleIntVar ) )
-            // InternalGames.g:6152:2: ( ruleIntVar )
+            // InternalGames.g:6145:1: ( ( ruleIntVar ) )
+            // InternalGames.g:6146:2: ( ruleIntVar )
             {
-            // InternalGames.g:6152:2: ( ruleIntVar )
-            // InternalGames.g:6153:3: ruleIntVar
+            // InternalGames.g:6146:2: ( ruleIntVar )
+            // InternalGames.g:6147:3: ruleIntVar
             {
              before(grammarAccess.getPlayerAccess().getMilitaryResourcesIntVarParserRuleCall_9_2_0()); 
             pushFollow(FOLLOW_2);
@@ -18458,17 +18440,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__NameAssignment_1"
-    // InternalGames.g:6162:1: rule__Rule__NameAssignment_1 : ( RULE_ID ) ;
+    // InternalGames.g:6156:1: rule__Rule__NameAssignment_1 : ( RULE_ID ) ;
     public final void rule__Rule__NameAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6166:1: ( ( RULE_ID ) )
-            // InternalGames.g:6167:2: ( RULE_ID )
+            // InternalGames.g:6160:1: ( ( RULE_ID ) )
+            // InternalGames.g:6161:2: ( RULE_ID )
             {
-            // InternalGames.g:6167:2: ( RULE_ID )
-            // InternalGames.g:6168:3: RULE_ID
+            // InternalGames.g:6161:2: ( RULE_ID )
+            // InternalGames.g:6162:3: RULE_ID
             {
              before(grammarAccess.getRuleAccess().getNameIDTerminalRuleCall_1_0()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18495,21 +18477,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__WinConditionAssignment_5"
-    // InternalGames.g:6177:1: rule__Rule__WinConditionAssignment_5 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6171:1: rule__Rule__WinConditionAssignment_5 : ( ( RULE_ID ) ) ;
     public final void rule__Rule__WinConditionAssignment_5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6181:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6182:2: ( ( RULE_ID ) )
+            // InternalGames.g:6175:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6176:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6182:2: ( ( RULE_ID ) )
-            // InternalGames.g:6183:3: ( RULE_ID )
+            // InternalGames.g:6176:2: ( ( RULE_ID ) )
+            // InternalGames.g:6177:3: ( RULE_ID )
             {
              before(grammarAccess.getRuleAccess().getWinConditionConditionCrossReference_5_0()); 
-            // InternalGames.g:6184:3: ( RULE_ID )
-            // InternalGames.g:6185:4: RULE_ID
+            // InternalGames.g:6178:3: ( RULE_ID )
+            // InternalGames.g:6179:4: RULE_ID
             {
              before(grammarAccess.getRuleAccess().getWinConditionConditionIDTerminalRuleCall_5_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18540,21 +18522,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Rule__LoseConditionAssignment_8"
-    // InternalGames.g:6196:1: rule__Rule__LoseConditionAssignment_8 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6190:1: rule__Rule__LoseConditionAssignment_8 : ( ( RULE_ID ) ) ;
     public final void rule__Rule__LoseConditionAssignment_8() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6200:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6201:2: ( ( RULE_ID ) )
+            // InternalGames.g:6194:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6195:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6201:2: ( ( RULE_ID ) )
-            // InternalGames.g:6202:3: ( RULE_ID )
+            // InternalGames.g:6195:2: ( ( RULE_ID ) )
+            // InternalGames.g:6196:3: ( RULE_ID )
             {
              before(grammarAccess.getRuleAccess().getLoseConditionConditionCrossReference_8_0()); 
-            // InternalGames.g:6203:3: ( RULE_ID )
-            // InternalGames.g:6204:4: RULE_ID
+            // InternalGames.g:6197:3: ( RULE_ID )
+            // InternalGames.g:6198:4: RULE_ID
             {
              before(grammarAccess.getRuleAccess().getLoseConditionConditionIDTerminalRuleCall_8_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18585,17 +18567,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__NameAssignment_1"
-    // InternalGames.g:6215:1: rule__Condition__NameAssignment_1 : ( RULE_ID ) ;
+    // InternalGames.g:6209:1: rule__Condition__NameAssignment_1 : ( RULE_ID ) ;
     public final void rule__Condition__NameAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6219:1: ( ( RULE_ID ) )
-            // InternalGames.g:6220:2: ( RULE_ID )
+            // InternalGames.g:6213:1: ( ( RULE_ID ) )
+            // InternalGames.g:6214:2: ( RULE_ID )
             {
-            // InternalGames.g:6220:2: ( RULE_ID )
-            // InternalGames.g:6221:3: RULE_ID
+            // InternalGames.g:6214:2: ( RULE_ID )
+            // InternalGames.g:6215:3: RULE_ID
             {
              before(grammarAccess.getConditionAccess().getNameIDTerminalRuleCall_1_0()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18622,17 +18604,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Condition__BoolexpAssignment_2"
-    // InternalGames.g:6230:1: rule__Condition__BoolexpAssignment_2 : ( ruleExpression ) ;
+    // InternalGames.g:6224:1: rule__Condition__BoolexpAssignment_2 : ( ruleExpression ) ;
     public final void rule__Condition__BoolexpAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6234:1: ( ( ruleExpression ) )
-            // InternalGames.g:6235:2: ( ruleExpression )
+            // InternalGames.g:6228:1: ( ( ruleExpression ) )
+            // InternalGames.g:6229:2: ( ruleExpression )
             {
-            // InternalGames.g:6235:2: ( ruleExpression )
-            // InternalGames.g:6236:3: ruleExpression
+            // InternalGames.g:6229:2: ( ruleExpression )
+            // InternalGames.g:6230:3: ruleExpression
             {
              before(grammarAccess.getConditionAccess().getBoolexpExpressionParserRuleCall_2_0()); 
             pushFollow(FOLLOW_2);
@@ -18663,17 +18645,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__NameAssignment_1"
-    // InternalGames.g:6245:1: rule__Decision__NameAssignment_1 : ( RULE_ID ) ;
+    // InternalGames.g:6239:1: rule__Decision__NameAssignment_1 : ( RULE_ID ) ;
     public final void rule__Decision__NameAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6249:1: ( ( RULE_ID ) )
-            // InternalGames.g:6250:2: ( RULE_ID )
+            // InternalGames.g:6243:1: ( ( RULE_ID ) )
+            // InternalGames.g:6244:2: ( RULE_ID )
             {
-            // InternalGames.g:6250:2: ( RULE_ID )
-            // InternalGames.g:6251:3: RULE_ID
+            // InternalGames.g:6244:2: ( RULE_ID )
+            // InternalGames.g:6245:3: RULE_ID
             {
              before(grammarAccess.getDecisionAccess().getNameIDTerminalRuleCall_1_0()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18700,21 +18682,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__MeAssignment_3"
-    // InternalGames.g:6260:1: rule__Decision__MeAssignment_3 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6254:1: rule__Decision__MeAssignment_3 : ( ( RULE_ID ) ) ;
     public final void rule__Decision__MeAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6264:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6265:2: ( ( RULE_ID ) )
+            // InternalGames.g:6258:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6259:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6265:2: ( ( RULE_ID ) )
-            // InternalGames.g:6266:3: ( RULE_ID )
+            // InternalGames.g:6259:2: ( ( RULE_ID ) )
+            // InternalGames.g:6260:3: ( RULE_ID )
             {
              before(grammarAccess.getDecisionAccess().getMePlayerCrossReference_3_0()); 
-            // InternalGames.g:6267:3: ( RULE_ID )
-            // InternalGames.g:6268:4: RULE_ID
+            // InternalGames.g:6261:3: ( RULE_ID )
+            // InternalGames.g:6262:4: RULE_ID
             {
              before(grammarAccess.getDecisionAccess().getMePlayerIDTerminalRuleCall_3_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18745,21 +18727,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__OtherAssignment_5"
-    // InternalGames.g:6279:1: rule__Decision__OtherAssignment_5 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6273:1: rule__Decision__OtherAssignment_5 : ( ( RULE_ID ) ) ;
     public final void rule__Decision__OtherAssignment_5() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6283:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6284:2: ( ( RULE_ID ) )
+            // InternalGames.g:6277:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6278:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6284:2: ( ( RULE_ID ) )
-            // InternalGames.g:6285:3: ( RULE_ID )
+            // InternalGames.g:6278:2: ( ( RULE_ID ) )
+            // InternalGames.g:6279:3: ( RULE_ID )
             {
              before(grammarAccess.getDecisionAccess().getOtherPlayerCrossReference_5_0()); 
-            // InternalGames.g:6286:3: ( RULE_ID )
-            // InternalGames.g:6287:4: RULE_ID
+            // InternalGames.g:6280:3: ( RULE_ID )
+            // InternalGames.g:6281:4: RULE_ID
             {
              before(grammarAccess.getDecisionAccess().getOtherPlayerIDTerminalRuleCall_5_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18790,17 +18772,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__BodyAssignment_7"
-    // InternalGames.g:6298:1: rule__Decision__BodyAssignment_7 : ( ruleBlock ) ;
+    // InternalGames.g:6292:1: rule__Decision__BodyAssignment_7 : ( ruleBlock ) ;
     public final void rule__Decision__BodyAssignment_7() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6302:1: ( ( ruleBlock ) )
-            // InternalGames.g:6303:2: ( ruleBlock )
+            // InternalGames.g:6296:1: ( ( ruleBlock ) )
+            // InternalGames.g:6297:2: ( ruleBlock )
             {
-            // InternalGames.g:6303:2: ( ruleBlock )
-            // InternalGames.g:6304:3: ruleBlock
+            // InternalGames.g:6297:2: ( ruleBlock )
+            // InternalGames.g:6298:3: ruleBlock
             {
              before(grammarAccess.getDecisionAccess().getBodyBlockParserRuleCall_7_0()); 
             pushFollow(FOLLOW_2);
@@ -18831,17 +18813,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Decision__DesECostAssignment_8_3"
-    // InternalGames.g:6313:1: rule__Decision__DesECostAssignment_8_3 : ( RULE_INT ) ;
+    // InternalGames.g:6307:1: rule__Decision__DesECostAssignment_8_3 : ( RULE_INT ) ;
     public final void rule__Decision__DesECostAssignment_8_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6317:1: ( ( RULE_INT ) )
-            // InternalGames.g:6318:2: ( RULE_INT )
+            // InternalGames.g:6311:1: ( ( RULE_INT ) )
+            // InternalGames.g:6312:2: ( RULE_INT )
             {
-            // InternalGames.g:6318:2: ( RULE_INT )
-            // InternalGames.g:6319:3: RULE_INT
+            // InternalGames.g:6312:2: ( RULE_INT )
+            // InternalGames.g:6313:3: RULE_INT
             {
              before(grammarAccess.getDecisionAccess().getDesECostINTTerminalRuleCall_8_3_0()); 
             match(input,RULE_INT,FOLLOW_2); 
@@ -18868,21 +18850,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__PlayerAssignment_1"
-    // InternalGames.g:6328:1: rule__ActionOwner__PlayerAssignment_1 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6322:1: rule__ActionOwner__PlayerAssignment_1 : ( ( RULE_ID ) ) ;
     public final void rule__ActionOwner__PlayerAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6332:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6333:2: ( ( RULE_ID ) )
+            // InternalGames.g:6326:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6327:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6333:2: ( ( RULE_ID ) )
-            // InternalGames.g:6334:3: ( RULE_ID )
+            // InternalGames.g:6327:2: ( ( RULE_ID ) )
+            // InternalGames.g:6328:3: ( RULE_ID )
             {
              before(grammarAccess.getActionOwnerAccess().getPlayerPlayerCrossReference_1_0()); 
-            // InternalGames.g:6335:3: ( RULE_ID )
-            // InternalGames.g:6336:4: RULE_ID
+            // InternalGames.g:6329:3: ( RULE_ID )
+            // InternalGames.g:6330:4: RULE_ID
             {
              before(grammarAccess.getActionOwnerAccess().getPlayerPlayerIDTerminalRuleCall_1_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18913,21 +18895,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionOwner__DecisionAssignment_4"
-    // InternalGames.g:6347:1: rule__ActionOwner__DecisionAssignment_4 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6341:1: rule__ActionOwner__DecisionAssignment_4 : ( ( RULE_ID ) ) ;
     public final void rule__ActionOwner__DecisionAssignment_4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6351:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6352:2: ( ( RULE_ID ) )
+            // InternalGames.g:6345:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6346:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6352:2: ( ( RULE_ID ) )
-            // InternalGames.g:6353:3: ( RULE_ID )
+            // InternalGames.g:6346:2: ( ( RULE_ID ) )
+            // InternalGames.g:6347:3: ( RULE_ID )
             {
              before(grammarAccess.getActionOwnerAccess().getDecisionDecisionCrossReference_4_0()); 
-            // InternalGames.g:6354:3: ( RULE_ID )
-            // InternalGames.g:6355:4: RULE_ID
+            // InternalGames.g:6348:3: ( RULE_ID )
+            // InternalGames.g:6349:4: RULE_ID
             {
              before(grammarAccess.getActionOwnerAccess().getDecisionDecisionIDTerminalRuleCall_4_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -18958,17 +18940,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ActionList__ActionsAssignment_2"
-    // InternalGames.g:6366:1: rule__ActionList__ActionsAssignment_2 : ( ruleActionOwner ) ;
+    // InternalGames.g:6360:1: rule__ActionList__ActionsAssignment_2 : ( ruleActionOwner ) ;
     public final void rule__ActionList__ActionsAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6370:1: ( ( ruleActionOwner ) )
-            // InternalGames.g:6371:2: ( ruleActionOwner )
+            // InternalGames.g:6364:1: ( ( ruleActionOwner ) )
+            // InternalGames.g:6365:2: ( ruleActionOwner )
             {
-            // InternalGames.g:6371:2: ( ruleActionOwner )
-            // InternalGames.g:6372:3: ruleActionOwner
+            // InternalGames.g:6365:2: ( ruleActionOwner )
+            // InternalGames.g:6366:3: ruleActionOwner
             {
              before(grammarAccess.getActionListAccess().getActionsActionOwnerParserRuleCall_2_0()); 
             pushFollow(FOLLOW_2);
@@ -18999,17 +18981,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Block__StatementsAssignment_1"
-    // InternalGames.g:6381:1: rule__Block__StatementsAssignment_1 : ( ruleStatement ) ;
+    // InternalGames.g:6375:1: rule__Block__StatementsAssignment_1 : ( ruleStatement ) ;
     public final void rule__Block__StatementsAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6385:1: ( ( ruleStatement ) )
-            // InternalGames.g:6386:2: ( ruleStatement )
+            // InternalGames.g:6379:1: ( ( ruleStatement ) )
+            // InternalGames.g:6380:2: ( ruleStatement )
             {
-            // InternalGames.g:6386:2: ( ruleStatement )
-            // InternalGames.g:6387:3: ruleStatement
+            // InternalGames.g:6380:2: ( ruleStatement )
+            // InternalGames.g:6381:3: ruleStatement
             {
              before(grammarAccess.getBlockAccess().getStatementsStatementParserRuleCall_1_0()); 
             pushFollow(FOLLOW_2);
@@ -19040,17 +19022,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ExpressionStmt__ExprAssignment_0"
-    // InternalGames.g:6396:1: rule__ExpressionStmt__ExprAssignment_0 : ( ruleExpression ) ;
+    // InternalGames.g:6390:1: rule__ExpressionStmt__ExprAssignment_0 : ( ruleExpression ) ;
     public final void rule__ExpressionStmt__ExprAssignment_0() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6400:1: ( ( ruleExpression ) )
-            // InternalGames.g:6401:2: ( ruleExpression )
+            // InternalGames.g:6394:1: ( ( ruleExpression ) )
+            // InternalGames.g:6395:2: ( ruleExpression )
             {
-            // InternalGames.g:6401:2: ( ruleExpression )
-            // InternalGames.g:6402:3: ruleExpression
+            // InternalGames.g:6395:2: ( ruleExpression )
+            // InternalGames.g:6396:3: ruleExpression
             {
              before(grammarAccess.getExpressionStmtAccess().getExprExpressionParserRuleCall_0_0()); 
             pushFollow(FOLLOW_2);
@@ -19081,17 +19063,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__PrintStmt__ValueAssignment_1"
-    // InternalGames.g:6411:1: rule__PrintStmt__ValueAssignment_1 : ( RULE_STRING ) ;
+    // InternalGames.g:6405:1: rule__PrintStmt__ValueAssignment_1 : ( RULE_STRING ) ;
     public final void rule__PrintStmt__ValueAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6415:1: ( ( RULE_STRING ) )
-            // InternalGames.g:6416:2: ( RULE_STRING )
+            // InternalGames.g:6409:1: ( ( RULE_STRING ) )
+            // InternalGames.g:6410:2: ( RULE_STRING )
             {
-            // InternalGames.g:6416:2: ( RULE_STRING )
-            // InternalGames.g:6417:3: RULE_STRING
+            // InternalGames.g:6410:2: ( RULE_STRING )
+            // InternalGames.g:6411:3: RULE_STRING
             {
              before(grammarAccess.getPrintStmtAccess().getValueSTRINGTerminalRuleCall_1_0()); 
             match(input,RULE_STRING,FOLLOW_2); 
@@ -19118,17 +19100,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__NameAssignment_1"
-    // InternalGames.g:6426:1: rule__Script__NameAssignment_1 : ( RULE_ID ) ;
+    // InternalGames.g:6420:1: rule__Script__NameAssignment_1 : ( RULE_ID ) ;
     public final void rule__Script__NameAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6430:1: ( ( RULE_ID ) )
-            // InternalGames.g:6431:2: ( RULE_ID )
+            // InternalGames.g:6424:1: ( ( RULE_ID ) )
+            // InternalGames.g:6425:2: ( RULE_ID )
             {
-            // InternalGames.g:6431:2: ( RULE_ID )
-            // InternalGames.g:6432:3: RULE_ID
+            // InternalGames.g:6425:2: ( RULE_ID )
+            // InternalGames.g:6426:3: RULE_ID
             {
              before(grammarAccess.getScriptAccess().getNameIDTerminalRuleCall_1_0()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -19155,17 +19137,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Script__TurnsAssignment_3"
-    // InternalGames.g:6441:1: rule__Script__TurnsAssignment_3 : ( ruleTurns ) ;
+    // InternalGames.g:6435:1: rule__Script__TurnsAssignment_3 : ( ruleTurns ) ;
     public final void rule__Script__TurnsAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6445:1: ( ( ruleTurns ) )
-            // InternalGames.g:6446:2: ( ruleTurns )
+            // InternalGames.g:6439:1: ( ( ruleTurns ) )
+            // InternalGames.g:6440:2: ( ruleTurns )
             {
-            // InternalGames.g:6446:2: ( ruleTurns )
-            // InternalGames.g:6447:3: ruleTurns
+            // InternalGames.g:6440:2: ( ruleTurns )
+            // InternalGames.g:6441:3: ruleTurns
             {
              before(grammarAccess.getScriptAccess().getTurnsTurnsParserRuleCall_3_0()); 
             pushFollow(FOLLOW_2);
@@ -19196,17 +19178,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__IndexAssignment_1"
-    // InternalGames.g:6456:1: rule__Turns__IndexAssignment_1 : ( RULE_INT ) ;
+    // InternalGames.g:6450:1: rule__Turns__IndexAssignment_1 : ( RULE_INT ) ;
     public final void rule__Turns__IndexAssignment_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6460:1: ( ( RULE_INT ) )
-            // InternalGames.g:6461:2: ( RULE_INT )
+            // InternalGames.g:6454:1: ( ( RULE_INT ) )
+            // InternalGames.g:6455:2: ( RULE_INT )
             {
-            // InternalGames.g:6461:2: ( RULE_INT )
-            // InternalGames.g:6462:3: RULE_INT
+            // InternalGames.g:6455:2: ( RULE_INT )
+            // InternalGames.g:6456:3: RULE_INT
             {
              before(grammarAccess.getTurnsAccess().getIndexINTTerminalRuleCall_1_0()); 
             match(input,RULE_INT,FOLLOW_2); 
@@ -19233,21 +19215,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__PlayerAssignment_3"
-    // InternalGames.g:6471:1: rule__Turns__PlayerAssignment_3 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6465:1: rule__Turns__PlayerAssignment_3 : ( ( RULE_ID ) ) ;
     public final void rule__Turns__PlayerAssignment_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6475:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6476:2: ( ( RULE_ID ) )
+            // InternalGames.g:6469:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6470:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6476:2: ( ( RULE_ID ) )
-            // InternalGames.g:6477:3: ( RULE_ID )
+            // InternalGames.g:6470:2: ( ( RULE_ID ) )
+            // InternalGames.g:6471:3: ( RULE_ID )
             {
              before(grammarAccess.getTurnsAccess().getPlayerPlayerCrossReference_3_0()); 
-            // InternalGames.g:6478:3: ( RULE_ID )
-            // InternalGames.g:6479:4: RULE_ID
+            // InternalGames.g:6472:3: ( RULE_ID )
+            // InternalGames.g:6473:4: RULE_ID
             {
              before(grammarAccess.getTurnsAccess().getPlayerPlayerIDTerminalRuleCall_3_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -19278,21 +19260,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Turns__DecisionAssignment_4"
-    // InternalGames.g:6490:1: rule__Turns__DecisionAssignment_4 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6484:1: rule__Turns__DecisionAssignment_4 : ( ( RULE_ID ) ) ;
     public final void rule__Turns__DecisionAssignment_4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6494:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6495:2: ( ( RULE_ID ) )
+            // InternalGames.g:6488:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6489:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6495:2: ( ( RULE_ID ) )
-            // InternalGames.g:6496:3: ( RULE_ID )
+            // InternalGames.g:6489:2: ( ( RULE_ID ) )
+            // InternalGames.g:6490:3: ( RULE_ID )
             {
              before(grammarAccess.getTurnsAccess().getDecisionDecisionCrossReference_4_0()); 
-            // InternalGames.g:6497:3: ( RULE_ID )
-            // InternalGames.g:6498:4: RULE_ID
+            // InternalGames.g:6491:3: ( RULE_ID )
+            // InternalGames.g:6492:4: RULE_ID
             {
              before(grammarAccess.getTurnsAccess().getDecisionDecisionIDTerminalRuleCall_4_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -19323,17 +19305,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__ConditionAssignment_2"
-    // InternalGames.g:6509:1: rule__Conditional__ConditionAssignment_2 : ( ruleExpression ) ;
+    // InternalGames.g:6503:1: rule__Conditional__ConditionAssignment_2 : ( ruleExpression ) ;
     public final void rule__Conditional__ConditionAssignment_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6513:1: ( ( ruleExpression ) )
-            // InternalGames.g:6514:2: ( ruleExpression )
+            // InternalGames.g:6507:1: ( ( ruleExpression ) )
+            // InternalGames.g:6508:2: ( ruleExpression )
             {
-            // InternalGames.g:6514:2: ( ruleExpression )
-            // InternalGames.g:6515:3: ruleExpression
+            // InternalGames.g:6508:2: ( ruleExpression )
+            // InternalGames.g:6509:3: ruleExpression
             {
              before(grammarAccess.getConditionalAccess().getConditionExpressionParserRuleCall_2_0()); 
             pushFollow(FOLLOW_2);
@@ -19364,17 +19346,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__ThenBlockAssignment_4"
-    // InternalGames.g:6524:1: rule__Conditional__ThenBlockAssignment_4 : ( ruleBlock ) ;
+    // InternalGames.g:6518:1: rule__Conditional__ThenBlockAssignment_4 : ( ruleBlock ) ;
     public final void rule__Conditional__ThenBlockAssignment_4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6528:1: ( ( ruleBlock ) )
-            // InternalGames.g:6529:2: ( ruleBlock )
+            // InternalGames.g:6522:1: ( ( ruleBlock ) )
+            // InternalGames.g:6523:2: ( ruleBlock )
             {
-            // InternalGames.g:6529:2: ( ruleBlock )
-            // InternalGames.g:6530:3: ruleBlock
+            // InternalGames.g:6523:2: ( ruleBlock )
+            // InternalGames.g:6524:3: ruleBlock
             {
              before(grammarAccess.getConditionalAccess().getThenBlockBlockParserRuleCall_4_0()); 
             pushFollow(FOLLOW_2);
@@ -19405,17 +19387,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__ElifConditionsAssignment_5_2"
-    // InternalGames.g:6539:1: rule__Conditional__ElifConditionsAssignment_5_2 : ( ruleExpression ) ;
+    // InternalGames.g:6533:1: rule__Conditional__ElifConditionsAssignment_5_2 : ( ruleExpression ) ;
     public final void rule__Conditional__ElifConditionsAssignment_5_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6543:1: ( ( ruleExpression ) )
-            // InternalGames.g:6544:2: ( ruleExpression )
+            // InternalGames.g:6537:1: ( ( ruleExpression ) )
+            // InternalGames.g:6538:2: ( ruleExpression )
             {
-            // InternalGames.g:6544:2: ( ruleExpression )
-            // InternalGames.g:6545:3: ruleExpression
+            // InternalGames.g:6538:2: ( ruleExpression )
+            // InternalGames.g:6539:3: ruleExpression
             {
              before(grammarAccess.getConditionalAccess().getElifConditionsExpressionParserRuleCall_5_2_0()); 
             pushFollow(FOLLOW_2);
@@ -19446,17 +19428,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__ElifBlocksAssignment_5_4"
-    // InternalGames.g:6554:1: rule__Conditional__ElifBlocksAssignment_5_4 : ( ruleBlock ) ;
+    // InternalGames.g:6548:1: rule__Conditional__ElifBlocksAssignment_5_4 : ( ruleBlock ) ;
     public final void rule__Conditional__ElifBlocksAssignment_5_4() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6558:1: ( ( ruleBlock ) )
-            // InternalGames.g:6559:2: ( ruleBlock )
+            // InternalGames.g:6552:1: ( ( ruleBlock ) )
+            // InternalGames.g:6553:2: ( ruleBlock )
             {
-            // InternalGames.g:6559:2: ( ruleBlock )
-            // InternalGames.g:6560:3: ruleBlock
+            // InternalGames.g:6553:2: ( ruleBlock )
+            // InternalGames.g:6554:3: ruleBlock
             {
              before(grammarAccess.getConditionalAccess().getElifBlocksBlockParserRuleCall_5_4_0()); 
             pushFollow(FOLLOW_2);
@@ -19487,17 +19469,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Conditional__ElseBlockAssignment_6_1"
-    // InternalGames.g:6569:1: rule__Conditional__ElseBlockAssignment_6_1 : ( ruleBlock ) ;
+    // InternalGames.g:6563:1: rule__Conditional__ElseBlockAssignment_6_1 : ( ruleBlock ) ;
     public final void rule__Conditional__ElseBlockAssignment_6_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6573:1: ( ( ruleBlock ) )
-            // InternalGames.g:6574:2: ( ruleBlock )
+            // InternalGames.g:6567:1: ( ( ruleBlock ) )
+            // InternalGames.g:6568:2: ( ruleBlock )
             {
-            // InternalGames.g:6574:2: ( ruleBlock )
-            // InternalGames.g:6575:3: ruleBlock
+            // InternalGames.g:6568:2: ( ruleBlock )
+            // InternalGames.g:6569:3: ruleBlock
             {
              before(grammarAccess.getConditionalAccess().getElseBlockBlockParserRuleCall_6_1_0()); 
             pushFollow(FOLLOW_2);
@@ -19528,21 +19510,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__PlayerAssignment_0_1"
-    // InternalGames.g:6584:1: rule__LValue__PlayerAssignment_0_1 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6578:1: rule__LValue__PlayerAssignment_0_1 : ( ( RULE_ID ) ) ;
     public final void rule__LValue__PlayerAssignment_0_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6588:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6589:2: ( ( RULE_ID ) )
+            // InternalGames.g:6582:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6583:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6589:2: ( ( RULE_ID ) )
-            // InternalGames.g:6590:3: ( RULE_ID )
+            // InternalGames.g:6583:2: ( ( RULE_ID ) )
+            // InternalGames.g:6584:3: ( RULE_ID )
             {
              before(grammarAccess.getLValueAccess().getPlayerPlayerCrossReference_0_1_0()); 
-            // InternalGames.g:6591:3: ( RULE_ID )
-            // InternalGames.g:6592:4: RULE_ID
+            // InternalGames.g:6585:3: ( RULE_ID )
+            // InternalGames.g:6586:4: RULE_ID
             {
              before(grammarAccess.getLValueAccess().getPlayerPlayerIDTerminalRuleCall_0_1_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -19573,21 +19555,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__PlayerAssignment_1_1"
-    // InternalGames.g:6603:1: rule__LValue__PlayerAssignment_1_1 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6597:1: rule__LValue__PlayerAssignment_1_1 : ( ( RULE_ID ) ) ;
     public final void rule__LValue__PlayerAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6607:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6608:2: ( ( RULE_ID ) )
+            // InternalGames.g:6601:1: ( ( ( RULE_ID ) ) )
+            // InternalGames.g:6602:2: ( ( RULE_ID ) )
             {
-            // InternalGames.g:6608:2: ( ( RULE_ID ) )
-            // InternalGames.g:6609:3: ( RULE_ID )
+            // InternalGames.g:6602:2: ( ( RULE_ID ) )
+            // InternalGames.g:6603:3: ( RULE_ID )
             {
              before(grammarAccess.getLValueAccess().getPlayerPlayerCrossReference_1_1_0()); 
-            // InternalGames.g:6610:3: ( RULE_ID )
-            // InternalGames.g:6611:4: RULE_ID
+            // InternalGames.g:6604:3: ( RULE_ID )
+            // InternalGames.g:6605:4: RULE_ID
             {
              before(grammarAccess.getLValueAccess().getPlayerPlayerIDTerminalRuleCall_1_1_0_1()); 
             match(input,RULE_ID,FOLLOW_2); 
@@ -19618,29 +19600,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__VarNameAssignment_1_3"
-    // InternalGames.g:6622:1: rule__LValue__VarNameAssignment_1_3 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6616:1: rule__LValue__VarNameAssignment_1_3 : ( RULE_ID ) ;
     public final void rule__LValue__VarNameAssignment_1_3() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6626:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6627:2: ( ( RULE_ID ) )
+            // InternalGames.g:6620:1: ( ( RULE_ID ) )
+            // InternalGames.g:6621:2: ( RULE_ID )
             {
-            // InternalGames.g:6627:2: ( ( RULE_ID ) )
-            // InternalGames.g:6628:3: ( RULE_ID )
+            // InternalGames.g:6621:2: ( RULE_ID )
+            // InternalGames.g:6622:3: RULE_ID
             {
-             before(grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_1_3_0()); 
-            // InternalGames.g:6629:3: ( RULE_ID )
-            // InternalGames.g:6630:4: RULE_ID
-            {
-             before(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_1_3_0_1()); 
+             before(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_1_3_0()); 
             match(input,RULE_ID,FOLLOW_2); 
-             after(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_1_3_0_1()); 
-
-            }
-
-             after(grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_1_3_0()); 
+             after(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_1_3_0()); 
 
             }
 
@@ -19663,29 +19637,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__LValue__VarNameAssignment_2_1"
-    // InternalGames.g:6641:1: rule__LValue__VarNameAssignment_2_1 : ( ( RULE_ID ) ) ;
+    // InternalGames.g:6631:1: rule__LValue__VarNameAssignment_2_1 : ( RULE_ID ) ;
     public final void rule__LValue__VarNameAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6645:1: ( ( ( RULE_ID ) ) )
-            // InternalGames.g:6646:2: ( ( RULE_ID ) )
+            // InternalGames.g:6635:1: ( ( RULE_ID ) )
+            // InternalGames.g:6636:2: ( RULE_ID )
             {
-            // InternalGames.g:6646:2: ( ( RULE_ID ) )
-            // InternalGames.g:6647:3: ( RULE_ID )
+            // InternalGames.g:6636:2: ( RULE_ID )
+            // InternalGames.g:6637:3: RULE_ID
             {
-             before(grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_2_1_0()); 
-            // InternalGames.g:6648:3: ( RULE_ID )
-            // InternalGames.g:6649:4: RULE_ID
-            {
-             before(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_2_1_0_1()); 
+             before(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_2_1_0()); 
             match(input,RULE_ID,FOLLOW_2); 
-             after(grammarAccess.getLValueAccess().getVarNameIntVarIDTerminalRuleCall_2_1_0_1()); 
-
-            }
-
-             after(grammarAccess.getLValueAccess().getVarNameIntVarCrossReference_2_1_0()); 
+             after(grammarAccess.getLValueAccess().getVarNameIDTerminalRuleCall_2_1_0()); 
 
             }
 
@@ -19708,17 +19674,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__OrExpression__RightAssignment_1_2"
-    // InternalGames.g:6660:1: rule__OrExpression__RightAssignment_1_2 : ( ruleAndExpression ) ;
+    // InternalGames.g:6646:1: rule__OrExpression__RightAssignment_1_2 : ( ruleAndExpression ) ;
     public final void rule__OrExpression__RightAssignment_1_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6664:1: ( ( ruleAndExpression ) )
-            // InternalGames.g:6665:2: ( ruleAndExpression )
+            // InternalGames.g:6650:1: ( ( ruleAndExpression ) )
+            // InternalGames.g:6651:2: ( ruleAndExpression )
             {
-            // InternalGames.g:6665:2: ( ruleAndExpression )
-            // InternalGames.g:6666:3: ruleAndExpression
+            // InternalGames.g:6651:2: ( ruleAndExpression )
+            // InternalGames.g:6652:3: ruleAndExpression
             {
              before(grammarAccess.getOrExpressionAccess().getRightAndExpressionParserRuleCall_1_2_0()); 
             pushFollow(FOLLOW_2);
@@ -19749,17 +19715,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__AndExpression__RightAssignment_1_2"
-    // InternalGames.g:6675:1: rule__AndExpression__RightAssignment_1_2 : ( ruleComparisonExpression ) ;
+    // InternalGames.g:6661:1: rule__AndExpression__RightAssignment_1_2 : ( ruleComparisonExpression ) ;
     public final void rule__AndExpression__RightAssignment_1_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6679:1: ( ( ruleComparisonExpression ) )
-            // InternalGames.g:6680:2: ( ruleComparisonExpression )
+            // InternalGames.g:6665:1: ( ( ruleComparisonExpression ) )
+            // InternalGames.g:6666:2: ( ruleComparisonExpression )
             {
-            // InternalGames.g:6680:2: ( ruleComparisonExpression )
-            // InternalGames.g:6681:3: ruleComparisonExpression
+            // InternalGames.g:6666:2: ( ruleComparisonExpression )
+            // InternalGames.g:6667:3: ruleComparisonExpression
             {
              before(grammarAccess.getAndExpressionAccess().getRightComparisonExpressionParserRuleCall_1_2_0()); 
             pushFollow(FOLLOW_2);
@@ -19790,21 +19756,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__OpAssignment_1_1"
-    // InternalGames.g:6690:1: rule__ComparisonExpression__OpAssignment_1_1 : ( ( rule__ComparisonExpression__OpAlternatives_1_1_0 ) ) ;
+    // InternalGames.g:6676:1: rule__ComparisonExpression__OpAssignment_1_1 : ( ( rule__ComparisonExpression__OpAlternatives_1_1_0 ) ) ;
     public final void rule__ComparisonExpression__OpAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6694:1: ( ( ( rule__ComparisonExpression__OpAlternatives_1_1_0 ) ) )
-            // InternalGames.g:6695:2: ( ( rule__ComparisonExpression__OpAlternatives_1_1_0 ) )
+            // InternalGames.g:6680:1: ( ( ( rule__ComparisonExpression__OpAlternatives_1_1_0 ) ) )
+            // InternalGames.g:6681:2: ( ( rule__ComparisonExpression__OpAlternatives_1_1_0 ) )
             {
-            // InternalGames.g:6695:2: ( ( rule__ComparisonExpression__OpAlternatives_1_1_0 ) )
-            // InternalGames.g:6696:3: ( rule__ComparisonExpression__OpAlternatives_1_1_0 )
+            // InternalGames.g:6681:2: ( ( rule__ComparisonExpression__OpAlternatives_1_1_0 ) )
+            // InternalGames.g:6682:3: ( rule__ComparisonExpression__OpAlternatives_1_1_0 )
             {
              before(grammarAccess.getComparisonExpressionAccess().getOpAlternatives_1_1_0()); 
-            // InternalGames.g:6697:3: ( rule__ComparisonExpression__OpAlternatives_1_1_0 )
-            // InternalGames.g:6697:4: rule__ComparisonExpression__OpAlternatives_1_1_0
+            // InternalGames.g:6683:3: ( rule__ComparisonExpression__OpAlternatives_1_1_0 )
+            // InternalGames.g:6683:4: rule__ComparisonExpression__OpAlternatives_1_1_0
             {
             pushFollow(FOLLOW_2);
             rule__ComparisonExpression__OpAlternatives_1_1_0();
@@ -19837,17 +19803,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__ComparisonExpression__RightAssignment_1_2"
-    // InternalGames.g:6705:1: rule__ComparisonExpression__RightAssignment_1_2 : ( ruleAddition ) ;
+    // InternalGames.g:6691:1: rule__ComparisonExpression__RightAssignment_1_2 : ( ruleAddition ) ;
     public final void rule__ComparisonExpression__RightAssignment_1_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6709:1: ( ( ruleAddition ) )
-            // InternalGames.g:6710:2: ( ruleAddition )
+            // InternalGames.g:6695:1: ( ( ruleAddition ) )
+            // InternalGames.g:6696:2: ( ruleAddition )
             {
-            // InternalGames.g:6710:2: ( ruleAddition )
-            // InternalGames.g:6711:3: ruleAddition
+            // InternalGames.g:6696:2: ( ruleAddition )
+            // InternalGames.g:6697:3: ruleAddition
             {
              before(grammarAccess.getComparisonExpressionAccess().getRightAdditionParserRuleCall_1_2_0()); 
             pushFollow(FOLLOW_2);
@@ -19878,17 +19844,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Addition__RightAssignment_1_1"
-    // InternalGames.g:6720:1: rule__Addition__RightAssignment_1_1 : ( ruleMultiplication ) ;
+    // InternalGames.g:6706:1: rule__Addition__RightAssignment_1_1 : ( ruleMultiplication ) ;
     public final void rule__Addition__RightAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6724:1: ( ( ruleMultiplication ) )
-            // InternalGames.g:6725:2: ( ruleMultiplication )
+            // InternalGames.g:6710:1: ( ( ruleMultiplication ) )
+            // InternalGames.g:6711:2: ( ruleMultiplication )
             {
-            // InternalGames.g:6725:2: ( ruleMultiplication )
-            // InternalGames.g:6726:3: ruleMultiplication
+            // InternalGames.g:6711:2: ( ruleMultiplication )
+            // InternalGames.g:6712:3: ruleMultiplication
             {
              before(grammarAccess.getAdditionAccess().getRightMultiplicationParserRuleCall_1_1_0()); 
             pushFollow(FOLLOW_2);
@@ -19919,17 +19885,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Multiplication__RightAssignment_1_1"
-    // InternalGames.g:6735:1: rule__Multiplication__RightAssignment_1_1 : ( rulePrimary ) ;
+    // InternalGames.g:6721:1: rule__Multiplication__RightAssignment_1_1 : ( rulePrimary ) ;
     public final void rule__Multiplication__RightAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6739:1: ( ( rulePrimary ) )
-            // InternalGames.g:6740:2: ( rulePrimary )
+            // InternalGames.g:6725:1: ( ( rulePrimary ) )
+            // InternalGames.g:6726:2: ( rulePrimary )
             {
-            // InternalGames.g:6740:2: ( rulePrimary )
-            // InternalGames.g:6741:3: rulePrimary
+            // InternalGames.g:6726:2: ( rulePrimary )
+            // InternalGames.g:6727:3: rulePrimary
             {
              before(grammarAccess.getMultiplicationAccess().getRightPrimaryParserRuleCall_1_1_0()); 
             pushFollow(FOLLOW_2);
@@ -19960,17 +19926,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__ValueAssignment_1_1"
-    // InternalGames.g:6750:1: rule__Primary__ValueAssignment_1_1 : ( RULE_INT ) ;
+    // InternalGames.g:6736:1: rule__Primary__ValueAssignment_1_1 : ( RULE_INT ) ;
     public final void rule__Primary__ValueAssignment_1_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6754:1: ( ( RULE_INT ) )
-            // InternalGames.g:6755:2: ( RULE_INT )
+            // InternalGames.g:6740:1: ( ( RULE_INT ) )
+            // InternalGames.g:6741:2: ( RULE_INT )
             {
-            // InternalGames.g:6755:2: ( RULE_INT )
-            // InternalGames.g:6756:3: RULE_INT
+            // InternalGames.g:6741:2: ( RULE_INT )
+            // InternalGames.g:6742:3: RULE_INT
             {
              before(grammarAccess.getPrimaryAccess().getValueINTTerminalRuleCall_1_1_0()); 
             match(input,RULE_INT,FOLLOW_2); 
@@ -19997,21 +19963,21 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__ValueAssignment_2_1"
-    // InternalGames.g:6765:1: rule__Primary__ValueAssignment_2_1 : ( ( rule__Primary__ValueAlternatives_2_1_0 ) ) ;
+    // InternalGames.g:6751:1: rule__Primary__ValueAssignment_2_1 : ( ( rule__Primary__ValueAlternatives_2_1_0 ) ) ;
     public final void rule__Primary__ValueAssignment_2_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6769:1: ( ( ( rule__Primary__ValueAlternatives_2_1_0 ) ) )
-            // InternalGames.g:6770:2: ( ( rule__Primary__ValueAlternatives_2_1_0 ) )
+            // InternalGames.g:6755:1: ( ( ( rule__Primary__ValueAlternatives_2_1_0 ) ) )
+            // InternalGames.g:6756:2: ( ( rule__Primary__ValueAlternatives_2_1_0 ) )
             {
-            // InternalGames.g:6770:2: ( ( rule__Primary__ValueAlternatives_2_1_0 ) )
-            // InternalGames.g:6771:3: ( rule__Primary__ValueAlternatives_2_1_0 )
+            // InternalGames.g:6756:2: ( ( rule__Primary__ValueAlternatives_2_1_0 ) )
+            // InternalGames.g:6757:3: ( rule__Primary__ValueAlternatives_2_1_0 )
             {
              before(grammarAccess.getPrimaryAccess().getValueAlternatives_2_1_0()); 
-            // InternalGames.g:6772:3: ( rule__Primary__ValueAlternatives_2_1_0 )
-            // InternalGames.g:6772:4: rule__Primary__ValueAlternatives_2_1_0
+            // InternalGames.g:6758:3: ( rule__Primary__ValueAlternatives_2_1_0 )
+            // InternalGames.g:6758:4: rule__Primary__ValueAlternatives_2_1_0
             {
             pushFollow(FOLLOW_2);
             rule__Primary__ValueAlternatives_2_1_0();
@@ -20044,17 +20010,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__TargetAssignment_3_1"
-    // InternalGames.g:6780:1: rule__Primary__TargetAssignment_3_1 : ( ruleLValue ) ;
+    // InternalGames.g:6766:1: rule__Primary__TargetAssignment_3_1 : ( ruleLValue ) ;
     public final void rule__Primary__TargetAssignment_3_1() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6784:1: ( ( ruleLValue ) )
-            // InternalGames.g:6785:2: ( ruleLValue )
+            // InternalGames.g:6770:1: ( ( ruleLValue ) )
+            // InternalGames.g:6771:2: ( ruleLValue )
             {
-            // InternalGames.g:6785:2: ( ruleLValue )
-            // InternalGames.g:6786:3: ruleLValue
+            // InternalGames.g:6771:2: ( ruleLValue )
+            // InternalGames.g:6772:3: ruleLValue
             {
              before(grammarAccess.getPrimaryAccess().getTargetLValueParserRuleCall_3_1_0()); 
             pushFollow(FOLLOW_2);
@@ -20085,17 +20051,17 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     // $ANTLR start "rule__Primary__ExpressionAssignment_4_2"
-    // InternalGames.g:6795:1: rule__Primary__ExpressionAssignment_4_2 : ( rulePrimary ) ;
+    // InternalGames.g:6781:1: rule__Primary__ExpressionAssignment_4_2 : ( rulePrimary ) ;
     public final void rule__Primary__ExpressionAssignment_4_2() throws RecognitionException {
 
         		int stackSize = keepStackSize();
         	
         try {
-            // InternalGames.g:6799:1: ( ( rulePrimary ) )
-            // InternalGames.g:6800:2: ( rulePrimary )
+            // InternalGames.g:6785:1: ( ( rulePrimary ) )
+            // InternalGames.g:6786:2: ( rulePrimary )
             {
-            // InternalGames.g:6800:2: ( rulePrimary )
-            // InternalGames.g:6801:3: rulePrimary
+            // InternalGames.g:6786:2: ( rulePrimary )
+            // InternalGames.g:6787:3: rulePrimary
             {
              before(grammarAccess.getPrimaryAccess().getExpressionPrimaryParserRuleCall_4_2_0()); 
             pushFollow(FOLLOW_2);
@@ -20128,7 +20094,6 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
 
 
     protected DFA3 dfa3 = new DFA3(this);
-    protected DFA11 dfa11 = new DFA11(this);
     static final String dfa_1s = "\12\uffff";
     static final String dfa_2s = "\1\4\3\uffff\1\15\1\uffff\1\4\1\uffff\2\15";
     static final String dfa_3s = "\1\73\3\uffff\1\72\1\uffff\1\40\1\uffff\2\72";
@@ -20168,62 +20133,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
             this.transition = dfa_6;
         }
         public String getDescription() {
-            return "809:1: rule__Statement__Alternatives : ( ( ruleConditional ) | ( rulePrintStmt ) | ( ruleExpressionStmt ) | ( ruleIntVar ) | ( ruleAssignment ) );";
-        }
-    }
-    static final String dfa_7s = "\25\uffff";
-    static final String dfa_8s = "\1\1\24\uffff";
-    static final String dfa_9s = "\1\23\1\uffff\1\4\1\uffff\1\27\1\30\1\27\1\4\1\31\1\32\1\27\1\4\1\31\1\33\1\4\1\34\1\35\1\4\1\34\1\31\1\uffff";
-    static final String dfa_10s = "\1\56\1\uffff\1\4\1\uffff\1\27\1\30\1\27\1\4\1\31\1\32\1\27\1\4\1\31\1\33\1\4\1\34\1\35\1\4\1\34\1\31\1\uffff";
-    static final String dfa_11s = "\1\uffff\1\2\1\uffff\1\1\20\uffff\1\1";
-    static final String dfa_12s = "\25\uffff}>";
-    static final String[] dfa_13s = {
-            "\3\3\1\2\1\uffff\1\3\1\uffff\1\1\4\uffff\1\3\7\uffff\2\3\5\uffff\1\1",
-            "",
-            "\1\4",
-            "",
-            "\1\5",
-            "\1\6",
-            "\1\7",
-            "\1\10",
-            "\1\11",
-            "\1\12",
-            "\1\13",
-            "\1\14",
-            "\1\15",
-            "\1\16",
-            "\1\17",
-            "\1\20",
-            "\1\21",
-            "\1\22",
-            "\1\23",
-            "\1\24",
-            ""
-    };
-
-    static final short[] dfa_7 = DFA.unpackEncodedString(dfa_7s);
-    static final short[] dfa_8 = DFA.unpackEncodedString(dfa_8s);
-    static final char[] dfa_9 = DFA.unpackEncodedStringToUnsignedChars(dfa_9s);
-    static final char[] dfa_10 = DFA.unpackEncodedStringToUnsignedChars(dfa_10s);
-    static final short[] dfa_11 = DFA.unpackEncodedString(dfa_11s);
-    static final short[] dfa_12 = DFA.unpackEncodedString(dfa_12s);
-    static final short[][] dfa_13 = unpackEncodedStringArray(dfa_13s);
-
-    class DFA11 extends DFA {
-
-        public DFA11(BaseRecognizer recognizer) {
-            this.recognizer = recognizer;
-            this.decisionNumber = 11;
-            this.eot = dfa_7;
-            this.eof = dfa_8;
-            this.min = dfa_9;
-            this.max = dfa_10;
-            this.accept = dfa_11;
-            this.special = dfa_12;
-            this.transition = dfa_13;
-        }
-        public String getDescription() {
-            return "()* loopback of 1056:2: ( rule__Model__ElementsAssignment_0 )*";
+            return "803:1: rule__Statement__Alternatives : ( ( ruleConditional ) | ( rulePrintStmt ) | ( ruleExpressionStmt ) | ( ruleIntVar ) | ( ruleAssignment ) );";
         }
     }
  
@@ -20231,7 +20141,7 @@ public class InternalGamesParser extends AbstractInternalContentAssistParser {
     public static final BitSet FOLLOW_1 = new BitSet(new long[]{0x0000000000000000L});
     public static final BitSet FOLLOW_2 = new BitSet(new long[]{0x0000000000000002L});
     public static final BitSet FOLLOW_3 = new BitSet(new long[]{0x0000400004400000L});
-    public static final BitSet FOLLOW_4 = new BitSet(new long[]{0x0000018081780002L});
+    public static final BitSet FOLLOW_4 = new BitSet(new long[]{0x0000018081380002L});
     public static final BitSet FOLLOW_5 = new BitSet(new long[]{0x0000000000000010L});
     public static final BitSet FOLLOW_6 = new BitSet(new long[]{0x0000000000800000L});
     public static final BitSet FOLLOW_7 = new BitSet(new long[]{0x0000000001000000L});

@@ -3,6 +3,7 @@
  */
 package org.example.games.games;
 
+import org.eclipse.emf.ecore.EObject;
 
 /**
  * <!-- begin-user-doc -->
@@ -13,6 +14,7 @@ package org.example.games.games;
  * The following features are supported:
  * </p>
  * <ul>
+ *   <li>{@link org.example.games.games.Game#getName <em>Name</em>}</li>
  *   <li>{@link org.example.games.games.Game#getRule <em>Rule</em>}</li>
  *   <li>{@link org.example.games.games.Game#getScript <em>Script</em>}</li>
  *   <li>{@link org.example.games.games.Game#getPlayer1 <em>Player1</em>}</li>
@@ -23,8 +25,30 @@ package org.example.games.games;
  * @model
  * @generated
  */
-public interface Game extends TopLevel
+public interface Game extends EObject
 {
+  /**
+   * Returns the value of the '<em><b>Name</b></em>' attribute.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @return the value of the '<em>Name</em>' attribute.
+   * @see #setName(String)
+   * @see org.example.games.games.GamesPackage#getGame_Name()
+   * @model
+   * @generated
+   */
+  String getName();
+
+  /**
+   * Sets the value of the '{@link org.example.games.games.Game#getName <em>Name</em>}' attribute.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @param value the new value of the '<em>Name</em>' attribute.
+   * @see #getName()
+   * @generated
+   */
+  void setName(String value);
+
   /**
    * Returns the value of the '<em><b>Rule</b></em>' reference.
    * <!-- begin-user-doc -->

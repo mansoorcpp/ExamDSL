@@ -1101,10 +1101,10 @@ public class InternalGamesLexer extends Lexer {
         try {
             int _type = RULE_ID;
             int _channel = DEFAULT_TOKEN_CHANNEL;
-            // InternalGames.g:6810:9: ( ( '^' )? ( 'a' .. 'z' | 'A' .. 'Z' | '_' ) ( 'a' .. 'z' | 'A' .. 'Z' | '_' | '0' .. '9' )* )
-            // InternalGames.g:6810:11: ( '^' )? ( 'a' .. 'z' | 'A' .. 'Z' | '_' ) ( 'a' .. 'z' | 'A' .. 'Z' | '_' | '0' .. '9' )*
+            // InternalGames.g:6796:9: ( ( '^' )? ( 'a' .. 'z' | 'A' .. 'Z' | '_' ) ( 'a' .. 'z' | 'A' .. 'Z' | '_' | '0' .. '9' )* )
+            // InternalGames.g:6796:11: ( '^' )? ( 'a' .. 'z' | 'A' .. 'Z' | '_' ) ( 'a' .. 'z' | 'A' .. 'Z' | '_' | '0' .. '9' )*
             {
-            // InternalGames.g:6810:11: ( '^' )?
+            // InternalGames.g:6796:11: ( '^' )?
             int alt1=2;
             int LA1_0 = input.LA(1);
 
@@ -1113,7 +1113,7 @@ public class InternalGamesLexer extends Lexer {
             }
             switch (alt1) {
                 case 1 :
-                    // InternalGames.g:6810:11: '^'
+                    // InternalGames.g:6796:11: '^'
                     {
                     match('^'); 
 
@@ -1131,7 +1131,7 @@ public class InternalGamesLexer extends Lexer {
                 recover(mse);
                 throw mse;}
 
-            // InternalGames.g:6810:40: ( 'a' .. 'z' | 'A' .. 'Z' | '_' | '0' .. '9' )*
+            // InternalGames.g:6796:40: ( 'a' .. 'z' | 'A' .. 'Z' | '_' | '0' .. '9' )*
             loop2:
             do {
                 int alt2=2;
@@ -1180,10 +1180,10 @@ public class InternalGamesLexer extends Lexer {
         try {
             int _type = RULE_INT;
             int _channel = DEFAULT_TOKEN_CHANNEL;
-            // InternalGames.g:6812:10: ( ( '0' .. '9' )+ )
-            // InternalGames.g:6812:12: ( '0' .. '9' )+
+            // InternalGames.g:6798:10: ( ( '0' .. '9' )+ )
+            // InternalGames.g:6798:12: ( '0' .. '9' )+
             {
-            // InternalGames.g:6812:12: ( '0' .. '9' )+
+            // InternalGames.g:6798:12: ( '0' .. '9' )+
             int cnt3=0;
             loop3:
             do {
@@ -1197,7 +1197,7 @@ public class InternalGamesLexer extends Lexer {
 
                 switch (alt3) {
             	case 1 :
-            	    // InternalGames.g:6812:13: '0' .. '9'
+            	    // InternalGames.g:6798:13: '0' .. '9'
             	    {
             	    matchRange('0','9'); 
 
@@ -1229,10 +1229,10 @@ public class InternalGamesLexer extends Lexer {
         try {
             int _type = RULE_STRING;
             int _channel = DEFAULT_TOKEN_CHANNEL;
-            // InternalGames.g:6814:13: ( ( '\"' ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )* '\"' | '\\'' ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )* '\\'' ) )
-            // InternalGames.g:6814:15: ( '\"' ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )* '\"' | '\\'' ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )* '\\'' )
+            // InternalGames.g:6800:13: ( ( '\"' ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )* '\"' | '\\'' ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )* '\\'' ) )
+            // InternalGames.g:6800:15: ( '\"' ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )* '\"' | '\\'' ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )* '\\'' )
             {
-            // InternalGames.g:6814:15: ( '\"' ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )* '\"' | '\\'' ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )* '\\'' )
+            // InternalGames.g:6800:15: ( '\"' ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )* '\"' | '\\'' ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )* '\\'' )
             int alt6=2;
             int LA6_0 = input.LA(1);
 
@@ -1250,10 +1250,10 @@ public class InternalGamesLexer extends Lexer {
             }
             switch (alt6) {
                 case 1 :
-                    // InternalGames.g:6814:16: '\"' ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )* '\"'
+                    // InternalGames.g:6800:16: '\"' ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )* '\"'
                     {
                     match('\"'); 
-                    // InternalGames.g:6814:20: ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )*
+                    // InternalGames.g:6800:20: ( '\\\\' . | ~ ( ( '\\\\' | '\"' ) ) )*
                     loop4:
                     do {
                         int alt4=3;
@@ -1269,7 +1269,7 @@ public class InternalGamesLexer extends Lexer {
 
                         switch (alt4) {
                     	case 1 :
-                    	    // InternalGames.g:6814:21: '\\\\' .
+                    	    // InternalGames.g:6800:21: '\\\\' .
                     	    {
                     	    match('\\'); 
                     	    matchAny(); 
@@ -1277,7 +1277,7 @@ public class InternalGamesLexer extends Lexer {
                     	    }
                     	    break;
                     	case 2 :
-                    	    // InternalGames.g:6814:28: ~ ( ( '\\\\' | '\"' ) )
+                    	    // InternalGames.g:6800:28: ~ ( ( '\\\\' | '\"' ) )
                     	    {
                     	    if ( (input.LA(1)>='\u0000' && input.LA(1)<='!')||(input.LA(1)>='#' && input.LA(1)<='[')||(input.LA(1)>=']' && input.LA(1)<='\uFFFF') ) {
                     	        input.consume();
@@ -1302,10 +1302,10 @@ public class InternalGamesLexer extends Lexer {
                     }
                     break;
                 case 2 :
-                    // InternalGames.g:6814:48: '\\'' ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )* '\\''
+                    // InternalGames.g:6800:48: '\\'' ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )* '\\''
                     {
                     match('\''); 
-                    // InternalGames.g:6814:53: ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )*
+                    // InternalGames.g:6800:53: ( '\\\\' . | ~ ( ( '\\\\' | '\\'' ) ) )*
                     loop5:
                     do {
                         int alt5=3;
@@ -1321,7 +1321,7 @@ public class InternalGamesLexer extends Lexer {
 
                         switch (alt5) {
                     	case 1 :
-                    	    // InternalGames.g:6814:54: '\\\\' .
+                    	    // InternalGames.g:6800:54: '\\\\' .
                     	    {
                     	    match('\\'); 
                     	    matchAny(); 
@@ -1329,7 +1329,7 @@ public class InternalGamesLexer extends Lexer {
                     	    }
                     	    break;
                     	case 2 :
-                    	    // InternalGames.g:6814:61: ~ ( ( '\\\\' | '\\'' ) )
+                    	    // InternalGames.g:6800:61: ~ ( ( '\\\\' | '\\'' ) )
                     	    {
                     	    if ( (input.LA(1)>='\u0000' && input.LA(1)<='&')||(input.LA(1)>='(' && input.LA(1)<='[')||(input.LA(1)>=']' && input.LA(1)<='\uFFFF') ) {
                     	        input.consume();
@@ -1372,12 +1372,12 @@ public class InternalGamesLexer extends Lexer {
         try {
             int _type = RULE_ML_COMMENT;
             int _channel = DEFAULT_TOKEN_CHANNEL;
-            // InternalGames.g:6816:17: ( '/*' ( options {greedy=false; } : . )* '*/' )
-            // InternalGames.g:6816:19: '/*' ( options {greedy=false; } : . )* '*/'
+            // InternalGames.g:6802:17: ( '/*' ( options {greedy=false; } : . )* '*/' )
+            // InternalGames.g:6802:19: '/*' ( options {greedy=false; } : . )* '*/'
             {
             match("/*"); 
 
-            // InternalGames.g:6816:24: ( options {greedy=false; } : . )*
+            // InternalGames.g:6802:24: ( options {greedy=false; } : . )*
             loop7:
             do {
                 int alt7=2;
@@ -1402,7 +1402,7 @@ public class InternalGamesLexer extends Lexer {
 
                 switch (alt7) {
             	case 1 :
-            	    // InternalGames.g:6816:52: .
+            	    // InternalGames.g:6802:52: .
             	    {
             	    matchAny(); 
 
@@ -1432,12 +1432,12 @@ public class InternalGamesLexer extends Lexer {
         try {
             int _type = RULE_SL_COMMENT;
             int _channel = DEFAULT_TOKEN_CHANNEL;
-            // InternalGames.g:6818:17: ( '//' (~ ( ( '\\n' | '\\r' ) ) )* ( ( '\\r' )? '\\n' )? )
-            // InternalGames.g:6818:19: '//' (~ ( ( '\\n' | '\\r' ) ) )* ( ( '\\r' )? '\\n' )?
+            // InternalGames.g:6804:17: ( '//' (~ ( ( '\\n' | '\\r' ) ) )* ( ( '\\r' )? '\\n' )? )
+            // InternalGames.g:6804:19: '//' (~ ( ( '\\n' | '\\r' ) ) )* ( ( '\\r' )? '\\n' )?
             {
             match("//"); 
 
-            // InternalGames.g:6818:24: (~ ( ( '\\n' | '\\r' ) ) )*
+            // InternalGames.g:6804:24: (~ ( ( '\\n' | '\\r' ) ) )*
             loop8:
             do {
                 int alt8=2;
@@ -1450,7 +1450,7 @@ public class InternalGamesLexer extends Lexer {
 
                 switch (alt8) {
             	case 1 :
-            	    // InternalGames.g:6818:24: ~ ( ( '\\n' | '\\r' ) )
+            	    // InternalGames.g:6804:24: ~ ( ( '\\n' | '\\r' ) )
             	    {
             	    if ( (input.LA(1)>='\u0000' && input.LA(1)<='\t')||(input.LA(1)>='\u000B' && input.LA(1)<='\f')||(input.LA(1)>='\u000E' && input.LA(1)<='\uFFFF') ) {
             	        input.consume();
@@ -1470,7 +1470,7 @@ public class InternalGamesLexer extends Lexer {
                 }
             } while (true);
 
-            // InternalGames.g:6818:40: ( ( '\\r' )? '\\n' )?
+            // InternalGames.g:6804:40: ( ( '\\r' )? '\\n' )?
             int alt10=2;
             int LA10_0 = input.LA(1);
 
@@ -1479,9 +1479,9 @@ public class InternalGamesLexer extends Lexer {
             }
             switch (alt10) {
                 case 1 :
-                    // InternalGames.g:6818:41: ( '\\r' )? '\\n'
+                    // InternalGames.g:6804:41: ( '\\r' )? '\\n'
                     {
-                    // InternalGames.g:6818:41: ( '\\r' )?
+                    // InternalGames.g:6804:41: ( '\\r' )?
                     int alt9=2;
                     int LA9_0 = input.LA(1);
 
@@ -1490,7 +1490,7 @@ public class InternalGamesLexer extends Lexer {
                     }
                     switch (alt9) {
                         case 1 :
-                            // InternalGames.g:6818:41: '\\r'
+                            // InternalGames.g:6804:41: '\\r'
                             {
                             match('\r'); 
 
@@ -1522,10 +1522,10 @@ public class InternalGamesLexer extends Lexer {
         try {
             int _type = RULE_WS;
             int _channel = DEFAULT_TOKEN_CHANNEL;
-            // InternalGames.g:6820:9: ( ( ' ' | '\\t' | '\\r' | '\\n' )+ )
-            // InternalGames.g:6820:11: ( ' ' | '\\t' | '\\r' | '\\n' )+
+            // InternalGames.g:6806:9: ( ( ' ' | '\\t' | '\\r' | '\\n' )+ )
+            // InternalGames.g:6806:11: ( ' ' | '\\t' | '\\r' | '\\n' )+
             {
-            // InternalGames.g:6820:11: ( ' ' | '\\t' | '\\r' | '\\n' )+
+            // InternalGames.g:6806:11: ( ' ' | '\\t' | '\\r' | '\\n' )+
             int cnt11=0;
             loop11:
             do {
@@ -1579,8 +1579,8 @@ public class InternalGamesLexer extends Lexer {
         try {
             int _type = RULE_ANY_OTHER;
             int _channel = DEFAULT_TOKEN_CHANNEL;
-            // InternalGames.g:6822:16: ( . )
-            // InternalGames.g:6822:18: .
+            // InternalGames.g:6808:16: ( . )
+            // InternalGames.g:6808:18: .
             {
             matchAny(); 
 

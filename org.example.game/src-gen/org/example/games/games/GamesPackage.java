@@ -158,7 +158,7 @@ public interface GamesPackage extends EPackage
    * @generated
    * @ordered
    */
-  int GAME__NAME = TOP_LEVEL__NAME;
+  int GAME__NAME = 0;
 
   /**
    * The feature id for the '<em><b>Rule</b></em>' reference.
@@ -167,7 +167,7 @@ public interface GamesPackage extends EPackage
    * @generated
    * @ordered
    */
-  int GAME__RULE = TOP_LEVEL_FEATURE_COUNT + 0;
+  int GAME__RULE = 1;
 
   /**
    * The feature id for the '<em><b>Script</b></em>' reference.
@@ -176,7 +176,7 @@ public interface GamesPackage extends EPackage
    * @generated
    * @ordered
    */
-  int GAME__SCRIPT = TOP_LEVEL_FEATURE_COUNT + 1;
+  int GAME__SCRIPT = 2;
 
   /**
    * The feature id for the '<em><b>Player1</b></em>' reference.
@@ -185,7 +185,7 @@ public interface GamesPackage extends EPackage
    * @generated
    * @ordered
    */
-  int GAME__PLAYER1 = TOP_LEVEL_FEATURE_COUNT + 2;
+  int GAME__PLAYER1 = 3;
 
   /**
    * The feature id for the '<em><b>Player2</b></em>' reference.
@@ -194,7 +194,7 @@ public interface GamesPackage extends EPackage
    * @generated
    * @ordered
    */
-  int GAME__PLAYER2 = TOP_LEVEL_FEATURE_COUNT + 3;
+  int GAME__PLAYER2 = 4;
 
   /**
    * The number of structural features of the '<em>Game</em>' class.
@@ -203,7 +203,7 @@ public interface GamesPackage extends EPackage
    * @generated
    * @ordered
    */
-  int GAME_FEATURE_COUNT = TOP_LEVEL_FEATURE_COUNT + 4;
+  int GAME_FEATURE_COUNT = 5;
 
   /**
    * The meta object id for the '{@link org.example.games.games.impl.IntVarImpl <em>Int Var</em>}' class.
@@ -946,7 +946,7 @@ public interface GamesPackage extends EPackage
   int PLAYER_VAR_LVALUE__PLAYER = LVALUE_FEATURE_COUNT + 0;
 
   /**
-   * The feature id for the '<em><b>Var Name</b></em>' reference.
+   * The feature id for the '<em><b>Var Name</b></em>' attribute.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
    * @generated
@@ -974,7 +974,7 @@ public interface GamesPackage extends EPackage
   int VAR_LVALUE = 23;
 
   /**
-   * The feature id for the '<em><b>Var Name</b></em>' reference.
+   * The feature id for the '<em><b>Var Name</b></em>' attribute.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
    * @generated
@@ -1466,6 +1466,17 @@ public interface GamesPackage extends EPackage
    * @generated
    */
   EClass getGame();
+
+  /**
+   * Returns the meta object for the attribute '{@link org.example.games.games.Game#getName <em>Name</em>}'.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * @return the meta object for the attribute '<em>Name</em>'.
+   * @see org.example.games.games.Game#getName()
+   * @see #getGame()
+   * @generated
+   */
+  EAttribute getGame_Name();
 
   /**
    * Returns the meta object for the reference '{@link org.example.games.games.Game#getRule <em>Rule</em>}'.
@@ -2108,15 +2119,15 @@ public interface GamesPackage extends EPackage
   EReference getPlayerVarLValue_Player();
 
   /**
-   * Returns the meta object for the reference '{@link org.example.games.games.PlayerVarLValue#getVarName <em>Var Name</em>}'.
+   * Returns the meta object for the attribute '{@link org.example.games.games.PlayerVarLValue#getVarName <em>Var Name</em>}'.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
-   * @return the meta object for the reference '<em>Var Name</em>'.
+   * @return the meta object for the attribute '<em>Var Name</em>'.
    * @see org.example.games.games.PlayerVarLValue#getVarName()
    * @see #getPlayerVarLValue()
    * @generated
    */
-  EReference getPlayerVarLValue_VarName();
+  EAttribute getPlayerVarLValue_VarName();
 
   /**
    * Returns the meta object for class '{@link org.example.games.games.VarLValue <em>Var LValue</em>}'.
@@ -2129,15 +2140,15 @@ public interface GamesPackage extends EPackage
   EClass getVarLValue();
 
   /**
-   * Returns the meta object for the reference '{@link org.example.games.games.VarLValue#getVarName <em>Var Name</em>}'.
+   * Returns the meta object for the attribute '{@link org.example.games.games.VarLValue#getVarName <em>Var Name</em>}'.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
-   * @return the meta object for the reference '<em>Var Name</em>'.
+   * @return the meta object for the attribute '<em>Var Name</em>'.
    * @see org.example.games.games.VarLValue#getVarName()
    * @see #getVarLValue()
    * @generated
    */
-  EReference getVarLValue_VarName();
+  EAttribute getVarLValue_VarName();
 
   /**
    * Returns the meta object for class '{@link org.example.games.games.OrExpression <em>Or Expression</em>}'.
@@ -2560,6 +2571,14 @@ public interface GamesPackage extends EPackage
      * @generated
      */
     EClass GAME = eINSTANCE.getGame();
+
+    /**
+     * The meta object literal for the '<em><b>Name</b></em>' attribute feature.
+     * <!-- begin-user-doc -->
+     * <!-- end-user-doc -->
+     * @generated
+     */
+    EAttribute GAME__NAME = eINSTANCE.getGame_Name();
 
     /**
      * The meta object literal for the '<em><b>Rule</b></em>' reference feature.
@@ -3082,12 +3101,12 @@ public interface GamesPackage extends EPackage
     EReference PLAYER_VAR_LVALUE__PLAYER = eINSTANCE.getPlayerVarLValue_Player();
 
     /**
-     * The meta object literal for the '<em><b>Var Name</b></em>' reference feature.
+     * The meta object literal for the '<em><b>Var Name</b></em>' attribute feature.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @generated
      */
-    EReference PLAYER_VAR_LVALUE__VAR_NAME = eINSTANCE.getPlayerVarLValue_VarName();
+    EAttribute PLAYER_VAR_LVALUE__VAR_NAME = eINSTANCE.getPlayerVarLValue_VarName();
 
     /**
      * The meta object literal for the '{@link org.example.games.games.impl.VarLValueImpl <em>Var LValue</em>}' class.
@@ -3100,12 +3119,12 @@ public interface GamesPackage extends EPackage
     EClass VAR_LVALUE = eINSTANCE.getVarLValue();
 
     /**
-     * The meta object literal for the '<em><b>Var Name</b></em>' reference feature.
+     * The meta object literal for the '<em><b>Var Name</b></em>' attribute feature.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @generated
      */
-    EReference VAR_LVALUE__VAR_NAME = eINSTANCE.getVarLValue_VarName();
+    EAttribute VAR_LVALUE__VAR_NAME = eINSTANCE.getVarLValue_VarName();
 
     /**
      * The meta object literal for the '{@link org.example.games.games.impl.OrExpressionImpl <em>Or Expression</em>}' class.

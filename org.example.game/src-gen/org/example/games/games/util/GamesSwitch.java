@@ -91,7 +91,6 @@ public class GamesSwitch<T> extends Switch<T>
       {
         Game game = (Game)theEObject;
         T result = caseGame(game);
-        if (result == null) result = caseTopLevel(game);
         if (result == null) result = defaultCase(theEObject);
         return result;
       }

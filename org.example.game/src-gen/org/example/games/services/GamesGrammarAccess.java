@@ -79,16 +79,14 @@ public class GamesGrammarAccess extends AbstractElementFinder.AbstractGrammarEle
 	public class TopLevelElements extends AbstractParserRuleElementFinder {
 		private final ParserRule rule = (ParserRule) GrammarUtil.findRuleForName(getGrammar(), "org.example.games.Games.TopLevel");
 		private final Alternatives cAlternatives = (Alternatives)rule.eContents().get(1);
-		private final RuleCall cGameParserRuleCall_0 = (RuleCall)cAlternatives.eContents().get(0);
-		private final RuleCall cRuleParserRuleCall_1 = (RuleCall)cAlternatives.eContents().get(1);
-		private final RuleCall cPlayerParserRuleCall_2 = (RuleCall)cAlternatives.eContents().get(2);
-		private final RuleCall cIntVarParserRuleCall_3 = (RuleCall)cAlternatives.eContents().get(3);
-		private final RuleCall cConditionParserRuleCall_4 = (RuleCall)cAlternatives.eContents().get(4);
-		private final RuleCall cDecisionParserRuleCall_5 = (RuleCall)cAlternatives.eContents().get(5);
+		private final RuleCall cRuleParserRuleCall_0 = (RuleCall)cAlternatives.eContents().get(0);
+		private final RuleCall cPlayerParserRuleCall_1 = (RuleCall)cAlternatives.eContents().get(1);
+		private final RuleCall cIntVarParserRuleCall_2 = (RuleCall)cAlternatives.eContents().get(2);
+		private final RuleCall cConditionParserRuleCall_3 = (RuleCall)cAlternatives.eContents().get(3);
+		private final RuleCall cDecisionParserRuleCall_4 = (RuleCall)cAlternatives.eContents().get(4);
 		
 		//TopLevel:
-		//    Game
-		//    | Rule
+		//     Rule
 		//    | Player
 		//    | IntVar
 		//    | Condition
@@ -96,31 +94,27 @@ public class GamesGrammarAccess extends AbstractElementFinder.AbstractGrammarEle
 		//    ;
 		@Override public ParserRule getRule() { return rule; }
 		
-		//Game
-		//| Rule
+		// Rule
 		//| Player
 		//| IntVar
 		//| Condition
 		//| Decision
 		public Alternatives getAlternatives() { return cAlternatives; }
 		
-		//Game
-		public RuleCall getGameParserRuleCall_0() { return cGameParserRuleCall_0; }
-		
 		//Rule
-		public RuleCall getRuleParserRuleCall_1() { return cRuleParserRuleCall_1; }
+		public RuleCall getRuleParserRuleCall_0() { return cRuleParserRuleCall_0; }
 		
 		//Player
-		public RuleCall getPlayerParserRuleCall_2() { return cPlayerParserRuleCall_2; }
+		public RuleCall getPlayerParserRuleCall_1() { return cPlayerParserRuleCall_1; }
 		
 		//IntVar
-		public RuleCall getIntVarParserRuleCall_3() { return cIntVarParserRuleCall_3; }
+		public RuleCall getIntVarParserRuleCall_2() { return cIntVarParserRuleCall_2; }
 		
 		//Condition
-		public RuleCall getConditionParserRuleCall_4() { return cConditionParserRuleCall_4; }
+		public RuleCall getConditionParserRuleCall_3() { return cConditionParserRuleCall_3; }
 		
 		//Decision
-		public RuleCall getDecisionParserRuleCall_5() { return cDecisionParserRuleCall_5; }
+		public RuleCall getDecisionParserRuleCall_4() { return cDecisionParserRuleCall_4; }
 	}
 	public class GameElements extends AbstractParserRuleElementFinder {
 		private final ParserRule rule = (ParserRule) GrammarUtil.findRuleForName(getGrammar(), "org.example.games.Games.Game");
@@ -1129,23 +1123,21 @@ public class GamesGrammarAccess extends AbstractElementFinder.AbstractGrammarEle
 		private final RuleCall cPlayerPlayerIDTerminalRuleCall_1_1_0_1 = (RuleCall)cPlayerPlayerCrossReference_1_1_0.eContents().get(1);
 		private final Keyword cFullStopKeyword_1_2 = (Keyword)cGroup_1.eContents().get(2);
 		private final Assignment cVarNameAssignment_1_3 = (Assignment)cGroup_1.eContents().get(3);
-		private final CrossReference cVarNameIntVarCrossReference_1_3_0 = (CrossReference)cVarNameAssignment_1_3.eContents().get(0);
-		private final RuleCall cVarNameIntVarIDTerminalRuleCall_1_3_0_1 = (RuleCall)cVarNameIntVarCrossReference_1_3_0.eContents().get(1);
+		private final RuleCall cVarNameIDTerminalRuleCall_1_3_0 = (RuleCall)cVarNameAssignment_1_3.eContents().get(0);
 		private final Group cGroup_2 = (Group)cAlternatives.eContents().get(2);
 		private final Action cVarLValueAction_2_0 = (Action)cGroup_2.eContents().get(0);
 		private final Assignment cVarNameAssignment_2_1 = (Assignment)cGroup_2.eContents().get(1);
-		private final CrossReference cVarNameIntVarCrossReference_2_1_0 = (CrossReference)cVarNameAssignment_2_1.eContents().get(0);
-		private final RuleCall cVarNameIntVarIDTerminalRuleCall_2_1_0_1 = (RuleCall)cVarNameIntVarCrossReference_2_1_0.eContents().get(1);
+		private final RuleCall cVarNameIDTerminalRuleCall_2_1_0 = (RuleCall)cVarNameAssignment_2_1.eContents().get(0);
 		
 		//LValue:
 		//    {PlayerHealthLValue} player=[Player] '.' 'health'
-		//  | {PlayerVarLValue} player=[Player] '.' varName=[IntVar]
-		//  | {VarLValue} varName=[IntVar];
+		//    | {PlayerVarLValue} player=[Player] '.' varName=ID
+		//    | {VarLValue} varName=ID;
 		@Override public ParserRule getRule() { return rule; }
 		
-		//  {PlayerHealthLValue} player=[Player] '.' 'health'
-		//| {PlayerVarLValue} player=[Player] '.' varName=[IntVar]
-		//| {VarLValue} varName=[IntVar]
+		//{PlayerHealthLValue} player=[Player] '.' 'health'
+		//| {PlayerVarLValue} player=[Player] '.' varName=ID
+		//| {VarLValue} varName=ID
 		public Alternatives getAlternatives() { return cAlternatives; }
 		
 		//{PlayerHealthLValue} player=[Player] '.' 'health'
@@ -1169,7 +1161,7 @@ public class GamesGrammarAccess extends AbstractElementFinder.AbstractGrammarEle
 		//'health'
 		public Keyword getHealthKeyword_0_3() { return cHealthKeyword_0_3; }
 		
-		//{PlayerVarLValue} player=[Player] '.' varName=[IntVar]
+		//{PlayerVarLValue} player=[Player] '.' varName=ID
 		public Group getGroup_1() { return cGroup_1; }
 		
 		//{PlayerVarLValue}
@@ -1187,29 +1179,23 @@ public class GamesGrammarAccess extends AbstractElementFinder.AbstractGrammarEle
 		//'.'
 		public Keyword getFullStopKeyword_1_2() { return cFullStopKeyword_1_2; }
 		
-		//varName=[IntVar]
+		//varName=ID
 		public Assignment getVarNameAssignment_1_3() { return cVarNameAssignment_1_3; }
 		
-		//[IntVar]
-		public CrossReference getVarNameIntVarCrossReference_1_3_0() { return cVarNameIntVarCrossReference_1_3_0; }
-		
 		//ID
-		public RuleCall getVarNameIntVarIDTerminalRuleCall_1_3_0_1() { return cVarNameIntVarIDTerminalRuleCall_1_3_0_1; }
+		public RuleCall getVarNameIDTerminalRuleCall_1_3_0() { return cVarNameIDTerminalRuleCall_1_3_0; }
 		
-		//{VarLValue} varName=[IntVar]
+		//{VarLValue} varName=ID
 		public Group getGroup_2() { return cGroup_2; }
 		
 		//{VarLValue}
 		public Action getVarLValueAction_2_0() { return cVarLValueAction_2_0; }
 		
-		//varName=[IntVar]
+		//varName=ID
 		public Assignment getVarNameAssignment_2_1() { return cVarNameAssignment_2_1; }
 		
-		//[IntVar]
-		public CrossReference getVarNameIntVarCrossReference_2_1_0() { return cVarNameIntVarCrossReference_2_1_0; }
-		
 		//ID
-		public RuleCall getVarNameIntVarIDTerminalRuleCall_2_1_0_1() { return cVarNameIntVarIDTerminalRuleCall_2_1_0_1; }
+		public RuleCall getVarNameIDTerminalRuleCall_2_1_0() { return cVarNameIDTerminalRuleCall_2_1_0; }
 	}
 	public class ExpressionElements extends AbstractParserRuleElementFinder {
 		private final ParserRule rule = (ParserRule) GrammarUtil.findRuleForName(getGrammar(), "org.example.games.Games.Expression");
@@ -1712,8 +1698,7 @@ public class GamesGrammarAccess extends AbstractElementFinder.AbstractGrammarEle
 	}
 	
 	//TopLevel:
-	//    Game
-	//    | Rule
+	//     Rule
 	//    | Player
 	//    | IntVar
 	//    | Condition
@@ -1947,8 +1932,8 @@ public class GamesGrammarAccess extends AbstractElementFinder.AbstractGrammarEle
 	
 	//LValue:
 	//    {PlayerHealthLValue} player=[Player] '.' 'health'
-	//  | {PlayerVarLValue} player=[Player] '.' varName=[IntVar]
-	//  | {VarLValue} varName=[IntVar];
+	//    | {PlayerVarLValue} player=[Player] '.' varName=ID
+	//    | {VarLValue} varName=ID;
 	public LValueElements getLValueAccess() {
 		return pLValue;
 	}
